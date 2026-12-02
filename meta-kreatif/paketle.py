@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """İş çıktılarını tek ZIP'te toplar (Sahip, 17 Eki 2026: "tüm boyutları statik ve video olarak dosyala ve ziple.
 tek tıkla indirebileyim").
-Yapı: <ONEK>_<kod>/statik/<ONEK>_<kod>_<fmt>.png, <ONEK>_<kod>/video/<ONEK>_<kod>_<fmt>.mp4 (fmt: 1x1, 4x5, 9x16).
+Yapı: <ONEK>_<kod>/statik/<ONEK>_<kod>_<fmt>.png, <ONEK>_<kod>/video/<ONEK>_<kod>_<fmt>.mp4 (fmt: 1x1, 4x5, 9x16 [Reels], 9x16_story).
 Pano ve ara kayıtlar (_*.mp4) alınmaz.
   python paketle.py --cikti <is_isle çıktı klasörü> --ad <is_isle --ad> --onek ZEN --kod 3001692055 [--zip yol]
   -> zip yolu + yeniden adlandırılmış dosyaların listesi (JSON)"""
@@ -10,7 +10,7 @@ import json
 import zipfile
 from pathlib import Path
 
-FORMATS = ("1x1", "4x5", "9x16")
+FORMATS = ("1x1", "4x5", "9x16", "9x16_story")
 
 
 def main():

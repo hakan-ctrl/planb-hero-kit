@@ -255,6 +255,88 @@
     "01_logo_bluediamond_logo_copy_3.png": -5,
     "yazi:iddia": 15
    }
+  },
+  "9x16_story": {
+   "boyut": [
+    1080,
+    1920
+   ],
+   "statik": [
+    "kasim2026/B/9x16_story/katmanlar/01_logo_bluediamond_logo_copy_3.png"
+   ],
+   "yazilar": {
+    "ad": {
+     "satirlar": [
+      {
+       "font": "IvyPrestoDisplay-SemiBold",
+       "px": 47.9,
+       "psd_px": 51.62,
+       "tracking": 20,
+       "renk": "#002856",
+       "taban": 1107,
+       "x": 541.0,
+       "genislik_orani": 0.928
+      },
+      {
+       "font": "IvyPrestoDisplay-SemiBold",
+       "px": 47.07,
+       "psd_px": 51.62,
+       "tracking": 20,
+       "renk": "#002856",
+       "taban": 1168,
+       "x": 539.0,
+       "genislik_orani": 0.912
+      }
+     ],
+     "bbox": [
+      248,
+      1071,
+      830,
+      1184
+     ]
+    },
+    "fiyat": {
+     "satirlar": [
+      {
+       "font": "IvyPrestoDisplay-SemiBoldItalic",
+       "px": 84.42,
+       "psd_px": 85.13,
+       "tracking": 20,
+       "renk": "#002856",
+       "taban": 1272,
+       "x": 539.5,
+       "genislik_orani": 0.992
+      }
+     ],
+     "bbox": [
+      362,
+      1208,
+      717,
+      1274
+     ]
+    },
+    "iddia": {
+     "satirlar": [
+      {
+       "font": "IvyPrestoDisplay-SemiBoldItalic",
+       "px": 61.4,
+       "psd_px": 61.4,
+       "tracking": 20,
+       "renk": "#FFFFFF",
+       "taban": 363,
+       "x": 540.0,
+       "genislik_orani": 1.0
+      }
+     ],
+     "bbox": [
+      122,
+      315,
+      958,
+      379
+     ]
+    }
+   },
+   "kaydir": {}
   }
  }
 }

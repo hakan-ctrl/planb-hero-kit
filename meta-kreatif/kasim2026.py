@@ -12,7 +12,7 @@ is.json: {"urun": "0,70 Karat Tektaş Pırlanta Yüzük", "price": 75990, "iddia
           "isilti": [[fx, fy, boyut], ...] (isteğe bağlı, kesim modunda)}
 --sahne: AI sahne klasörü (<fmt>.png, ürün + zemin hazır; sahne.json'da isilti). --kesim: şeffaf ürün → marka zeminine
 yerleştirilir (önizleme; ajans istemindeki gerçek yansıma/ışıltı AI sahnesinden gelir).
-9:16 = PSD'nin reels artboard'u; güvenli alana taşan öğeler (BD/Zen logo, BD B iddia) en az kaydırmayla içeri alınır.
+9:16 = PSD'nin reels artboard'u (9x16), 9x16_story = story artboard'u; güvenli alana taşan öğeler (BD/Zen logo, BD B iddia) en az kaydırmayla içeri alınır.
 """
 from __future__ import annotations
 
@@ -29,15 +29,16 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).parent
 sys.path.insert(0, str(ROOT))
 
-FORMATS = {"1x1": (1080, 1080), "4x5": (1080, 1350), "9x16": (1080, 1920)}
-GUVENLI = {"1x1": (40, 40, 1040, 1040), "4x5": (40, 40, 1040, 1310), "9x16": (65, 270, 1015, 1248)}
+# 9x16 = Reels (alt arayüz geniş, alt sınır 1248); 9x16_story = Story (ajansın story artboard'u, alt sınır 1536)
+FORMATS = {"1x1": (1080, 1080), "4x5": (1080, 1350), "9x16": (1080, 1920), "9x16_story": (1080, 1920)}
+GUVENLI = {"1x1": (40, 40, 1040, 1040), "4x5": (40, 40, 1040, 1310), "9x16": (65, 270, 1015, 1248), "9x16_story": (65, 270, 1015, 1536)}
 NEFES = 48
 
 MARKA = {
     "bd": {
         "dir": "blue-diamond", "onek": "BD", "ses": "audio/BD_Jingle.aac",
-        "varyant": {"A": "A", "B": "B"}, "fmt": {"1x1": "1x1", "4x5": "4x5", "9x16": "9x16_reels"},
-        "artboard": {"1x1": "1080x1080_meta", "4x5": "1080x1350_meta", "9x16": "1080x1920_meta_reels"},
+        "varyant": {"A": "A", "B": "B"}, "fmt": {"1x1": "1x1", "4x5": "4x5", "9x16": "9x16_reels", "9x16_story": "9x16_story"},
+        "artboard": {"1x1": "1080x1080_meta", "4x5": "1080x1350_meta", "9x16": "1080x1920_meta_reels", "9x16_story": "1080x1920_meta_story"},
         "olcum": {"A": "A/yazi_olcum_A.json", "B": "B/yazi_olcum_B.json"},
         "zemin": {"A": "zemin/BLUE_ARKA_PLAN.jpg", "B": "zemin/BLUE_ARKA_PLAN.jpg"},
         "font": {"IvyPrestoDisplay-SemiBold": "kasim2026/fontlar/ivy-presto-text-semi-bold.otf",  # YER TUTUCU
@@ -48,7 +49,7 @@ MARKA = {
     "zen": {
         "dir": "zen-pirlanta", "onek": "ZEN", "ses": "audio/Zen_Jingle.aac",
         "varyant": {"A": "A", "B": "B"},
-        "fmt": {"1x1": "1080x1080_meta", "4x5": "1080x1350_meta", "9x16": "1080x1920_meta_reels"},
+        "fmt": {"1x1": "1080x1080_meta", "4x5": "1080x1350_meta", "9x16": "1080x1920_meta_reels", "9x16_story": "1080x1920_meta_story"},
         "olcum": {"A": "yazi_olcum_A.json", "B": "yazi_olcum_B.json"},
         "zemin": {"A": "zen_arka_plan.jpg", "B": "zen_arka_plan.jpg"},
         "font": {"ZonaPro-SemiBold": "kasim2026/font/ZonaPro-SemiBold.ttf",
@@ -60,7 +61,7 @@ MARKA = {
     "dd": {
         "dir": "d-diamond", "onek": "DD", "ses": "audio/DD_Jingle.aac",
         "varyant": {"A": "A_altin_saten", "B": "B_beyaz_kristal"},
-        "fmt": {"1x1": "1080x1080_meta", "4x5": "1080x1350_meta", "9x16": "1080x1920_meta_reels"},
+        "fmt": {"1x1": "1080x1080_meta", "4x5": "1080x1350_meta", "9x16": "1080x1920_meta_reels", "9x16_story": "1080x1920_meta_story"},
         "olcum": {"A": "A_altin_saten/yazi_olcum_A.json", "B": "B_beyaz_kristal/yazi_olcum_B.json"},
         "zemin": {"A": "A_altin_saten/D_Diamond_arka_plan.jpg", "B": "#FFFFFF"},
         "font": {"AvianoSansBold": "kasim2026/fontlar/Aviano_Sans_Bold.ttf",
@@ -308,7 +309,7 @@ def _bant_x(alfa, bant):
 
 def _guvenli_kaydirma(m, v, fmt, dosyalar, yazilar):
     """9:16 güvenli alanı (üst 270, alt 1248): taşan statik katman/yazıya en az dy."""
-    if fmt != "9x16":
+    if fmt not in ("9x16", "9x16_story"):
         return {}
     ust, alt = GUVENLI[fmt][1], GUVENLI[fmt][3]
     k = {}
@@ -451,20 +452,39 @@ def urun_alani(spec, fmt, data, base):
     return {"x0": gx0 + 40, "x1": gx1 - 40, "ust": int(ust), "alt": alt}
 
 
-def yerlestir(spec, fmt, data, base, cut: Image.Image, olcek=1.0):
-    from scipy import ndimage  # noqa
+YAN_PAY = 24  # ürün ile güvenli alan yan kenarı arası
+
+
+def hedef_alan(spec, fmt, data, base, bos=None):
+    """Ürünün sığacağı en büyük kutu: yanlarda güvenli alan - YAN_PAY, üstte güvenli kenar,
+    altta ilk sabit öğe - max(NEFES, bos). bos: ajans görünümündeki ürün altı-banda boşluk (yansıma payı)."""
     A = urun_alani(spec, fmt, data, base)
-    bb = cut.getbbox()
-    cut = cut.crop(bb)
-    max_w = min(A["x1"] - A["x0"], 760)
-    max_h = A["alt"] - A["ust"]
-    k = min(max_w / cut.width, max_h * 0.92 / cut.height) * olcek
+    gx0, _, gx1, _ = GUVENLI[fmt]
+    alt = A["alt"] - max(0, (bos or NEFES) - NEFES)
+    return {"x0": gx0 + YAN_PAY, "x1": gx1 - YAN_PAY, "ust": A["ust"], "alt": alt, "alt_sabit": A["alt"]}
+
+
+def sigdir(alan, w, h, olcek=1.0):
+    """En büyük ölçek + simetrik konum: yatayda tuval ortası, dikeyde alanın ortası.
+    Dönüş: k, (x0, y0) ürün kutusunun sol üstü."""
+    W = alan.get("W", 1080)
+    k = min((alan["x1"] - alan["x0"]) / w, (alan["alt"] - alan["ust"]) / h) * olcek
+    x0 = W / 2 - w * k / 2
+    y0 = (alan["ust"] + alan["alt"]) / 2 - h * k / 2
+    y0 = min(y0, alan["alt"] - h * k)  # ölçek >1 istenirse alt sınırı aşmasın
+    return k, (x0, y0)
+
+
+def yerlestir(spec, fmt, data, base, cut: Image.Image, olcek=1.0):
+    W, H = FORMATS[fmt]
+    bos = data.get("bosluk") or (80 if spec.get("varyant") == "A" else 130)  # ajans görünümü: ürün altı yansıma payı
+    A = hedef_alan(spec, fmt, data, base, bos)
+    A["W"] = W
+    cut = cut.crop(cut.getbbox())
+    k, (x0, y0) = sigdir(A, cut.width, cut.height, olcek)
     pw, ph = round(cut.width * k), round(cut.height * k)
     c = cut.resize((pw, ph), Image.LANCZOS)
-    W, H = FORMATS[fmt]
-    px = round(W / 2 - pw / 2)
-    py = round(A["alt"] - ph)
-    return c, (px, py, pw, ph), A
+    return c, (round(x0), round(y0), pw, ph), A
 
 
 def sahne_kesim(spec, fmt, data, base, cut: Image.Image) -> tuple[Image.Image, tuple]:
@@ -504,7 +524,20 @@ def kontrol(spec, fmt, data, base, urun_maske: np.ndarray):
     ys, xs = np.where(urun_maske)
     gx0, gy0, gx1, gy1 = GUVENLI[fmt]
     icinde = bool(xs.min() >= gx0 and xs.max() < gx1 and ys.min() >= gy0 and ys.max() < gy1)
-    return {"bosluk_px": round(d, 1), "uygun": d >= NEFES and icinde, "guvenli_alan": icinde}
+    # simetri ve doluluk: ürün kutusunun tuval ortasına sapması, kullanılabilir alanı ne kadar doldurduğu
+    W, H = FORMATS[fmt]
+    A = hedef_alan(spec, fmt, data, base, data.get("bosluk") or (80 if spec.get("varyant") == "A" else 130))
+    sapma = (xs.min() + xs.max() + 1) / 2 - W / 2
+    dikey = (ys.min() + ys.max() + 1) / 2 - (A["ust"] + A["alt"]) / 2
+    dol = max((xs.max() + 1 - xs.min()) / (A["x1"] - A["x0"]), (ys.max() + 1 - ys.min()) / (A["alt"] - A["ust"]))
+    sorun = []
+    if d < NEFES: sorun.append(f"nefes {round(d)} < {NEFES}")
+    if not icinde: sorun.append("güvenli alan dışı")
+    if abs(sapma) > 8: sorun.append(f"yatay sapma {round(sapma)} px")
+    if dol < 0.85: sorun.append(f"doluluk %{round(dol * 100)}")
+    return {"bosluk_px": round(d, 1), "guvenli_alan": icinde, "yatay_sapma_px": round(float(sapma), 1),
+            "dikey_sapma_px": round(float(dikey), 1), "doluluk": round(float(dol), 3),
+            "uygun": not sorun, "sorun": sorun}
 
 
 def video(statik_sahne: Image.Image, lay: Image.Image, noktalar, out: Path, ses: Path | None, seconds=10, fps=30):

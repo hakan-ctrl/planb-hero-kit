@@ -139,16 +139,17 @@ def main():
     sj = {"master": str(a.master), "urun_master": [int(bx0), int(by0), int(pw0), int(ph0)], "taban": int(taban), "formatlar": {}}
     kontrol = []
     for fmt, (W, H) in K.FORMATS.items():
-        A = K.urun_alani(spec, fmt, data, base)
-        # ajans örnekleri: ürün genişliği tuvalin ~%52-58'i; bantlı şablonda (A) ürün altı banda ~80 px,
-        # bantsız şablonda (B) yazıya ~130 px
+        # ürün kullanılabilir alanı doldurur (2 Ara 2026): yanlarda güvenli alan, üstte güvenli kenar,
+        # altta ilk sabit öğe - bos (yansıma payı; A 80, B 130). Yatayda tuval ortası, dikeyde alan ortası.
         bos = a.bosluk if a.bosluk is not None else (80 if a.varyant == "A" else 130)
-        alt = A["alt"] - max(0, bos - K.NEFES)
-        max_w = min(A["x1"] - A["x0"], a.genislik or (560 if fmt == "9x16" else 620))
-        max_h = alt - A["ust"]
-        k = min(max_w / pw0, max_h / ph0) * a.olcek
-        ox = W / 2 - (bx0 + pw0 / 2) * k
-        oy = alt - by1 * k
+        A = K.hedef_alan(spec, fmt, data, base, bos)
+        A["W"] = W
+        if a.genislik:
+            A["x0"], A["x1"] = max(A["x0"], W / 2 - a.genislik / 2), min(A["x1"], W / 2 + a.genislik / 2)
+        k, (kx0, ky0) = K.sigdir(A, pw0, ph0, a.olcek)
+        alt = ky0 + ph0 * k
+        ox = kx0 - bx0 * k
+        oy = ky0 - by0 * k
         kucuk = cv2.resize(mm, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
         SH, SW = kucuk.shape[:2]
         py = 0.04 * pw0 * k
@@ -164,7 +165,7 @@ def main():
             return np.clip((1 / np.maximum(g, 1e-3) - 1.1) / 0.7, 0, 1)
         wx, wy = agirlik(mapx), agirlik(mapy)
         yy = np.arange(H, dtype=np.float64)
-        y0f, y1f = alt + 0.55 * bos, A["alt"] + K.NEFES + 30
+        y0f, y1f = alt + 0.55 * bos, A["alt_sabit"] + K.NEFES + 30
         wr = np.clip((yy - y0f) / max(y1f - y0f, 1), 0, 1) * 0.9
         wy = np.maximum(wy, wr)
         Wt = np.maximum(wx[None, :], wy[:, None])
