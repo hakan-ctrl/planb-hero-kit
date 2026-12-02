@@ -1,0 +1,210 @@
+#!/usr/bin/env python3
+"""Kasım 2026 · AI master (ürün + zemin tek görsel) → şablon formatlarına sahne plakaları.
+
+Master'daki ürün dekupe edilip yalnız konumu ölçülür; görüntü yeniden çizilmez. Her formatta master ölçeklenir ve
+kırpılır: ürün şablonun ürün alanına (sabit öğelerden 48 px nefes payı, güvenli alan içinde) oturur, yatayda ortalanır.
+Master kadrajı yetmezse kenar aynalanarak uzatılır.
+
+  python kasim2026_sahne.py --marka zen --varyant A --master m.png --data is.json --cikti sahne_zenA [--olcek 1.0]
+Çıktı: <fmt>.png, <fmt>_maske.png, sahne.json (urun_kutusu, isilti), _kontrol.jpg
+is.json: kasim2026.py ile aynı (urun, price, iddia) + isteğe bağlı "isilti": [[fx, fy, boyut_master_px], ...]
+(fx, fy ürün kutusuna göre 0-1; boyut master'daki ürün kesimine göre). Yoksa otomatik tespit.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+import cv2
+import numpy as np
+from PIL import Image, ImageDraw
+
+ROOT = Path(__file__).parent
+sys.path.insert(0, str(ROOT))
+import kasim2026 as K  # noqa: E402
+
+
+def maske(master: Image.Image) -> np.ndarray:
+    """Ürün maskesi (master çözünürlüğünde). Yansıma ve zemin ışıltısı ayıklanır: en büyük bileşen,
+    temas çizgisinin altı kesilir."""
+    from rembg import new_session, remove
+    kucuk = master.copy()
+    kucuk.thumbnail((1280, 1280))
+    a = np.asarray(remove(kucuk, session=new_session("isnet-general-use")).getchannel("A"))
+    a = cv2.resize(a, master.size, interpolation=cv2.INTER_LINEAR)
+    m = (a > 110).astype(np.uint8)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(m, 8)
+    if n > 1:
+        i = 1 + int(np.argmax(st[1:, cv2.CC_STAT_AREA]))
+        m = (lab == i).astype(np.uint8)
+    return m.astype(bool), a
+
+
+def taban_bul(m: np.ndarray) -> int:
+    """Ürün ile zemindeki yansıması tek maske çıkarsa temas çizgisi: maskenin kendisiyle en iyi ayna simetrisi
+    verdiği yatay çizgi (yansıma ürünün aynası). Simetri zayıfsa (yansıma ayrık) maskenin altı."""
+    ys = np.where(m.any(1))[0]
+    y0, y1 = int(ys.min()), int(ys.max())
+    h = y1 - y0
+    if h < 40:
+        return y1
+    k = 4  # hız için seyrekleştir
+    mm = m[y0:y1 + 1:k].astype(np.float32)
+    n = mm.shape[0]
+    en_iyi, skor = None, 0.0
+    for t in range(int(n * 0.3), int(n * 0.8)):
+        d = min(t, n - t - 1, int(n * 0.35))
+        if d < 5:
+            continue
+        ust = mm[t - d:t][::-1]
+        alt = mm[t + 1:t + 1 + d]
+        kes = (ust * alt).sum()
+        bir = np.maximum(ust, alt).sum()
+        iou = kes / max(bir, 1)
+        if iou > skor:
+            skor, en_iyi = iou, t
+    return y0 + en_iyi * k if en_iyi is not None and skor > 0.35 else y1
+
+
+def _yan(Lc: float, Ls: float, n: int) -> np.ndarray:
+    """Merkezden uzaklık u (0..n) → kaynak uzaklığı. Başta birebir (türev 1), sonda kaynak şeridi biter."""
+    u = np.arange(n, dtype=np.float64) + 0.5
+    if Ls >= Lc or Lc <= 0:
+        return u
+    Ls = max(Ls, 2.0)
+    r = Lc / Ls
+    t = u / Lc
+    if r <= 1.7:
+        return u - (Lc - Ls) * t * t
+    r = min(r, 3.8)
+    e = 0.4
+    c = e - 2 + r
+    b = 3 - 2 * r - e
+    return Ls * (r * t + b * t * t + c * t ** 3)
+
+
+def eksen(N: int, c0: float, c1: float, s0: float, s1: float, S: int) -> np.ndarray:
+    """Tuval ekseni → (ölçeklenmiş) master ekseni. [c0,c1] ↔ [s0,s1] birebir; dışı esnetilir."""
+    x = np.arange(N, dtype=np.float64) + 0.5
+    m = s0 + (x - c0)
+    n0 = int(np.ceil(max(c0, 0)))
+    if n0 > 0:
+        d = _yan(c0, s0, N)
+        sol = x < c0
+        m[sol] = s0 - np.interp(c0 - x[sol], np.arange(N) + 0.5, d)
+    if c1 < N:
+        d = _yan(N - c1, S - s1, N)
+        sag = x > c1
+        m[sag] = s1 + np.interp(x[sag] - c1, np.arange(N) + 0.5, d)
+    return (np.clip(m, 0.5, S - 0.5) - 0.5).astype(np.float32)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--marka", required=True)
+    ap.add_argument("--varyant", required=True)
+    ap.add_argument("--master", required=True)
+    ap.add_argument("--data", required=True)
+    ap.add_argument("--cikti", required=True)
+    ap.add_argument("--olcek", type=float, default=1.0)
+    ap.add_argument("--bosluk", type=int, help="ürün altı ile ilk sabit öğe arası px (varsayılan A 80, B 130)")
+    ap.add_argument("--genislik", type=int, help="ürün genişliği üst sınırı px")
+    ap.add_argument("--taban", type=int, help="master'da temas çizgisi y (elle)")
+    a = ap.parse_args()
+    M = K.MARKA[a.marka]
+    base = ROOT / "brands" / M["dir"]
+    spec = json.loads((base / "kasim2026" / f"sablon_{a.varyant}.json").read_text(encoding="utf-8"))
+    data = json.loads(Path(a.data).read_text(encoding="utf-8"))
+    out = Path(a.cikti)
+    out.mkdir(parents=True, exist_ok=True)
+    master = Image.open(a.master).convert("RGB")
+    m, alfa = maske(master)
+    taban = a.taban or taban_bul(m)
+    m[taban + 1:] = False
+    ys, xs = np.where(m)
+    bx0, by0, bx1, by1 = xs.min(), ys.min(), xs.max() + 1, taban + 1
+    pw0, ph0 = bx1 - bx0, by1 - by0
+    print(f"master {master.size} ürün kutusu {bx0},{by0},{pw0},{ph0} taban {taban}")
+    # ışıltı noktaları (master px)
+    if data.get("isilti"):
+        nokt = [(bx0 + fx * pw0, by0 + fy * ph0, s) for fx, fy, s in data["isilti"]]
+    else:
+        from sahne import otomatik_isilti
+        cut = master.crop((bx0, by0, bx1, by1)).convert("RGBA")
+        cut.putalpha(Image.fromarray((m[by0:by1, bx0:bx1] * 255).astype(np.uint8)))
+        nokt = [(bx0 + fx * pw0, by0 + fy * ph0, s) for fx, fy, s in otomatik_isilti(cut)]
+    mm = np.asarray(master)
+    sj = {"master": str(a.master), "urun_master": [int(bx0), int(by0), int(pw0), int(ph0)], "taban": int(taban), "formatlar": {}}
+    kontrol = []
+    for fmt, (W, H) in K.FORMATS.items():
+        A = K.urun_alani(spec, fmt, data, base)
+        # ajans örnekleri: ürün genişliği tuvalin ~%52-58'i; bantlı şablonda (A) ürün altı banda ~80 px,
+        # bantsız şablonda (B) yazıya ~130 px
+        bos = a.bosluk if a.bosluk is not None else (80 if a.varyant == "A" else 130)
+        alt = A["alt"] - max(0, bos - K.NEFES)
+        max_w = min(A["x1"] - A["x0"], a.genislik or (560 if fmt == "9x16" else 620))
+        max_h = alt - A["ust"]
+        k = min(max_w / pw0, max_h / ph0) * a.olcek
+        ox = W / 2 - (bx0 + pw0 / 2) * k
+        oy = alt - by1 * k
+        kucuk = cv2.resize(mm, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
+        SH, SW = kucuk.shape[:2]
+        py = 0.04 * pw0 * k
+        # ürün + yansıma bölgesi tek ölçek; dışı master'ın kendi kenar şeritleri yumuşakça esnetilerek tuvale yayılır
+        mapx = eksen(W, ox + bx0 * k - py, ox + bx1 * k + py, bx0 * k - py, bx1 * k + py, SW)
+        mapy = eksen(H, oy + by0 * k - py, oy + by1 * k + 0.45 * ph0 * k, by0 * k - py, by1 * k + 0.45 * ph0 * k, SH)
+        MX, MY = np.meshgrid(mapx, mapy)
+        sc = cv2.remap(kucuk, MX, MY, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+        # esneyen bölgede zemin ışıltıları uzamasın: esneme oranı arttıkça yumuşatılmış zemine geçilir;
+        # yansıma da yazıya girmeden söner (ajans örneklerinde yansıma yazının üstünde biter)
+        def agirlik(mp):
+            g = np.gradient(mp.astype(np.float64))
+            return np.clip((1 / np.maximum(g, 1e-3) - 1.1) / 0.7, 0, 1)
+        wx, wy = agirlik(mapx), agirlik(mapy)
+        yy = np.arange(H, dtype=np.float64)
+        y0f, y1f = alt + 0.55 * bos, A["alt"] + K.NEFES + 30
+        wr = np.clip((yy - y0f) / max(y1f - y0f, 1), 0, 1) * 0.9
+        wy = np.maximum(wy, wr)
+        Wt = np.maximum(wx[None, :], wy[:, None])
+        Wt = cv2.GaussianBlur(Wt, (0, 0), 12)[..., None]
+        yumusak = cv2.GaussianBlur(sc, (0, 0), 30)
+        sc = np.clip(sc * (1 - Wt) + yumusak * Wt, 0, 255).astype(np.uint8)
+        Mx = np.array([[1 / k, 0, -ox / k], [0, 1 / k, -oy / k]], np.float32)
+        mk = cv2.warpAffine((m * 255).astype(np.uint8), Mx, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP,
+                            borderMode=cv2.BORDER_CONSTANT, borderValue=0)
+        Image.fromarray(sc).save(out / f"{fmt}.png")
+        Image.fromarray(mk).save(out / f"{fmt}_maske.png")
+        kut = [round(ox + bx0 * k), round(oy + by0 * k), round(pw0 * k), round(ph0 * k)]
+        isl = [[(x - bx0) / pw0, (y - by0) / ph0, s * k] for x, y, s in nokt]
+        # dışarıdan gelen ayna bölge oranı (uyarı için)
+        ayna = SW < W or oy > 0 or oy + SH < H
+        sj["formatlar"][fmt] = {"urun_kutusu": kut, "isilti": isl, "olcek": float(k), "esnetme": bool(ayna)}
+        # kontrol: maske + kutu + ışıltı
+        kim = Image.fromarray(sc).convert("RGB")
+        d = ImageDraw.Draw(kim)
+        d.rectangle([kut[0], kut[1], kut[0] + kut[2], kut[1] + kut[3]], outline=(0, 255, 0), width=3)
+        for i, (fx, fy, s) in enumerate(isl):
+            cx, cy, r = kut[0] + fx * kut[2], kut[1] + fy * kut[3], s / 2
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(255, 0, 0) if i == 0 else (0, 200, 255), width=3)
+        lay, _ = K.katman(spec, fmt, data, base)
+        kim = kim.convert("RGBA")
+        lay2 = lay.copy()
+        lay2.putalpha(Image.fromarray((np.asarray(lay.getchannel("A")) * 0.6).astype(np.uint8)))
+        kim.alpha_composite(lay2)
+        kim = kim.convert("RGB")
+        kim.thumbnail((400, 712))
+        kontrol.append(kim)
+        print(fmt, "kutu", kut, "ölçek %.3f" % k, "esnetme" if ayna else "")
+    (out / "sahne.json").write_text(json.dumps(sj, ensure_ascii=False, indent=1), encoding="utf-8")
+    s = Image.new("RGB", (sum(i.width for i in kontrol) + 20, max(i.height for i in kontrol)), "white")
+    x = 0
+    for i in kontrol:
+        s.paste(i, (x, 0))
+        x += i.width + 10
+    s.save(out / "_kontrol.jpg", quality=82)
+
+
+if __name__ == "__main__":
+    main()

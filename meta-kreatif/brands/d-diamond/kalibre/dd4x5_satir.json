@@ -1,0 +1,121 @@
+[
+ {
+  "ad": "baslik1",
+  "metin": "IŞILTISI BÜYÜK,",
+  "box": [
+   208,
+   108,
+   868,
+   177
+  ],
+  "cap": [
+   0,
+   42
+  ],
+  "agirlik": [
+   "Bold"
+  ]
+ },
+ {
+  "ad": "baslik2",
+  "metin": "FİYATI ŞİMDİ DAHA ÖZEL",
+  "box": [
+   89,
+   186,
+   990,
+   247
+  ],
+  "cap": [
+   0,
+   36
+  ],
+  "agirlik": [
+   "Regular"
+  ]
+ },
+ {
+  "ad": "hap_kalin",
+  "metin": "SON 90 GÜNÜN",
+  "box": [
+   167,
+   924,
+   525,
+   963
+  ],
+  "cap": [
+   0,
+   22
+  ],
+  "agirlik": [
+   "Bold"
+  ]
+ },
+ {
+  "ad": "hap_ince",
+  "metin": "EN DÜŞÜK FİYATI",
+  "box": [
+   545,
+   924,
+   892,
+   963
+  ],
+  "cap": [
+   0,
+   22
+  ],
+  "agirlik": [
+   "Regular"
+  ]
+ },
+ {
+  "ad": "urun",
+  "metin": "0,50 KARAT TEKTAŞ PIRLANTA YÜZÜK",
+  "box": [
+   105,
+   1012,
+   953,
+   1049
+  ],
+  "cap": [
+   0,
+   22
+  ],
+  "agirlik": [
+   "Bold"
+  ]
+ },
+ {
+  "ad": "eski",
+  "metin": "49.990 TL",
+  "box": [
+   218,
+   1083,
+   466,
+   1122
+  ],
+  "cap": [
+   0,
+   27
+  ],
+  "agirlik": [
+   "Regular"
+  ]
+ },
+ {
+  "ad": "yeni",
+  "metin": "45.990 TL",
+  "box": [
+   503,
+   1083,
+   836,
+   1122
+  ],
+  "cap": [
+   0,
+   37
+  ],
+  "agirlik": [
+   "Bold"
+  ]
+ }
+]

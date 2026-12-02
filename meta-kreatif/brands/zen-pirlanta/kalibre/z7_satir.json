@@ -1,0 +1,90 @@
+[
+ {
+  "ad": "ct",
+  "metin": "0,70 KARAT",
+  "box": [
+   427,
+   89,
+   653,
+   123
+  ],
+  "cap": [
+   89,
+   117
+  ],
+  "agirlik": [
+   "Regular"
+  ]
+ },
+ {
+  "ad": "urun_adi",
+  "metin": "TEKTAŞ PIRLANTA YÜZÜK",
+  "box": [
+   167,
+   127,
+   912,
+   192
+  ],
+  "cap": [
+   140,
+   181
+  ],
+  "agirlik": [
+   "Bold",
+   "SemiBold"
+  ]
+ },
+ {
+  "ad": "slogan",
+  "metin": "ŞİMDİ ÇOK AVANTAJLI",
+  "box": [
+   273,
+   204,
+   804,
+   257
+  ],
+  "cap": [
+   213,
+   248
+  ],
+  "agirlik": [
+   "Regular"
+  ]
+ },
+ {
+  "ad": "eski",
+  "metin": "82.990 TL yerine",
+  "box": [
+   218,
+   305,
+   555,
+   363
+  ],
+  "cap": [
+   325,
+   355
+  ],
+  "agirlik": [
+   "Light",
+   "Regular"
+  ]
+ },
+ {
+  "ad": "guncel",
+  "metin": "75.990 TL",
+  "box": [
+   578,
+   305,
+   861,
+   350
+  ],
+  "cap": [
+   305,
+   347
+  ],
+  "agirlik": [
+   "SemiBold",
+   "Bold"
+  ]
+ }
+]

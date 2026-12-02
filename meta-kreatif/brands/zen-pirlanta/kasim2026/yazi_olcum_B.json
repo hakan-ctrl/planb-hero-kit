@@ -1,0 +1,1143 @@
+{
+ "kaynak": "ZEN_HERO_ŞABLON__5_.psd",
+ "varyant": "B",
+ "birim": "px (artboard koordinatı)",
+ "yazilar": [
+  {
+   "artboard": "1080x1080_meta",
+   "grup": "YAZI",
+   "katman": "1,25 Karat Pırlanta Yakut Yüzük",
+   "bbox_artboard": [
+    324,
+    657,
+    769,
+    745
+   ],
+   "metin": "1,25 Karat\nPırlanta Yakut Yüzük\n",
+   "fontset": [
+    "ZonaPro-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    0.9782073832727736,
+    0.0,
+    0.0,
+    0.9782073832727749,
+    545.206863683723,
+    695.1040308359752
+   ],
+   "olcek": 0.978207,
+   "transform_orijin_artboard": [
+    545.21,
+    691.1
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "1,25 Karat\nPırlanta Yakut Yüzük\n",
+     "font": "ZonaPro-SemiBold",
+     "punto_ham": 45.09677,
+     "punto_px": 44.11,
+     "leading_ham": 0.01,
+     "leading_px": null,
+     "oto_leading": true,
+     "tracking": 0,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 0,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": false,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#101010",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "grup": "YAZI",
+   "katman": "67.490 TL kopya 2",
+   "bbox_artboard": [
+    389,
+    789,
+    705,
+    853
+   ],
+   "metin": "67.490 TL\n",
+   "fontset": [
+    "ZonaPro-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    0.8041795839735073,
+    0.0,
+    0.0,
+    0.8041795839735097,
+    546.8930147266565,
+    841.2407534090025
+   ],
+   "olcek": 0.80418,
+   "transform_orijin_artboard": [
+    546.89,
+    837.24
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "67.490 TL\n",
+     "font": "ZonaPro-SemiBold",
+     "punto_ham": 81.66173,
+     "punto_px": 65.67,
+     "leading_ham": 84.09939,
+     "leading_px": 67.63,
+     "oto_leading": false,
+     "tracking": 0,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 0,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": true,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#C10230",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "grup": "YAZI",
+   "katman": "67.490 TL",
+   "bbox_artboard": [
+    392,
+    789,
+    704,
+    839
+   ],
+   "metin": "67.490 TL\n",
+   "fontset": [
+    "ZonaPro-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    0.8041795839735073,
+    0.0,
+    0.0,
+    0.8041795839735097,
+    546.8930147266565,
+    841.2407534090025
+   ],
+   "olcek": 0.80418,
+   "transform_orijin_artboard": [
+    546.89,
+    837.24
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "67.490 TL\n",
+     "font": "ZonaPro-SemiBold",
+     "punto_ham": 81.66173,
+     "punto_px": 65.67,
+     "leading_ham": 84.09939,
+     "leading_px": 67.63,
+     "oto_leading": false,
+     "tracking": 0,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 0,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": false,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#101010",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "grup": "YAZI",
+   "katman": "SON 90 GÜNÜN EN DÜŞÜK FİYATI",
+   "bbox_artboard": [
+    170,
+    50,
+    918,
+    98
+   ],
+   "metin": "SON 90 GÜNÜN EN DÜŞÜK FİYATI\n",
+   "fontset": [
+    "ZonaPro-SemiBoldItalic",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.9505202749005874,
+    0.0,
+    0.0,
+    1.9505202749006356,
+    543.657273960127,
+    93.7997034984287
+   ],
+   "olcek": 1.95052,
+   "transform_orijin_artboard": [
+    543.66,
+    89.8
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "SON 90 GÜNÜN EN DÜŞÜK FİYATI\n",
+     "font": "ZonaPro-SemiBoldItalic",
+     "punto_ham": 22.05839,
+     "punto_px": 43.03,
+     "leading_ham": 0.01,
+     "leading_px": null,
+     "oto_leading": true,
+     "tracking": 20,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 2,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": false,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#000000",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "grup": "YAZI",
+   "katman": "1,25 Karat Pırlanta Yakut Yüzük",
+   "bbox_artboard": [
+    324,
+    858,
+    769,
+    946
+   ],
+   "metin": "1,25 Karat\nPırlanta Yakut Yüzük\n",
+   "fontset": [
+    "ZonaPro-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    0.9782073832727736,
+    0.0,
+    0.0,
+    0.9782073832727749,
+    1747.206863683723,
+    896.1040308359752
+   ],
+   "olcek": 0.978207,
+   "transform_orijin_artboard": [
+    545.21,
+    892.1
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "1,25 Karat\nPırlanta Yakut Yüzük\n",
+     "font": "ZonaPro-SemiBold",
+     "punto_ham": 45.09677,
+     "punto_px": 44.11,
+     "leading_ham": 0.01,
+     "leading_px": null,
+     "oto_leading": true,
+     "tracking": 0,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 0,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": false,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#101010",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "grup": "YAZI",
+   "katman": "67.490 TL kopya 2",
+   "bbox_artboard": [
+    389,
+    990,
+    705,
+    1054
+   ],
+   "metin": "67.490 TL\n",
+   "fontset": [
+    "ZonaPro-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    0.8041795839735073,
+    0.0,
+    0.0,
+    0.8041795839735097,
+    1748.8930147266565,
+    1042.2407534090025
+   ],
+   "olcek": 0.80418,
+   "transform_orijin_artboard": [
+    546.89,
+    1038.24
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "67.490 TL\n",
+     "font": "ZonaPro-SemiBold",
+     "punto_ham": 81.66173,
+     "punto_px": 65.67,
+     "leading_ham": 84.09939,
+     "leading_px": 67.63,
+     "oto_leading": false,
+     "tracking": 0,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 0,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": true,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#C10230",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "grup": "YAZI",
+   "katman": "67.490 TL",
+   "bbox_artboard": [
+    392,
+    990,
+    704,
+    1040
+   ],
+   "metin": "67.490 TL\n",
+   "fontset": [
+    "ZonaPro-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    0.8041795839735073,
+    0.0,
+    0.0,
+    0.8041795839735097,
+    1748.8930147266565,
+    1042.2407534090025
+   ],
+   "olcek": 0.80418,
+   "transform_orijin_artboard": [
+    546.89,
+    1038.24
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "67.490 TL\n",
+     "font": "ZonaPro-SemiBold",
+     "punto_ham": 81.66173,
+     "punto_px": 65.67,
+     "leading_ham": 84.09939,
+     "leading_px": 67.63,
+     "oto_leading": false,
+     "tracking": 0,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 0,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": false,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#101010",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "grup": "YAZI",
+   "katman": "SON 90 GÜNÜN EN DÜŞÜK FİYATI",
+   "bbox_artboard": [
+    170,
+    50,
+    918,
+    98
+   ],
+   "metin": "SON 90 GÜNÜN EN DÜŞÜK FİYATI\n",
+   "fontset": [
+    "ZonaPro-SemiBoldItalic",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.9505202749005874,
+    0.0,
+    0.0,
+    1.9505202749006356,
+    1745.657273960127,
+    93.7997034984287
+   ],
+   "olcek": 1.95052,
+   "transform_orijin_artboard": [
+    543.66,
+    89.8
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "SON 90 GÜNÜN EN DÜŞÜK FİYATI\n",
+     "font": "ZonaPro-SemiBoldItalic",
+     "punto_ham": 22.05839,
+     "punto_px": 43.03,
+     "leading_ham": 0.01,
+     "leading_px": null,
+     "oto_leading": true,
+     "tracking": 20,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 2,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": false,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#000000",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "grup": "YAZI",
+   "katman": "SON 90 GÜNÜN EN DÜŞÜK FİYATI",
+   "bbox_artboard": [
+    167,
+    296,
+    915,
+    344
+   ],
+   "metin": "SON 90 GÜNÜN EN DÜŞÜK FİYATI\n",
+   "fontset": [
+    "ZonaPro-SemiBoldItalic",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.9505202749005874,
+    0.0,
+    0.0,
+    1.9505202749006356,
+    2943.657273960127,
+    335.7997034984287
+   ],
+   "olcek": 1.95052,
+   "transform_orijin_artboard": [
+    540.66,
+    335.8
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "SON 90 GÜNÜN EN DÜŞÜK FİYATI\n",
+     "font": "ZonaPro-SemiBoldItalic",
+     "punto_ham": 22.05839,
+     "punto_px": 43.03,
+     "leading_ham": 0.01,
+     "leading_px": null,
+     "oto_leading": true,
+     "tracking": 20,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 2,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": false,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#000000",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "grup": "YAZI",
+   "katman": "1,25 Karat Pırlanta Yakut Yüzük",
+   "bbox_artboard": [
+    294,
+    1072,
+    787,
+    1169
+   ],
+   "metin": "1,25 Karat\nPırlanta Yakut Yüzük\n",
+   "fontset": [
+    "ZonaPro-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.0843702967182167,
+    0.0,
+    0.0,
+    1.084370296718219,
+    2942.0728114605954,
+    1109.5278035133997
+   ],
+   "olcek": 1.08437,
+   "transform_orijin_artboard": [
+    539.07,
+    1109.53
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "1,25 Karat\nPırlanta Yakut Yüzük\n",
+     "font": "ZonaPro-SemiBold",
+     "punto_ham": 45.09677,
+     "punto_px": 48.9,
+     "leading_ham": 0.01,
+     "leading_px": null,
+     "oto_leading": true,
+     "tracking": 0,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 0,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": false,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#000000",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "grup": "YAZI",
+   "katman": "67.490 TL kopya",
+   "bbox_artboard": [
+    366,
+    1219,
+    716,
+    1289
+   ],
+   "metin": "67.490 TL\n",
+   "fontset": [
+    "ZonaPro-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    0.891455604404203,
+    0.0,
+    0.0,
+    0.8914556044042062,
+    2943.9419571427925,
+    1271.5244556831708
+   ],
+   "olcek": 0.891456,
+   "transform_orijin_artboard": [
+    540.94,
+    1271.52
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "67.490 TL\n",
+     "font": "ZonaPro-SemiBold",
+     "punto_ham": 81.66173,
+     "punto_px": 72.8,
+     "leading_ham": 84.09939,
+     "leading_px": 74.97,
+     "oto_leading": false,
+     "tracking": 0,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 0,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": true,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#C10230",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "grup": "YAZI",
+   "katman": "67.490 TL",
+   "bbox_artboard": [
+    369,
+    1219,
+    715,
+    1273
+   ],
+   "metin": "67.490 TL\n",
+   "fontset": [
+    "ZonaPro-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    0.891455604404203,
+    0.0,
+    0.0,
+    0.8914556044042062,
+    2943.9419571427925,
+    1271.5244556831708
+   ],
+   "olcek": 0.891456,
+   "transform_orijin_artboard": [
+    540.94,
+    1271.52
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "67.490 TL\n",
+     "font": "ZonaPro-SemiBold",
+     "punto_ham": 81.66173,
+     "punto_px": 72.8,
+     "leading_ham": 84.09939,
+     "leading_px": 74.97,
+     "oto_leading": false,
+     "tracking": 0,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 0,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": false,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#000000",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "grup": "YAZI",
+   "katman": "1,25 Karat Pırlanta Yakut Yüzük",
+   "bbox_artboard": [
+    318,
+    906,
+    763,
+    994
+   ],
+   "metin": "1,25 Karat\nPırlanta Yakut Yüzük\n",
+   "fontset": [
+    "ZonaPro-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    0.9782073832727736,
+    0.0,
+    0.0,
+    0.9782073832727749,
+    4144.206863683723,
+    940.1040308359752
+   ],
+   "olcek": 0.978207,
+   "transform_orijin_artboard": [
+    539.21,
+    940.1
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "1,25 Karat\nPırlanta Yakut Yüzük\n",
+     "font": "ZonaPro-SemiBold",
+     "punto_ham": 45.09677,
+     "punto_px": 44.11,
+     "leading_ham": 0.01,
+     "leading_px": null,
+     "oto_leading": true,
+     "tracking": 0,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 0,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": false,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#000000",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "grup": "YAZI",
+   "katman": "67.490 TL kopya",
+   "bbox_artboard": [
+    383,
+    1038,
+    699,
+    1102
+   ],
+   "metin": "67.490 TL\n",
+   "fontset": [
+    "ZonaPro-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    0.8041795839735073,
+    0.0,
+    0.0,
+    0.8041795839735097,
+    4145.8930147266565,
+    1086.2407534090025
+   ],
+   "olcek": 0.80418,
+   "transform_orijin_artboard": [
+    540.89,
+    1086.24
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "67.490 TL\n",
+     "font": "ZonaPro-SemiBold",
+     "punto_ham": 81.66173,
+     "punto_px": 65.67,
+     "leading_ham": 84.09939,
+     "leading_px": 67.63,
+     "oto_leading": false,
+     "tracking": 0,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 0,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": true,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#C10230",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "grup": "YAZI",
+   "katman": "67.490 TL",
+   "bbox_artboard": [
+    386,
+    1038,
+    698,
+    1088
+   ],
+   "metin": "67.490 TL\n",
+   "fontset": [
+    "ZonaPro-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    0.8041795839735073,
+    0.0,
+    0.0,
+    0.8041795839735097,
+    4145.8930147266565,
+    1086.2407534090025
+   ],
+   "olcek": 0.80418,
+   "transform_orijin_artboard": [
+    540.89,
+    1086.24
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "67.490 TL\n",
+     "font": "ZonaPro-SemiBold",
+     "punto_ham": 81.66173,
+     "punto_px": 65.67,
+     "leading_ham": 84.09939,
+     "leading_px": 67.63,
+     "oto_leading": false,
+     "tracking": 0,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 0,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": false,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#000000",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "grup": "YAZI",
+   "katman": "SON 90 GÜNÜN EN DÜŞÜK FİYATI kopya",
+   "bbox_artboard": [
+    166,
+    296,
+    914,
+    344
+   ],
+   "metin": "SON 90 GÜNÜN EN DÜŞÜK FİYATI\n",
+   "fontset": [
+    "ZonaPro-SemiBoldItalic",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.9505202749005874,
+    0.0,
+    0.0,
+    1.9505202749006356,
+    4144.657273960127,
+    335.7997034984287
+   ],
+   "olcek": 1.95052,
+   "transform_orijin_artboard": [
+    539.66,
+    335.8
+   ],
+   "hizalama": "orta",
+   "oto_leading_carpan": 1.2,
+   "paragraf": {
+    "SpaceBefore": 0.0,
+    "SpaceAfter": 0.0,
+    "StartIndent": 0.0,
+    "EndIndent": 0.0,
+    "FirstLineIndent": 0.0
+   },
+   "stiller": [
+    {
+     "metin": "SON 90 GÜNÜN EN DÜŞÜK FİYATI\n",
+     "font": "ZonaPro-SemiBoldItalic",
+     "punto_ham": 22.05839,
+     "punto_px": 43.03,
+     "leading_ham": 0.01,
+     "leading_px": null,
+     "oto_leading": true,
+     "tracking": 20,
+     "kerning_oto": true,
+     "baseline_shift": 0.0,
+     "font_caps": 2,
+     "faux_bold": false,
+     "faux_italic": false,
+     "alt_cizgi": false,
+     "ust_cizgi": false,
+     "dolgu": {
+      "hex": "#000000",
+      "alfa": 255
+     },
+     "kontur": null,
+     "kontur_kalinlik": null,
+     "kontur_bayrak": null,
+     "dolgu_bayrak": null,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0
+    }
+   ],
+   "opaklik": 255,
+   "efektler": [],
+   "gorunur": true
+  }
+ ]
+}

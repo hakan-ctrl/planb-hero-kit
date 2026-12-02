@@ -1,0 +1,22 @@
+{
+ "tarih": "2026-10-17",
+ "kaynak": "GA4 'Zen Pırlanta - Web & APP' (90 ve 30 gün, yüzük ürünleri, gelire göre) + zenpirlanta.com ürün sayfaları (fiyat, eski fiyat, görsel). GA4 itemId = sayfadaki satın al düğmesinin data-id değeri.",
+ "pilot": {"kod": "3001692055", "ad": "0,70 Karat Hera Tektaş Pırlanta Yüzük", "ga4_id": "11722", "fiyat": 75990, "eski": 82990,
+           "ga4_90g": {"adet": 15, "gelir": 1197307}, "ga4_30g": {"adet": 2, "gelir": 157682}},
+ "hero": [
+  {"kod": "3001580250", "ad": "0,53 Karat Oval Tektaş Pırlanta Yüzük", "ga4_id": "11166", "fiyat": 52190, "eski": null,
+   "ga4_90g": {"adet": 27, "gelir": 1339071.9}, "ga4_30g": {"adet": 13, "gelir": 644810.45}, "neden": "Oval tasarım, 30 günde 3. sırada; Hera'dan farklı silüet"},
+  {"kod": "3002011095", "ad": "0,32 Karat Lotus Tektaş Pırlanta Yüzük", "ga4_id": "13656", "fiyat": 32990, "eski": 33990,
+   "ga4_90g": {"adet": 36, "gelir": 1159873.9}, "ga4_30g": {"adet": 14, "gelir": 455150.45}, "neden": "Lotus ailesi 30 günde en çok satan seri; GA4'te '0,34 / 0,32 Karat' aynı ürün"},
+  {"kod": "3001644788", "ad": "0,70 Karat Tiara Tektaş Pırlanta Yüzük", "ga4_id": "11407", "fiyat": 75990, "eski": 82990,
+   "ga4_90g": {"adet": 14, "gelir": 1122018}, "ga4_30g": {"adet": 7, "gelir": 557684}, "neden": "Tiara tasarımı, Ekim 26 fiyatıyla 'XX TL yerine' çalışıyor"},
+  {"kod": "3001119517", "ad": "2,55 Karat Pırlanta Blue Topaz Yüzük", "ga4_id": "8941", "fiyat": 21390, "eski": null,
+   "ga4_90g": {"adet": 35, "gelir": 724967}, "ga4_30g": {"adet": 6, "gelir": 124064}, "neden": "En çok satan renkli taşlı yüzük; düşük fiyat noktası. Renkli taş koruması gerekir"}
+ ],
+ "yedek": [
+  {"kod": "3001634168", "ad": "0,50 Karat Hera Tektaş Pırlanta Yüzük", "ga4_id": "10243", "fiyat": 49990, "eski": 59990,
+   "ga4_90g": {"adet": 44, "gelir": 2453689.45}, "ga4_30g": {"adet": 14, "gelir": 745172.45}, "neden": "Gelirde 1. sıra; pilotla aynı Hera tasarımı olduğu için yedekte"},
+  {"kod": "3000954698", "ad": "0,44 Karat Pırlanta Safir Yüzük", "ga4_id": "3853", "fiyat": 16290, "eski": null,
+   "ga4_90g": {"adet": 38, "gelir": 571378.5}, "ga4_30g": null, "neden": "Adette güçlü renkli taş; Blue Topaz yerine"}
+ ]
+}

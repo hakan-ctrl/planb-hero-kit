@@ -1,0 +1,1370 @@
+{
+ "kaynak": "D_HERO_ŞABLON__3_.psd",
+ "tema": "B",
+ "psd_fontlari": [
+  "AdobeInvisFont",
+  "AvianoSansBlack",
+  "AvianoSansBold",
+  "MyriadPro-Regular"
+ ],
+ "yazi_katmanlari": [
+  {
+   "tema": "B",
+   "artboard": "1080x1080_meta",
+   "katman": "Pırlanta Altın Kalp Kolye",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    199,
+    755,
+    881,
+    781
+   ],
+   "metin": "Pırlanta Altın Kalp Kolye",
+   "satir_sayisi": 1,
+   "transform": [
+    1.13855,
+    0.0,
+    -0.0,
+    1.13855,
+    539.02984,
+    784.31269
+   ],
+   "nokta_artboard": [
+    539.03,
+    780.31
+   ],
+   "olcek": 1.13855,
+   "fontset": [
+    "AvianoSansBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "hizalama": "orta",
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "efektler": [],
+   "stil_parcalari": [
+    {
+     "metin": "Pırlanta Altın Kalp Kolye",
+     "font": "AvianoSansBold",
+     "punto_ham": 38.94264,
+     "punto_etkin_px": 44.34,
+     "tracking": 0,
+     "leading_ham": 41.46039,
+     "leading_etkin_px": 47.2,
+     "oto_leading": false,
+     "renk": "#333333",
+     "alt_cizgi": false,
+     "ustu_cizili": false,
+     "sahte_kalin": false,
+     "harf": "tumu_buyuk",
+     "baseline_shift": 0.0,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0,
+     "kerning_oto": true
+    }
+   ]
+  },
+  {
+   "tema": "B",
+   "artboard": "1080x1080_meta",
+   "katman": "8.990 TL",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    381,
+    820,
+    695,
+    878
+   ],
+   "metin": "8.990 TL",
+   "satir_sayisi": 1,
+   "transform": [
+    0.88635,
+    0.0,
+    0.0,
+    0.88635,
+    538.0,
+    865.58335
+   ],
+   "nokta_artboard": [
+    538.0,
+    861.58
+   ],
+   "olcek": 0.88635,
+   "fontset": [
+    "AvianoSansBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "hizalama": "orta",
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "efektler": [],
+   "stil_parcalari": [
+    {
+     "metin": "8.990 TL",
+     "font": "AvianoSansBold",
+     "punto_ham": 81.66173,
+     "punto_etkin_px": 72.38,
+     "tracking": 0,
+     "leading_ham": 73.09939,
+     "leading_etkin_px": 64.79,
+     "oto_leading": false,
+     "renk": "#333333",
+     "alt_cizgi": true,
+     "ustu_cizili": false,
+     "sahte_kalin": false,
+     "harf": "normal",
+     "baseline_shift": 0.0,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0,
+     "kerning_oto": true
+    }
+   ]
+  },
+  {
+   "tema": "B",
+   "artboard": "1080x1080_meta",
+   "katman": "Son 90 Günün En Düşük Fİyatı",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    140,
+    624,
+    940,
+    663
+   ],
+   "metin": "Son 90 Günün En Düşük Fİyatı",
+   "satir_sayisi": 1,
+   "transform": [
+    1.76771,
+    0.0,
+    0.0,
+    1.76771,
+    540.65727,
+    660.12928
+   ],
+   "nokta_artboard": [
+    540.66,
+    656.13
+   ],
+   "olcek": 1.76771,
+   "fontset": [
+    "AvianoSansBlack",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "hizalama": "orta",
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "efektler": [],
+   "stil_parcalari": [
+    {
+     "metin": "Son 90 Günün En Düşük Fİyatı",
+     "font": "AvianoSansBlack",
+     "punto_ham": 24.6535,
+     "punto_etkin_px": 43.58,
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_etkin_px": 0.02,
+     "oto_leading": true,
+     "renk": "#333333",
+     "alt_cizgi": false,
+     "ustu_cizili": false,
+     "sahte_kalin": false,
+     "harf": "tumu_buyuk",
+     "baseline_shift": 0.0,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0,
+     "kerning_oto": true
+    }
+   ]
+  },
+  {
+   "tema": "B",
+   "artboard": "1080x1350_meta",
+   "katman": "Pırlanta Altın Kalp Kolye",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    283,
+    880,
+    792,
+    965
+   ],
+   "metin": "Pırlanta\\nAltın Kalp Kolye",
+   "satir_sayisi": 2,
+   "transform": [
+    1.31554,
+    0.0,
+    -0.0,
+    1.31554,
+    1740.87217,
+    913.66763
+   ],
+   "nokta_artboard": [
+    538.87,
+    909.67
+   ],
+   "olcek": 1.31554,
+   "fontset": [
+    "AvianoSansBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "hizalama": "orta",
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "efektler": [],
+   "stil_parcalari": [
+    {
+     "metin": "Pırlanta\\nAltın Kalp Kolye",
+     "font": "AvianoSansBold",
+     "punto_ham": 38.94264,
+     "punto_etkin_px": 51.23,
+     "tracking": 0,
+     "leading_ham": 41.46039,
+     "leading_etkin_px": 54.54,
+     "oto_leading": false,
+     "renk": "#333333",
+     "alt_cizgi": false,
+     "ustu_cizili": false,
+     "sahte_kalin": false,
+     "harf": "tumu_buyuk",
+     "baseline_shift": 0.0,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0,
+     "kerning_oto": true
+    }
+   ]
+  },
+  {
+   "tema": "B",
+   "artboard": "1080x1350_meta",
+   "katman": "8.990 TL",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    359,
+    1024,
+    721,
+    1091
+   ],
+   "metin": "8.990 TL",
+   "satir_sayisi": 1,
+   "transform": [
+    1.02414,
+    0.0,
+    0.0,
+    1.02414,
+    1741.68223,
+    1075.57242
+   ],
+   "nokta_artboard": [
+    539.68,
+    1071.57
+   ],
+   "olcek": 1.02414,
+   "fontset": [
+    "AvianoSansBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "hizalama": "orta",
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "efektler": [],
+   "stil_parcalari": [
+    {
+     "metin": "8.990 TL",
+     "font": "AvianoSansBold",
+     "punto_ham": 81.66173,
+     "punto_etkin_px": 83.63,
+     "tracking": 0,
+     "leading_ham": 73.09939,
+     "leading_etkin_px": 74.86,
+     "oto_leading": false,
+     "renk": "#333333",
+     "alt_cizgi": true,
+     "ustu_cizili": false,
+     "sahte_kalin": false,
+     "harf": "normal",
+     "baseline_shift": 0.0,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0,
+     "kerning_oto": true
+    }
+   ]
+  },
+  {
+   "tema": "B",
+   "artboard": "1080x1350_meta",
+   "katman": "Son 90 Günün En Düşük Fİyatı",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    140,
+    744,
+    940,
+    783
+   ],
+   "metin": "Son 90 Günün En Düşük Fİyatı",
+   "satir_sayisi": 1,
+   "transform": [
+    1.76771,
+    0.0,
+    0.0,
+    1.76771,
+    1742.65727,
+    780.12928
+   ],
+   "nokta_artboard": [
+    540.66,
+    776.13
+   ],
+   "olcek": 1.76771,
+   "fontset": [
+    "AvianoSansBlack",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "hizalama": "orta",
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "efektler": [],
+   "stil_parcalari": [
+    {
+     "metin": "Son 90 Günün En Düşük Fİyatı",
+     "font": "AvianoSansBlack",
+     "punto_ham": 24.6535,
+     "punto_etkin_px": 43.58,
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_etkin_px": 0.02,
+     "oto_leading": true,
+     "renk": "#333333",
+     "alt_cizgi": false,
+     "ustu_cizili": false,
+     "sahte_kalin": false,
+     "harf": "tumu_buyuk",
+     "baseline_shift": 0.0,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0,
+     "kerning_oto": true
+    }
+   ]
+  },
+  {
+   "tema": "B",
+   "artboard": "1080x1920_meta_story",
+   "katman": "Pırlanta Altın Kalp Kolye",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    283,
+    1130,
+    792,
+    1215
+   ],
+   "metin": "Pırlanta\\nAltın Kalp Kolye",
+   "satir_sayisi": 2,
+   "transform": [
+    1.31554,
+    0.0,
+    -0.0,
+    1.31554,
+    2941.87217,
+    1159.66763
+   ],
+   "nokta_artboard": [
+    538.87,
+    1159.67
+   ],
+   "olcek": 1.31554,
+   "fontset": [
+    "AvianoSansBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "hizalama": "orta",
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "efektler": [],
+   "stil_parcalari": [
+    {
+     "metin": "Pırlanta\\nAltın Kalp Kolye",
+     "font": "AvianoSansBold",
+     "punto_ham": 38.94264,
+     "punto_etkin_px": 51.23,
+     "tracking": 0,
+     "leading_ham": 41.46039,
+     "leading_etkin_px": 54.54,
+     "oto_leading": false,
+     "renk": "#333333",
+     "alt_cizgi": false,
+     "ustu_cizili": false,
+     "sahte_kalin": false,
+     "harf": "tumu_buyuk",
+     "baseline_shift": 0.0,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0,
+     "kerning_oto": true
+    }
+   ]
+  },
+  {
+   "tema": "B",
+   "artboard": "1080x1920_meta_story",
+   "katman": "8.990 TL",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    359,
+    1274,
+    721,
+    1341
+   ],
+   "metin": "8.990 TL",
+   "satir_sayisi": 1,
+   "transform": [
+    1.02414,
+    0.0,
+    0.0,
+    1.02414,
+    2942.68223,
+    1321.57242
+   ],
+   "nokta_artboard": [
+    539.68,
+    1321.57
+   ],
+   "olcek": 1.02414,
+   "fontset": [
+    "AvianoSansBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "hizalama": "orta",
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "efektler": [],
+   "stil_parcalari": [
+    {
+     "metin": "8.990 TL",
+     "font": "AvianoSansBold",
+     "punto_ham": 81.66173,
+     "punto_etkin_px": 83.63,
+     "tracking": 0,
+     "leading_ham": 73.09939,
+     "leading_etkin_px": 74.86,
+     "oto_leading": false,
+     "renk": "#333333",
+     "alt_cizgi": true,
+     "ustu_cizili": false,
+     "sahte_kalin": false,
+     "harf": "normal",
+     "baseline_shift": 0.0,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0,
+     "kerning_oto": true
+    }
+   ]
+  },
+  {
+   "tema": "B",
+   "artboard": "1080x1920_meta_story",
+   "katman": "Son 90 Günün En Düşük Fİyatı",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    140,
+    994,
+    940,
+    1033
+   ],
+   "metin": "Son 90 Günün En Düşük Fİyatı",
+   "satir_sayisi": 1,
+   "transform": [
+    1.76771,
+    0.0,
+    0.0,
+    1.76771,
+    2943.65727,
+    1026.12928
+   ],
+   "nokta_artboard": [
+    540.66,
+    1026.13
+   ],
+   "olcek": 1.76771,
+   "fontset": [
+    "AvianoSansBlack",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "hizalama": "orta",
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "efektler": [],
+   "stil_parcalari": [
+    {
+     "metin": "Son 90 Günün En Düşük Fİyatı",
+     "font": "AvianoSansBlack",
+     "punto_ham": 24.6535,
+     "punto_etkin_px": 43.58,
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_etkin_px": 0.02,
+     "oto_leading": true,
+     "renk": "#333333",
+     "alt_cizgi": false,
+     "ustu_cizili": false,
+     "sahte_kalin": false,
+     "harf": "tumu_buyuk",
+     "baseline_shift": 0.0,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0,
+     "kerning_oto": true
+    }
+   ]
+  },
+  {
+   "tema": "B",
+   "artboard": "1080x1920_meta_reels",
+   "katman": "Pırlanta Altın Kalp Kolye",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    199,
+    966,
+    881,
+    992
+   ],
+   "metin": "Pırlanta Altın Kalp Kolye",
+   "satir_sayisi": 1,
+   "transform": [
+    1.13855,
+    0.0,
+    -0.0,
+    1.13855,
+    4144.02984,
+    991.31269
+   ],
+   "nokta_artboard": [
+    539.03,
+    991.31
+   ],
+   "olcek": 1.13855,
+   "fontset": [
+    "AvianoSansBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "hizalama": "orta",
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "efektler": [],
+   "stil_parcalari": [
+    {
+     "metin": "Pırlanta Altın Kalp Kolye",
+     "font": "AvianoSansBold",
+     "punto_ham": 38.94264,
+     "punto_etkin_px": 44.34,
+     "tracking": 0,
+     "leading_ham": 41.46039,
+     "leading_etkin_px": 47.2,
+     "oto_leading": false,
+     "renk": "#333333",
+     "alt_cizgi": false,
+     "ustu_cizili": false,
+     "sahte_kalin": false,
+     "harf": "tumu_buyuk",
+     "baseline_shift": 0.0,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0,
+     "kerning_oto": true
+    }
+   ]
+  },
+  {
+   "tema": "B",
+   "artboard": "1080x1920_meta_reels",
+   "katman": "8.990 TL",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    381,
+    1031,
+    695,
+    1089
+   ],
+   "metin": "8.990 TL",
+   "satir_sayisi": 1,
+   "transform": [
+    0.88635,
+    0.0,
+    0.0,
+    0.88635,
+    4143.0,
+    1072.58335
+   ],
+   "nokta_artboard": [
+    538.0,
+    1072.58
+   ],
+   "olcek": 0.88635,
+   "fontset": [
+    "AvianoSansBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "hizalama": "orta",
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "efektler": [],
+   "stil_parcalari": [
+    {
+     "metin": "8.990 TL",
+     "font": "AvianoSansBold",
+     "punto_ham": 81.66173,
+     "punto_etkin_px": 72.38,
+     "tracking": 0,
+     "leading_ham": 73.09939,
+     "leading_etkin_px": 64.79,
+     "oto_leading": false,
+     "renk": "#333333",
+     "alt_cizgi": true,
+     "ustu_cizili": false,
+     "sahte_kalin": false,
+     "harf": "normal",
+     "baseline_shift": 0.0,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0,
+     "kerning_oto": true
+    }
+   ]
+  },
+  {
+   "tema": "B",
+   "artboard": "1080x1920_meta_reels",
+   "katman": "Son 90 Günün En Düşük Fİyatı",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    140,
+    835,
+    940,
+    874
+   ],
+   "metin": "Son 90 Günün En Düşük Fİyatı",
+   "satir_sayisi": 1,
+   "transform": [
+    1.76771,
+    0.0,
+    0.0,
+    1.76771,
+    4145.65727,
+    867.12928
+   ],
+   "nokta_artboard": [
+    540.66,
+    867.13
+   ],
+   "olcek": 1.76771,
+   "fontset": [
+    "AvianoSansBlack",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "hizalama": "orta",
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "efektler": [],
+   "stil_parcalari": [
+    {
+     "metin": "Son 90 Günün En Düşük Fİyatı",
+     "font": "AvianoSansBlack",
+     "punto_ham": 24.6535,
+     "punto_etkin_px": 43.58,
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_etkin_px": 0.02,
+     "oto_leading": true,
+     "renk": "#333333",
+     "alt_cizgi": false,
+     "ustu_cizili": false,
+     "sahte_kalin": false,
+     "harf": "tumu_buyuk",
+     "baseline_shift": 0.0,
+     "yatay_olcek": 1.0,
+     "dikey_olcek": 1.0,
+     "kerning_oto": true
+    }
+   ]
+  }
+ ],
+ "diger_katman_efektleri": [
+  {
+   "artboard": "1080x1080_meta",
+   "katman": "Katman 92",
+   "tur": "pixel",
+   "grup": "TEMA",
+   "bbox_artboard": [
+    0,
+    656,
+    1080,
+    1080
+   ],
+   "efektler": [
+    {
+     "tur": "GradientOverlay",
+     "etkin": true,
+     "blend_mode": "norm",
+     "opacity": 100.0,
+     "angle": -75.0,
+     "gradient": {
+      "Nm  ": "Özel",
+      "GrdF": "GrdF.CstS",
+      "Intr": 4096.0,
+      "Clrs": [
+       {
+        "Clr ": {
+         "Rd  ": 247.0001220703125,
+         "Grn ": 227.00042724609375,
+         "Bl  ": 149.99771118164062
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 0,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 201.99691772460938,
+         "Grn ": 173.99734497070312,
+         "Bl  ": 71.0028076171875
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 716,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 243.99627685546875,
+         "Grn ": 223.00048828125,
+         "Bl  ": 143.997802734375
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 1677,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 211.99676513671875,
+         "Grn ": 183.9971923828125,
+         "Bl  ": 85.99868774414062
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 2461,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 207.996826171875,
+         "Grn ": 179.00115966796875,
+         "Bl  ": 77.99880981445312
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 3422,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 245.99624633789062,
+         "Grn ": 225.00045776367188,
+         "Bl  ": 147.99774169921875
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 4070,
+        "Mdpn": 50
+       }
+      ],
+      "Trns": [
+       {
+        "Opct": 100.0,
+        "Lctn": 0,
+        "Mdpn": 50
+       },
+       {
+        "Opct": 100.0,
+        "Lctn": 4096,
+        "Mdpn": 50
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "katman": "Layer 581 kopya 2",
+   "tur": "smartobject",
+   "grup": "TEMA",
+   "bbox_artboard": [
+    0,
+    331,
+    1080,
+    1490
+   ],
+   "efektler": []
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "katman": "Color Fill 1 kopya",
+   "tur": "solidcolorfill",
+   "grup": "TEMA",
+   "bbox_artboard": [
+    0,
+    609,
+    1152,
+    674
+   ],
+   "efektler": [
+    {
+     "tur": "GradientOverlay",
+     "etkin": true,
+     "blend_mode": "norm",
+     "opacity": 100.0,
+     "angle": 0.0,
+     "gradient": {
+      "Nm  ": "Özel",
+      "GrdF": "GrdF.CstS",
+      "Intr": 4096.0,
+      "Clrs": [
+       {
+        "Clr ": {
+         "Rd  ": 184.00000423192978,
+         "Grn ": 169.97276812791824,
+         "Bl  ": 72.87937492132187
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 0,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 220.00000208616257,
+         "Grn ": 205.97665697336197,
+         "Bl  ": 107.84436151385307
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 1301,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 184.00000423192978,
+         "Grn ": 169.97276812791824,
+         "Bl  ": 72.87937492132187
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 2691,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 220.00000208616257,
+         "Grn ": 205.97665697336197,
+         "Bl  ": 107.84436151385307
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 4096,
+        "Mdpn": 50
+       }
+      ],
+      "Trns": [
+       {
+        "Opct": 100.0,
+        "Lctn": 0,
+        "Mdpn": 50
+       },
+       {
+        "Opct": 100.0,
+        "Lctn": 4096,
+        "Mdpn": 50
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "katman": "Vektör Akıllı Nesne",
+   "tur": "smartobject",
+   "grup": "LOGO",
+   "bbox_artboard": [
+    335,
+    961,
+    744,
+    1024
+   ],
+   "efektler": [
+    {
+     "tur": "ColorOverlay",
+     "etkin": true,
+     "blend_mode": "norm",
+     "opacity": 100.0,
+     "color": {
+      "Rd  ": 51.00311279296875,
+      "Grn ": 51.00311279296875,
+      "Bl  ": 51.00311279296875
+     }
+    }
+   ]
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "katman": "Layer 581 kopya 2",
+   "tur": "smartobject",
+   "grup": "TEMA",
+   "bbox_artboard": [
+    0,
+    576,
+    1080,
+    1735
+   ],
+   "efektler": []
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "katman": "Color Fill 1 kopya",
+   "tur": "solidcolorfill",
+   "grup": "TEMA",
+   "bbox_artboard": [
+    -39,
+    729,
+    1113,
+    794
+   ],
+   "efektler": [
+    {
+     "tur": "GradientOverlay",
+     "etkin": true,
+     "blend_mode": "norm",
+     "opacity": 100.0,
+     "angle": 0.0,
+     "gradient": {
+      "Nm  ": "Özel",
+      "GrdF": "GrdF.CstS",
+      "Intr": 4096.0,
+      "Clrs": [
+       {
+        "Clr ": {
+         "Rd  ": 184.00000423192978,
+         "Grn ": 169.97276812791824,
+         "Bl  ": 72.87937492132187
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 0,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 220.00000208616257,
+         "Grn ": 205.97665697336197,
+         "Bl  ": 107.84436151385307
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 1301,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 184.00000423192978,
+         "Grn ": 169.97276812791824,
+         "Bl  ": 72.87937492132187
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 2691,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 220.00000208616257,
+         "Grn ": 205.97665697336197,
+         "Bl  ": 107.84436151385307
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 4096,
+        "Mdpn": 50
+       }
+      ],
+      "Trns": [
+       {
+        "Opct": 100.0,
+        "Lctn": 0,
+        "Mdpn": 50
+       },
+       {
+        "Opct": 100.0,
+        "Lctn": 4096,
+        "Mdpn": 50
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "katman": "Vektör Akıllı Nesne",
+   "tur": "smartobject",
+   "grup": "LOGO",
+   "bbox_artboard": [
+    335,
+    1218,
+    744,
+    1281
+   ],
+   "efektler": [
+    {
+     "tur": "ColorOverlay",
+     "etkin": true,
+     "blend_mode": "norm",
+     "opacity": 100.0,
+     "color": {
+      "Rd  ": 51.00311279296875,
+      "Grn ": 51.00311279296875,
+      "Bl  ": 51.00311279296875
+     }
+    }
+   ]
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "katman": "Katman 92",
+   "tur": "pixel",
+   "grup": "TEMA",
+   "bbox_artboard": [
+    -18,
+    986,
+    1097,
+    2014
+   ],
+   "efektler": [
+    {
+     "tur": "GradientOverlay",
+     "etkin": true,
+     "blend_mode": "norm",
+     "opacity": 100.0,
+     "angle": -75.0,
+     "gradient": {
+      "Nm  ": "Özel",
+      "GrdF": "GrdF.CstS",
+      "Intr": 4096.0,
+      "Clrs": [
+       {
+        "Clr ": {
+         "Rd  ": 247.0001220703125,
+         "Grn ": 227.00042724609375,
+         "Bl  ": 149.99771118164062
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 0,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 201.99691772460938,
+         "Grn ": 173.99734497070312,
+         "Bl  ": 71.0028076171875
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 716,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 243.99627685546875,
+         "Grn ": 223.00048828125,
+         "Bl  ": 143.997802734375
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 1677,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 211.99676513671875,
+         "Grn ": 183.9971923828125,
+         "Bl  ": 85.99868774414062
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 2461,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 207.996826171875,
+         "Grn ": 179.00115966796875,
+         "Bl  ": 77.99880981445312
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 3422,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 245.99624633789062,
+         "Grn ": 225.00045776367188,
+         "Bl  ": 147.99774169921875
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 4070,
+        "Mdpn": 50
+       }
+      ],
+      "Trns": [
+       {
+        "Opct": 100.0,
+        "Lctn": 0,
+        "Mdpn": 50
+       },
+       {
+        "Opct": 100.0,
+        "Lctn": 4096,
+        "Mdpn": 50
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "katman": "Layer 581 kopya 2",
+   "tur": "smartobject",
+   "grup": "TEMA",
+   "bbox_artboard": [
+    0,
+    997,
+    1080,
+    2156
+   ],
+   "efektler": []
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "katman": "Color Fill 1 kopya",
+   "tur": "solidcolorfill",
+   "grup": "TEMA",
+   "bbox_artboard": [
+    -39,
+    979,
+    1113,
+    1044
+   ],
+   "efektler": [
+    {
+     "tur": "GradientOverlay",
+     "etkin": true,
+     "blend_mode": "norm",
+     "opacity": 100.0,
+     "angle": 0.0,
+     "gradient": {
+      "Nm  ": "Özel",
+      "GrdF": "GrdF.CstS",
+      "Intr": 4096.0,
+      "Clrs": [
+       {
+        "Clr ": {
+         "Rd  ": 184.00000423192978,
+         "Grn ": 169.97276812791824,
+         "Bl  ": 72.87937492132187
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 0,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 220.00000208616257,
+         "Grn ": 205.97665697336197,
+         "Bl  ": 107.84436151385307
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 1301,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 184.00000423192978,
+         "Grn ": 169.97276812791824,
+         "Bl  ": 72.87937492132187
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 2691,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 220.00000208616257,
+         "Grn ": 205.97665697336197,
+         "Bl  ": 107.84436151385307
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 4096,
+        "Mdpn": 50
+       }
+      ],
+      "Trns": [
+       {
+        "Opct": 100.0,
+        "Lctn": 0,
+        "Mdpn": 50
+       },
+       {
+        "Opct": 100.0,
+        "Lctn": 4096,
+        "Mdpn": 50
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "katman": "Vektör Akıllı Nesne",
+   "tur": "smartobject",
+   "grup": "LOGO",
+   "bbox_artboard": [
+    335,
+    1468,
+    744,
+    1531
+   ],
+   "efektler": [
+    {
+     "tur": "ColorOverlay",
+     "etkin": true,
+     "blend_mode": "norm",
+     "opacity": 100.0,
+     "color": {
+      "Rd  ": 51.00311279296875,
+      "Grn ": 51.00311279296875,
+      "Bl  ": 51.00311279296875
+     }
+    }
+   ]
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "katman": "Layer 581 kopya 2",
+   "tur": "smartobject",
+   "grup": "TEMA",
+   "bbox_artboard": [
+    0,
+    853,
+    1080,
+    2012
+   ],
+   "efektler": []
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "katman": "Color Fill 1 kopya",
+   "tur": "solidcolorfill",
+   "grup": "TEMA",
+   "bbox_artboard": [
+    -39,
+    820,
+    1113,
+    885
+   ],
+   "efektler": [
+    {
+     "tur": "GradientOverlay",
+     "etkin": true,
+     "blend_mode": "norm",
+     "opacity": 100.0,
+     "angle": 0.0,
+     "gradient": {
+      "Nm  ": "Özel",
+      "GrdF": "GrdF.CstS",
+      "Intr": 4096.0,
+      "Clrs": [
+       {
+        "Clr ": {
+         "Rd  ": 184.00000423192978,
+         "Grn ": 169.97276812791824,
+         "Bl  ": 72.87937492132187
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 0,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 220.00000208616257,
+         "Grn ": 205.97665697336197,
+         "Bl  ": 107.84436151385307
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 1301,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 184.00000423192978,
+         "Grn ": 169.97276812791824,
+         "Bl  ": 72.87937492132187
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 2691,
+        "Mdpn": 50
+       },
+       {
+        "Clr ": {
+         "Rd  ": 220.00000208616257,
+         "Grn ": 205.97665697336197,
+         "Bl  ": 107.84436151385307
+        },
+        "Type": "Clry.UsrS",
+        "Lctn": 4096,
+        "Mdpn": 50
+       }
+      ],
+      "Trns": [
+       {
+        "Opct": 100.0,
+        "Lctn": 0,
+        "Mdpn": 50
+       },
+       {
+        "Opct": 100.0,
+        "Lctn": 4096,
+        "Mdpn": 50
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "katman": "Vektör Akıllı Nesne",
+   "tur": "smartobject",
+   "grup": "LOGO",
+   "bbox_artboard": [
+    336,
+    1172,
+    744,
+    1235
+   ],
+   "efektler": [
+    {
+     "tur": "ColorOverlay",
+     "etkin": true,
+     "blend_mode": "norm",
+     "opacity": 100.0,
+     "color": {
+      "Rd  ": 51.00311279296875,
+      "Grn ": 51.00311279296875,
+      "Bl  ": 51.00311279296875
+     }
+    }
+   ]
+  }
+ ]
+}

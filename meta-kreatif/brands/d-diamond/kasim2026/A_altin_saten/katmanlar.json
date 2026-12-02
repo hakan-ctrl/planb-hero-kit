@@ -1,0 +1,606 @@
+[
+ {
+  "artboard": "1080x1080_meta",
+  "sira": 1,
+  "grup": "TEMA",
+  "ad": "Katman 92",
+  "tur": "pixel",
+  "gorunur": true,
+  "bbox_abs": [
+   0,
+   660,
+   1080,
+   1084
+  ],
+  "bbox_artboard": [
+   0,
+   656,
+   1080,
+   1080
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "01_TEMA_Katman_92.png",
+  "png_kirpilmamis": "01_TEMA_Katman_92_tam.png"
+ },
+ {
+  "artboard": "1080x1080_meta",
+  "sira": 2,
+  "grup": "TEMA",
+  "ad": "Color Fill 1 kopya",
+  "tur": "solidcolorfill",
+  "gorunur": true,
+  "bbox_abs": [
+   -39,
+   613,
+   1113,
+   678
+  ],
+  "bbox_artboard": [
+   -39,
+   609,
+   1113,
+   674
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "02_TEMA_Color_Fill_1_kopya.png"
+ },
+ {
+  "artboard": "1080x1080_meta",
+  "sira": 3,
+  "grup": "LOGO",
+  "ad": "Vektör Akıllı Nesne",
+  "tur": "smartobject",
+  "gorunur": true,
+  "bbox_abs": [
+   335,
+   965,
+   744,
+   1028
+  ],
+  "bbox_artboard": [
+   335,
+   961,
+   744,
+   1024
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "03_LOGO_Vektor_Akilli_Nesne.png",
+  "png_kirpilmamis": "03_LOGO_Vektor_Akilli_Nesne_tam.png",
+  "akilli_nesne": {
+   "dosya": "Vektör Akıllı Nesnesi.ai",
+   "tur": "pdf",
+   "boyut": null
+  }
+ },
+ {
+  "artboard": "1080x1080_meta",
+  "sira": 4,
+  "grup": "YAZI",
+  "ad": "Pırlanta Altın Kalp Kolye ",
+  "tur": "type",
+  "gorunur": true,
+  "bbox_abs": [
+   199,
+   759,
+   881,
+   785
+  ],
+  "bbox_artboard": [
+   199,
+   755,
+   881,
+   781
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "04_YAZI_Pirlanta_Altin_Kalp_Kolye.png"
+ },
+ {
+  "artboard": "1080x1080_meta",
+  "sira": 5,
+  "grup": "YAZI",
+  "ad": "8.990 TL ",
+  "tur": "type",
+  "gorunur": true,
+  "bbox_abs": [
+   381,
+   824,
+   695,
+   882
+  ],
+  "bbox_artboard": [
+   381,
+   820,
+   695,
+   878
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "05_YAZI_8990_TL.png"
+ },
+ {
+  "artboard": "1080x1080_meta",
+  "sira": 6,
+  "grup": "YAZI",
+  "ad": "Son 90 Günün En Düşük Fİyatı",
+  "tur": "type",
+  "gorunur": true,
+  "bbox_abs": [
+   140,
+   628,
+   940,
+   667
+  ],
+  "bbox_artboard": [
+   140,
+   624,
+   940,
+   663
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "06_YAZI_Son_90_Gunun_En_Dusuk_FIyati.png"
+ },
+ {
+  "artboard": "1080x1350_meta",
+  "sira": 1,
+  "grup": "TEMA",
+  "ad": "Katman 92",
+  "tur": "pixel",
+  "gorunur": true,
+  "bbox_abs": [
+   1184,
+   740,
+   2299,
+   1354
+  ],
+  "bbox_artboard": [
+   -18,
+   736,
+   1097,
+   1350
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "01_TEMA_Katman_92.png",
+  "png_kirpilmamis": "01_TEMA_Katman_92_tam.png"
+ },
+ {
+  "artboard": "1080x1350_meta",
+  "sira": 2,
+  "grup": "TEMA",
+  "ad": "Color Fill 1 kopya",
+  "tur": "solidcolorfill",
+  "gorunur": true,
+  "bbox_abs": [
+   1163,
+   733,
+   2315,
+   798
+  ],
+  "bbox_artboard": [
+   -39,
+   729,
+   1113,
+   794
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "02_TEMA_Color_Fill_1_kopya.png"
+ },
+ {
+  "artboard": "1080x1350_meta",
+  "sira": 3,
+  "grup": "LOGO",
+  "ad": "Vektör Akıllı Nesne",
+  "tur": "smartobject",
+  "gorunur": true,
+  "bbox_abs": [
+   1537,
+   1222,
+   1946,
+   1285
+  ],
+  "bbox_artboard": [
+   335,
+   1218,
+   744,
+   1281
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "03_LOGO_Vektor_Akilli_Nesne.png",
+  "png_kirpilmamis": "03_LOGO_Vektor_Akilli_Nesne_tam.png",
+  "akilli_nesne": {
+   "dosya": "Vektör Akıllı Nesnesi.ai",
+   "tur": "pdf",
+   "boyut": null
+  }
+ },
+ {
+  "artboard": "1080x1350_meta",
+  "sira": 4,
+  "grup": "YAZI",
+  "ad": "Pırlanta Altın Kalp Kolye ",
+  "tur": "type",
+  "gorunur": true,
+  "bbox_abs": [
+   1485,
+   884,
+   1994,
+   969
+  ],
+  "bbox_artboard": [
+   283,
+   880,
+   792,
+   965
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "04_YAZI_Pirlanta_Altin_Kalp_Kolye.png"
+ },
+ {
+  "artboard": "1080x1350_meta",
+  "sira": 5,
+  "grup": "YAZI",
+  "ad": "8.990 TL ",
+  "tur": "type",
+  "gorunur": true,
+  "bbox_abs": [
+   1561,
+   1028,
+   1923,
+   1095
+  ],
+  "bbox_artboard": [
+   359,
+   1024,
+   721,
+   1091
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "05_YAZI_8990_TL.png"
+ },
+ {
+  "artboard": "1080x1350_meta",
+  "sira": 6,
+  "grup": "YAZI",
+  "ad": "Son 90 Günün En Düşük Fİyatı",
+  "tur": "type",
+  "gorunur": true,
+  "bbox_abs": [
+   1342,
+   748,
+   2142,
+   787
+  ],
+  "bbox_artboard": [
+   140,
+   744,
+   940,
+   783
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "06_YAZI_Son_90_Gunun_En_Dusuk_FIyati.png"
+ },
+ {
+  "artboard": "1080x1920_meta_story",
+  "sira": 1,
+  "grup": "TEMA",
+  "ad": "Katman 92",
+  "tur": "pixel",
+  "gorunur": true,
+  "bbox_abs": [
+   2385,
+   986,
+   3500,
+   2014
+  ],
+  "bbox_artboard": [
+   -18,
+   986,
+   1097,
+   2014
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "01_TEMA_Katman_92.png",
+  "png_kirpilmamis": "01_TEMA_Katman_92_tam.png"
+ },
+ {
+  "artboard": "1080x1920_meta_story",
+  "sira": 2,
+  "grup": "TEMA",
+  "ad": "Color Fill 1 kopya",
+  "tur": "solidcolorfill",
+  "gorunur": true,
+  "bbox_abs": [
+   2364,
+   979,
+   3516,
+   1044
+  ],
+  "bbox_artboard": [
+   -39,
+   979,
+   1113,
+   1044
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "02_TEMA_Color_Fill_1_kopya.png"
+ },
+ {
+  "artboard": "1080x1920_meta_story",
+  "sira": 3,
+  "grup": "LOGO",
+  "ad": "Vektör Akıllı Nesne",
+  "tur": "smartobject",
+  "gorunur": true,
+  "bbox_abs": [
+   2738,
+   1468,
+   3147,
+   1531
+  ],
+  "bbox_artboard": [
+   335,
+   1468,
+   744,
+   1531
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "03_LOGO_Vektor_Akilli_Nesne.png",
+  "png_kirpilmamis": "03_LOGO_Vektor_Akilli_Nesne_tam.png",
+  "akilli_nesne": {
+   "dosya": "Vektör Akıllı Nesnesi.ai",
+   "tur": "pdf",
+   "boyut": null
+  }
+ },
+ {
+  "artboard": "1080x1920_meta_story",
+  "sira": 4,
+  "grup": "YAZI",
+  "ad": "Pırlanta Altın Kalp Kolye ",
+  "tur": "type",
+  "gorunur": true,
+  "bbox_abs": [
+   2686,
+   1130,
+   3195,
+   1215
+  ],
+  "bbox_artboard": [
+   283,
+   1130,
+   792,
+   1215
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "04_YAZI_Pirlanta_Altin_Kalp_Kolye.png"
+ },
+ {
+  "artboard": "1080x1920_meta_story",
+  "sira": 5,
+  "grup": "YAZI",
+  "ad": "8.990 TL ",
+  "tur": "type",
+  "gorunur": true,
+  "bbox_abs": [
+   2762,
+   1274,
+   3124,
+   1341
+  ],
+  "bbox_artboard": [
+   359,
+   1274,
+   721,
+   1341
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "05_YAZI_8990_TL.png"
+ },
+ {
+  "artboard": "1080x1920_meta_story",
+  "sira": 6,
+  "grup": "YAZI",
+  "ad": "Son 90 Günün En Düşük Fİyatı",
+  "tur": "type",
+  "gorunur": true,
+  "bbox_abs": [
+   2543,
+   994,
+   3343,
+   1033
+  ],
+  "bbox_artboard": [
+   140,
+   994,
+   940,
+   1033
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "06_YAZI_Son_90_Gunun_En_Dusuk_FIyati.png"
+ },
+ {
+  "artboard": "1080x1920_meta_reels",
+  "sira": 1,
+  "grup": "TEMA",
+  "ad": "Katman 92",
+  "tur": "pixel",
+  "gorunur": true,
+  "bbox_abs": [
+   3605,
+   867,
+   4685,
+   1920
+  ],
+  "bbox_artboard": [
+   0,
+   867,
+   1080,
+   1920
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "01_TEMA_Katman_92.png",
+  "png_kirpilmamis": "01_TEMA_Katman_92_tam.png"
+ },
+ {
+  "artboard": "1080x1920_meta_reels",
+  "sira": 2,
+  "grup": "TEMA",
+  "ad": "Color Fill 1 kopya",
+  "tur": "solidcolorfill",
+  "gorunur": true,
+  "bbox_abs": [
+   3566,
+   820,
+   4718,
+   885
+  ],
+  "bbox_artboard": [
+   -39,
+   820,
+   1113,
+   885
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "02_TEMA_Color_Fill_1_kopya.png"
+ },
+ {
+  "artboard": "1080x1920_meta_reels",
+  "sira": 3,
+  "grup": "LOGO",
+  "ad": "Vektör Akıllı Nesne",
+  "tur": "smartobject",
+  "gorunur": true,
+  "bbox_abs": [
+   3941,
+   1172,
+   4349,
+   1235
+  ],
+  "bbox_artboard": [
+   336,
+   1172,
+   744,
+   1235
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "03_LOGO_Vektor_Akilli_Nesne.png",
+  "png_kirpilmamis": "03_LOGO_Vektor_Akilli_Nesne_tam.png",
+  "akilli_nesne": {
+   "dosya": "Vektör Akıllı Nesnesi.ai",
+   "tur": "pdf",
+   "boyut": null
+  }
+ },
+ {
+  "artboard": "1080x1920_meta_reels",
+  "sira": 4,
+  "grup": "YAZI",
+  "ad": "Pırlanta Altın Kalp Kolye ",
+  "tur": "type",
+  "gorunur": true,
+  "bbox_abs": [
+   3804,
+   966,
+   4486,
+   992
+  ],
+  "bbox_artboard": [
+   199,
+   966,
+   881,
+   992
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "04_YAZI_Pirlanta_Altin_Kalp_Kolye.png"
+ },
+ {
+  "artboard": "1080x1920_meta_reels",
+  "sira": 5,
+  "grup": "YAZI",
+  "ad": "8.990 TL ",
+  "tur": "type",
+  "gorunur": true,
+  "bbox_abs": [
+   3986,
+   1031,
+   4300,
+   1089
+  ],
+  "bbox_artboard": [
+   381,
+   1031,
+   695,
+   1089
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "05_YAZI_8990_TL.png"
+ },
+ {
+  "artboard": "1080x1920_meta_reels",
+  "sira": 6,
+  "grup": "YAZI",
+  "ad": "Son 90 Günün En Düşük Fİyatı",
+  "tur": "type",
+  "gorunur": true,
+  "bbox_abs": [
+   3745,
+   835,
+   4545,
+   874
+  ],
+  "bbox_artboard": [
+   140,
+   835,
+   940,
+   874
+  ],
+  "opaklik": 255,
+  "karisim": "NORMAL",
+  "clip": false,
+  "png": "06_YAZI_Son_90_Gunun_En_Dusuk_FIyati.png"
+ }
+]

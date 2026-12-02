@@ -1,0 +1,6 @@
+[
+ {"ad": "r1", "metin": "SON", "box": [920, 473, 965, 488], "cap": [473, 488], "agirlik": ["Regular","SemiBold"]},
+ {"ad": "r2", "metin": "90 GÜNÜN", "box": [885, 494, 1000, 514], "cap": [499, 514], "agirlik": ["Bold","SemiBold"]},
+ {"ad": "r3", "metin": "EN DÜŞÜK", "box": [889, 522, 997, 544], "cap": [526, 541], "agirlik": ["Regular","SemiBold"]},
+ {"ad": "r4", "metin": "FİYATI", "box": [911, 548, 969, 566], "cap": [552, 566], "agirlik": ["Regular","SemiBold"]}
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "ad": "baslik1",
+  "metin": "IŞILTISI BÜYÜK,",
+  "agirlik": "Bold",
+  "boyut": 73,
+  "harf_araligi_px": 1.47,
+  "tracking_binde": 20.2,
+  "baseline": 297,
+  "pen_x": 236.0,
+  "ink_cx": 547.5,
+  "iou": 0.614
+ },
+ {
+  "ad": "baslik2",
+  "metin": "FİYATI ŞİMDİ DAHA ÖZEL",
+  "agirlik": "Regular",
+  "boyut": 64,
+  "harf_araligi_px": -1.28,
+  "tracking_binde": -19.9,
+  "baseline": 363,
+  "pen_x": 122.0,
+  "ink_cx": 549.0,
+  "iou": 0.532
+ },
+ {
+  "ad": "hap_kalin",
+  "metin": "SON 90 GÜNÜN",
+  "agirlik": "Bold",
+  "boyut": 35,
+  "harf_araligi_px": -0.75,
+  "tracking_binde": -21.3,
+  "baseline": 958,
+  "pen_x": 234.0,
+  "ink_cx": 377.5,
+  "iou": 0.7
+ },
+ {
+  "ad": "hap_ince",
+  "metin": "EN DÜŞÜK FİYATI",
+  "agirlik": "Regular",
+  "boyut": 35,
+  "harf_araligi_px": -0.59,
+  "tracking_binde": -16.7,
+  "baseline": 958,
+  "pen_x": 534.0,
+  "ink_cx": 691.0,
+  "iou": 0.565
+ },
+ {
+  "ad": "urun",
+  "metin": "0,50 KARAT TEKTAŞ PIRLANTA YÜZÜK",
+  "agirlik": "Bold",
+  "boyut": 35,
+  "harf_araligi_px": -0.04,
+  "tracking_binde": -1.1,
+  "baseline": 1033,
+  "pen_x": 185.0,
+  "ink_cx": 539.0,
+  "iou": 0.593
+ },
+ {
+  "ad": "eski",
+  "metin": "49.990 TL",
+  "agirlik": "Regular",
+  "boyut": 45,
+  "harf_araligi_px": -1.25,
+  "tracking_binde": -27.8,
+  "baseline": 1098,
+  "pen_x": 275.0,
+  "ink_cx": 382.0,
+  "iou": 0.391
+ },
+ {
+  "ad": "yeni",
+  "metin": "45.990 TL",
+  "agirlik": "Bold",
+  "boyut": 59,
+  "harf_araligi_px": -0.35,
+  "tracking_binde": -5.9,
+  "baseline": 1098,
+  "pen_x": 516.0,
+  "ink_cx": 658.0,
+  "iou": 0.74
+ }
+]

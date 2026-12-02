@@ -1,0 +1,574 @@
+{
+ "name": "D Diamond — Kasım Fırsatları · Packshot + rozet solda · bileklik geniş",
+ "brand": "d-diamond",
+ "note": "Ekim 26 ile aynı yerleşim ve metinler. Fark: zemin + ışık + ürün tek AI sahnesinden gelir. Ürün packshot referansıyla yeniden çizilir: taş sayısı, tırnak şekli, halo ve gravür her üretimde karşılaştırılır.",
+ "strict_safe_zone": true,
+ "fonts": {
+  "regular": {
+   "file": "fonts/AvianoSansRegular.otf",
+   "kern": true
+  },
+  "bold": {
+   "file": "fonts/AvianoSansBold.otf",
+   "kern": true
+  },
+  "bold_kalin": {
+   "file": "fonts/AvianoSansBold.otf",
+   "kern": true,
+   "stroke": 16
+  }
+ },
+ "colors": {
+  "yazi": "#343432",
+  "logo": "#53575A",
+  "beyaz": "#FFFFFF",
+  "sampanya": "#E3D57A"
+ },
+ "price_format": {
+  "pattern": "{amount} TL",
+  "thousands": ".",
+  "decimal_sep": ",",
+  "decimals": 0
+ },
+ "sabit_veri": {
+  "baslik1": "Işıltısı Büyük,",
+  "baslik2": "Fiyatı Şimdi Daha Özel"
+ },
+ "assets": {
+  "logo_dark": "logo_dark.png",
+  "logo_light": "logo_light.png",
+  "zemin_1x1": "firsat/zemin_1x1.png",
+  "zemin_4x5": "firsat/zemin_4x5.png",
+  "zemin_9x16": "firsat/zemin_9x16.png",
+  "bf_badge": "kasim_firsat/dd_badge.png"
+ },
+ "asset_secimi": {
+  "alan": "rozet",
+  "varsayilan": null,
+  "secenekler": {
+   "son90": {
+    "hap_1x1": "firsat/hap_son90_1x1.png",
+    "hap_4x5": "firsat/hap_son90_4x5.png",
+    "hap_9x16": "firsat/hap_son90_9x16.png"
+   },
+   "son30": {
+    "hap_1x1": "firsat/hap_son30_1x1.png",
+    "hap_4x5": "firsat/hap_son30_4x5.png",
+    "hap_9x16": "firsat/hap_son30_9x16.png"
+   },
+   "rozetsiz": {
+    "hap_1x1": null,
+    "hap_4x5": null,
+    "hap_9x16": null
+   }
+  }
+ },
+ "formats": {
+  "1x1": {
+   "background": "sampanya",
+   "slots": [
+    {
+     "type": "text",
+     "field": "baslik1",
+     "font": "bold_kalin",
+     "size": 75,
+     "min_size": 56,
+     "tracking": 5.0,
+     "baseline": 118,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "yazi",
+     "box": [
+      65,
+      62,
+      950,
+      71
+     ],
+     "stroke": true
+    },
+    {
+     "type": "text",
+     "field": "baslik2",
+     "font": "regular",
+     "size": 64,
+     "min_size": 48,
+     "tracking": -19.9,
+     "baseline": 183,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "yazi",
+     "box": [
+      65,
+      135,
+      950,
+      61
+     ]
+    },
+    {
+     "type": "image",
+     "field": "hap_1x1",
+     "box": [
+      169,
+      675,
+      743,
+      80
+     ]
+    },
+    {
+     "type": "text",
+     "field": "urun",
+     "font": "bold",
+     "size": 40,
+     "min_size": 30,
+     "tracking": -17.0,
+     "baseline": 810,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": true,
+     "color": "yazi",
+     "box": [
+      65,
+      780,
+      950,
+      38
+     ]
+    },
+    {
+     "type": "price_row",
+     "center_x": 540,
+     "baseline": 882,
+     "gap": 31,
+     "old": {
+      "font": "regular",
+      "size": 47,
+      "tracking": -5.0,
+      "color": "yazi",
+      "strike": {
+       "color": "yazi",
+       "at": 0.46,
+       "width_ratio": 0.074,
+       "pad_l": -1,
+       "pad_r": 1
+      }
+     },
+     "current": {
+      "font": "bold",
+      "size": 63,
+      "tracking": 7.5,
+      "color": "yazi"
+     },
+     "box": [
+      65,
+      812,
+      950,
+      80
+     ],
+     "min_scale": 0.75
+    },
+    {
+     "type": "image",
+     "field": "logo",
+     "variant": "dark",
+     "overlay_variant": "dark",
+     "box": [
+      343,
+      944,
+      395,
+      60
+     ]
+    },
+    {
+     "type": "image",
+     "field": "bf_badge",
+     "box": [
+      40,
+      232,
+      240,
+      161
+     ]
+    }
+   ]
+  },
+  "4x5": {
+   "background": "sampanya",
+   "slots": [
+    {
+     "type": "text",
+     "field": "baslik1",
+     "font": "bold_kalin",
+     "size": 81,
+     "min_size": 61,
+     "tracking": 5.0,
+     "baseline": 166,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "yazi",
+     "box": [
+      65,
+      105,
+      950,
+      77
+     ],
+     "stroke": true
+    },
+    {
+     "type": "text",
+     "field": "baslik2",
+     "font": "regular",
+     "size": 69,
+     "min_size": 52,
+     "tracking": -19.9,
+     "baseline": 237,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "yazi",
+     "box": [
+      65,
+      185,
+      950,
+      66
+     ]
+    },
+    {
+     "type": "image",
+     "field": "hap_4x5",
+     "box": [
+      141,
+      899,
+      799,
+      86
+     ]
+    },
+    {
+     "type": "text",
+     "field": "urun",
+     "font": "bold",
+     "size": 43,
+     "min_size": 32,
+     "tracking": -17.0,
+     "baseline": 1044,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": true,
+     "color": "yazi",
+     "box": [
+      65,
+      1012,
+      950,
+      41
+     ]
+    },
+    {
+     "type": "price_row",
+     "center_x": 540,
+     "baseline": 1122,
+     "gap": 33,
+     "old": {
+      "font": "regular",
+      "size": 51,
+      "tracking": -5.0,
+      "color": "yazi",
+      "strike": {
+       "color": "yazi",
+       "at": 0.46,
+       "width_ratio": 0.074,
+       "pad_l": -1,
+       "pad_r": 1
+      }
+     },
+     "current": {
+      "font": "bold",
+      "size": 68,
+      "tracking": 7.5,
+      "color": "yazi"
+     },
+     "box": [
+      65,
+      1047,
+      950,
+      86
+     ],
+     "min_scale": 0.75
+    },
+    {
+     "type": "image",
+     "field": "logo",
+     "variant": "dark",
+     "overlay_variant": "dark",
+     "box": [
+      343,
+      1211,
+      395,
+      60
+     ]
+    },
+    {
+     "type": "image",
+     "field": "bf_badge",
+     "box": [
+      40,
+      342,
+      255,
+      171
+     ]
+    }
+   ]
+  },
+  "9x16": {
+   "background": "sampanya",
+   "slots": [
+    {
+     "type": "text",
+     "field": "baslik1",
+     "font": "bold_kalin",
+     "size": 75,
+     "min_size": 56,
+     "tracking": 5.0,
+     "baseline": 327,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "yazi",
+     "box": [
+      65,
+      271,
+      950,
+      71
+     ],
+     "stroke": true
+    },
+    {
+     "type": "text",
+     "field": "baslik2",
+     "font": "regular",
+     "size": 64,
+     "min_size": 48,
+     "tracking": -19.9,
+     "baseline": 393,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "yazi",
+     "box": [
+      65,
+      345,
+      950,
+      61
+     ]
+    },
+    {
+     "type": "image",
+     "field": "hap_9x16",
+     "box": [
+      203,
+      940,
+      674,
+      73
+     ]
+    },
+    {
+     "type": "text",
+     "field": "urun",
+     "font": "bold",
+     "size": 36,
+     "min_size": 27,
+     "tracking": -17.0,
+     "baseline": 1063,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": true,
+     "color": "yazi",
+     "box": [
+      65,
+      1036,
+      950,
+      34
+     ]
+    },
+    {
+     "type": "price_row",
+     "center_x": 540,
+     "baseline": 1128,
+     "gap": 28,
+     "old": {
+      "font": "regular",
+      "size": 43,
+      "tracking": -5.0,
+      "color": "yazi",
+      "strike": {
+       "color": "yazi",
+       "at": 0.46,
+       "width_ratio": 0.074,
+       "pad_l": -1,
+       "pad_r": 1
+      }
+     },
+     "current": {
+      "font": "bold",
+      "size": 57,
+      "tracking": 7.5,
+      "color": "yazi"
+     },
+     "box": [
+      65,
+      1065,
+      950,
+      72
+     ],
+     "min_scale": 0.75
+    },
+    {
+     "type": "image",
+     "field": "logo",
+     "variant": "dark",
+     "overlay_variant": "dark",
+     "box": [
+      319,
+      1180,
+      442,
+      68
+     ]
+    },
+    {
+     "type": "image",
+     "field": "bf_badge",
+     "box": [
+      65,
+      510,
+      255,
+      171
+     ]
+    }
+   ]
+  }
+ },
+ "fields": {
+  "urun": "Ürün adı, siteden tek satır: '0,50 Karat Tektaş Pırlanta Yüzük' (Türkçe büyük harf otomatik).",
+  "price": "Güncel fiyat (TL, tam sayı) — kalın",
+  "old_price": "Eski fiyat, üstü çizili. Sitede eski fiyat görünmüyor: brief'ten verilir; yoksa yalnız güncel fiyat ortalanır.",
+  "rozet": "Zorunlu seçim, varsayılan yok: 'son90' | 'son30' | 'rozetsiz'. Ürün sayfasında bu rozet olmadığı için her işte Sahip seçer; seçilmezse iş üretilmez.",
+  "baslik1": "Varsayılan 'Işıltısı Büyük,' (Ekim 26); işte değiştirilebilir.",
+  "baslik2": "Varsayılan 'Fiyatı Şimdi Daha Özel'; işte değiştirilebilir.",
+  "_sabit": "Hap kutusu görünümü, logo, fontlar ve tüm konumlar değişmez; zemin, ışık ve ürün AI sahnesinden gelir.",
+  "urun_tarifi": "İsteğe bağlı: Higgsfield için İngilizce ürün tarifi (taş, tırnak, halo, omuz, gravür). Verilmezse packshot'a bakılarak yazılır."
+ },
+ "video": {
+  "audio": "audio/DD_Jingle.aac",
+  "fps": 30,
+  "max_seconds": 10,
+  "audio_fade_out": 1.0
+ },
+ "surum": {
+  "ad": "Ekim 26 · Yüzük",
+  "kaynak": "sablon_ekim26.json",
+  "tarih": "2026-10-17",
+  "icerik": "Ekim 26 metin katmanı birebir; zemin, ışık ve ürün Higgsfield sahnesi: Ekim 26 0,50 yüzüğünün açısı, 1,00 ct topaz pilotunun zemini. Kilit referansı 0,50 Tektaş. Yalnız yüzükler için."
+ },
+ "uretim": {
+  "motor": "kod",
+  "sahne": "plaka",
+  "kaydir": {},
+  "urun_alani": {
+   "1x1": {
+    "cx": 540,
+    "taban": 621,
+    "max_w": 880,
+    "max_h": 230,
+    "ust": 194
+   },
+   "4x5": {
+    "cx": 540,
+    "taban": 792,
+    "max_w": 900,
+    "max_h": 260,
+    "ust": 278
+   },
+   "9x16": {
+    "cx": 540,
+    "taban": 888,
+    "max_w": 880,
+    "max_h": 260,
+    "ust": 391
+   }
+  },
+  "kacin": {
+   "1x1": [
+    [
+     160.0,
+     312,
+     184.5
+    ]
+   ],
+   "4x5": [
+    [
+     167.5,
+     427,
+     193.5
+    ]
+   ],
+   "9x16": [
+    [
+     192.5,
+     596,
+     193.5
+    ]
+   ]
+  },
+  "nefes_payi_px": 48,
+  "guvenli_alan": {
+   "1x1": [
+    40,
+    40,
+    1040,
+    1040
+   ],
+   "4x5": [
+    40,
+    40,
+    1040,
+    1310
+   ],
+   "9x16": [
+    65,
+    270,
+    1015,
+    1248
+   ]
+  },
+  "yerlesim_kurali": "Ürün maskesi her sabit öğeden (başlık, hap, ürün adı, fiyat, logo) en az nefes_payi_px uzakta ve guvenli_alan içinde. Hedef urun_alani kuralı; sığmazsa ortada küçült (en çok %20), sonra dikey kaydır (±60 px), sonra küçült. İşe özel: is.json 'yerlesim'.",
+  "video": [
+   "1x1",
+   "4x5",
+   "9x16"
+  ],
+  "video_hareket": "sabit",
+  "not": "Sahne tek 9:16 master'dan 3 formata kırpılır (ai_sahne_hazirla.py); plakalar son kanvas koordinatındadır.",
+  "zemin_bos": {
+   "1x1": "firsat/kasim_zemin_1x1.png",
+   "4x5": "firsat/kasim_zemin_4x5.png",
+   "9x16": "firsat/kasim_zemin_9x16.png"
+  }
+ }
+}

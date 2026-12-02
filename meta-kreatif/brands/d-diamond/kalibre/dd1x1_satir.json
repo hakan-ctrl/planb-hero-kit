@@ -1,0 +1,9 @@
+[
+ {"ad": "baslik1", "metin": "IŞILTISI BÜYÜK,", "box": [241, 65, 854, 127], "cap": [76, 116], "agirlik": ["Bold","Regular"]},
+ {"ad": "baslik2", "metin": "FİYATI ŞİMDİ DAHA ÖZEL", "box": [130, 138, 968, 192], "cap": [148, 182], "agirlik": ["Regular","Bold"]},
+ {"ad": "hap_kalin", "metin": "SON 90 GÜNÜN", "box": [203, 700, 519, 733], "cap": [706, 727], "agirlik": ["Bold"]},
+ {"ad": "hap_ince", "metin": "EN DÜŞÜK FİYATI", "box": [538, 700, 878, 733], "cap": [706, 727], "agirlik": ["Regular"]},
+ {"ad": "urun", "metin": "0,50 KARAT TEKTAŞ PIRLANTA YÜZÜK", "box": [146, 782, 934, 815], "cap": [788, 809], "agirlik": ["Regular","Bold"]},
+ {"ad": "eski", "metin": "49.990 TL", "box": [251, 846, 481, 882], "cap": [855, 881], "agirlik": ["Regular","Bold"]},
+ {"ad": "yeni", "metin": "45.990 TL", "box": [515, 846, 825, 882], "cap": [846, 881], "agirlik": ["Bold","Regular"]}
+]

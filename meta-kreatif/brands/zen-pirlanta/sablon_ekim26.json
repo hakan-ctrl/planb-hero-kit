@@ -1,0 +1,459 @@
+{
+ "name": "Zen Pırlanta — Ekim 26 · Hero (metin katmanı)",
+ "brand": "zen-pirlanta",
+ "note": "Ekim 26 'Şimdi Çok Avantajlı' hero düzeni. Metinler kodla, Zona Pro ile; rozet ve logo sabit görsel. Zemin bu şablonda ajans finalinin metinsiz plakasıdır (önizleme ve doğrulama için); üretim AI şablonuyla (sablon_ekim26_yuzuk.json) yapılır.",
+ "strict_safe_zone": true,
+ "fonts": {
+  "regular": {
+   "file": "fonts/ZonaPro-Regular-TR.ttf",
+   "kern": true
+  },
+  "bold": {
+   "file": "fonts/ZonaPro-Bold.otf",
+   "kern": true
+  }
+ },
+ "colors": {
+  "white": "#FFFFFF",
+  "kirmizi": "#C10230",
+  "bordo": "#4A0912",
+  "siyah": "#070102"
+ },
+ "price_format": {
+  "pattern": "{amount} TL",
+  "thousands": ".",
+  "decimal_sep": ",",
+  "decimals": 0
+ },
+ "sabit_veri": {
+  "slogan": "Şimdi Çok Avantajlı"
+ },
+ "veri_bol": [
+  {
+   "from": "urun",
+   "pattern": "(?i)^(\\d+(?:[.,]\\d+)?\\s*(?:karat|ct)\\.?)\\s+(.+)$",
+   "fields": [
+    "urun_ct",
+    "urun_adi"
+   ]
+  }
+ ],
+ "assets": {
+  "logo_light": "logo_light.png",
+  "logo_dark": "logo_dark.png",
+  "zemin_1x1": "firsat/zemin_1x1.png",
+  "zemin_4x5": "firsat/zemin_4x5.png",
+  "zemin_9x16": "firsat/zemin_9x16.png"
+ },
+ "asset_secimi": {
+  "alan": "rozet",
+  "varsayilan": null,
+  "secenekler": {
+   "son90": {
+    "rozet": "firsat/rozet_son90.png"
+   },
+   "son30": {
+    "rozet": "firsat/rozet_son30.png"
+   },
+   "rozetsiz": {
+    "rozet": null
+   }
+  }
+ },
+ "formats": {
+  "1x1": {
+   "background": "siyah",
+   "background_image": "zemin_1x1",
+   "slots": [
+    {
+     "type": "image",
+     "field": "rozet",
+     "box": [
+      854,
+      430,
+      179,
+      179
+     ]
+    },
+    {
+     "type": "text",
+     "field": "urun_ct",
+     "font": "regular",
+     "size": 42,
+     "min_size": 34,
+     "tracking": -24.3,
+     "baseline": 118,
+     "center_x": 540.0,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "white",
+     "box": [
+      65,
+      82,
+      950,
+      47
+     ]
+    },
+    {
+     "type": "text",
+     "field": "urun_adi",
+     "font": "bold",
+     "size": 58,
+     "min_size": 44,
+     "tracking": -25.9,
+     "baseline": 181,
+     "center_x": 539.5,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": true,
+     "color": "white",
+     "box": [
+      65,
+      131,
+      950,
+      65
+     ]
+    },
+    {
+     "type": "text",
+     "field": "slogan",
+     "font": "regular",
+     "size": 51,
+     "min_size": 40,
+     "tracking": -15.3,
+     "baseline": 249,
+     "center_x": 538.5,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "white",
+     "box": [
+      65,
+      205,
+      950,
+      57
+     ]
+    },
+    {
+     "type": "price_row",
+     "center_x": 539.5,
+     "baseline": 348,
+     "gap": 17,
+     "old": {
+      "font": "regular",
+      "size": 44,
+      "tracking": -36.4,
+      "baseline": 356,
+      "pattern": "{amount} TL yerine",
+      "color": "white"
+     },
+     "current": {
+      "font": "bold",
+      "size": 61,
+      "tracking": -41.4,
+      "underline": {
+       "y": 8,
+       "kalinlik": 3,
+       "pad_l": 2,
+       "pad_r": 0,
+       "color": "kirmizi"
+      },
+      "color": "white"
+     },
+     "box": [
+      65,
+      286,
+      950,
+      80
+     ],
+     "min_scale": 0.75
+    },
+    {
+     "type": "image",
+     "field": "logo",
+     "variant": "light",
+     "overlay_variant": "light",
+     "box": [
+      468,
+      936,
+      144,
+      81
+     ]
+    }
+   ]
+  },
+  "4x5": {
+   "background": "siyah",
+   "background_image": "zemin_4x5",
+   "slots": [
+    {
+     "type": "image",
+     "field": "rozet",
+     "box": [
+      854,
+      475,
+      179,
+      179
+     ]
+    },
+    {
+     "type": "text",
+     "field": "urun_ct",
+     "font": "regular",
+     "size": 42,
+     "min_size": 34,
+     "tracking": -24.3,
+     "baseline": 163,
+     "center_x": 540.0,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "white",
+     "box": [
+      65,
+      127,
+      950,
+      47
+     ]
+    },
+    {
+     "type": "text",
+     "field": "urun_adi",
+     "font": "bold",
+     "size": 58,
+     "min_size": 44,
+     "tracking": -25.9,
+     "baseline": 226,
+     "center_x": 539.5,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": true,
+     "color": "white",
+     "box": [
+      65,
+      176,
+      950,
+      65
+     ]
+    },
+    {
+     "type": "text",
+     "field": "slogan",
+     "font": "regular",
+     "size": 51,
+     "min_size": 40,
+     "tracking": -15.3,
+     "baseline": 294,
+     "center_x": 538.5,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "white",
+     "box": [
+      65,
+      250,
+      950,
+      57
+     ]
+    },
+    {
+     "type": "price_row",
+     "center_x": 539.5,
+     "baseline": 393,
+     "gap": 17,
+     "old": {
+      "font": "regular",
+      "size": 44,
+      "tracking": -36.4,
+      "baseline": 401,
+      "pattern": "{amount} TL yerine",
+      "color": "white"
+     },
+     "current": {
+      "font": "bold",
+      "size": 61,
+      "tracking": -41.4,
+      "underline": {
+       "y": 8,
+       "kalinlik": 3,
+       "pad_l": 2,
+       "pad_r": 0,
+       "color": "kirmizi"
+      },
+      "color": "white"
+     },
+     "box": [
+      65,
+      331,
+      950,
+      80
+     ],
+     "min_scale": 0.75
+    },
+    {
+     "type": "image",
+     "field": "logo",
+     "variant": "light",
+     "overlay_variant": "light",
+     "box": [
+      468,
+      1194,
+      144,
+      81
+     ]
+    }
+   ]
+  },
+  "9x16": {
+   "background": "siyah",
+   "background_image": "zemin_9x16",
+   "slots": [
+    {
+     "type": "image",
+     "field": "rozet",
+     "box": [
+      824,
+      618,
+      179,
+      179
+     ]
+    },
+    {
+     "type": "text",
+     "field": "urun_ct",
+     "font": "regular",
+     "size": 42,
+     "min_size": 34,
+     "tracking": -24.3,
+     "baseline": 306,
+     "center_x": 540.0,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "white",
+     "box": [
+      65,
+      270,
+      950,
+      47
+     ]
+    },
+    {
+     "type": "text",
+     "field": "urun_adi",
+     "font": "bold",
+     "size": 58,
+     "min_size": 44,
+     "tracking": -25.9,
+     "baseline": 369,
+     "center_x": 539.5,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": true,
+     "color": "white",
+     "box": [
+      65,
+      319,
+      950,
+      65
+     ]
+    },
+    {
+     "type": "text",
+     "field": "slogan",
+     "font": "regular",
+     "size": 51,
+     "min_size": 40,
+     "tracking": -15.3,
+     "baseline": 437,
+     "center_x": 538.5,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "white",
+     "box": [
+      65,
+      393,
+      950,
+      57
+     ]
+    },
+    {
+     "type": "price_row",
+     "center_x": 539.5,
+     "baseline": 536,
+     "gap": 17,
+     "old": {
+      "font": "regular",
+      "size": 44,
+      "tracking": -36.4,
+      "baseline": 544,
+      "pattern": "{amount} TL yerine",
+      "color": "white"
+     },
+     "current": {
+      "font": "bold",
+      "size": 61,
+      "tracking": -41.4,
+      "underline": {
+       "y": 8,
+       "kalinlik": 3,
+       "pad_l": 2,
+       "pad_r": 0,
+       "color": "kirmizi"
+      },
+      "color": "white"
+     },
+     "box": [
+      65,
+      474,
+      950,
+      80
+     ],
+     "min_scale": 0.75
+    },
+    {
+     "type": "image",
+     "field": "logo",
+     "variant": "light",
+     "overlay_variant": "light",
+     "box": [
+      468,
+      1166,
+      144,
+      81
+     ]
+    }
+   ]
+  }
+ },
+ "fields": {
+  "urun": "Ürün adı tek metin, siteden: '0,70 Karat Tektaş Pırlanta Yüzük' -> üst satır '0,70 KARAT', kalın satır 'TEKTAŞ PIRLANTA YÜZÜK' (Türkçe büyük harf otomatik). Karat yoksa tek kalın satır. İstenirse urun_ct / urun_adi ayrı verilir.",
+  "price": "Güncel fiyat (TL, tam sayı) — kalın, altı kırmızı çizgili",
+  "old_price": "Eski fiyat: 'XX.XXX TL yerine'. Verilmezse veya güncelden büyük değilse yalnız güncel fiyat ortalanır.",
+  "rozet": "Zorunlu seçim, varsayılan yok: 'son90' | 'son30' | 'rozetsiz'. Ürün sayfasında bu rozet olmadığı için her işte Sahip seçer; seçilmezse iş üretilmez.",
+  "slogan": "Varsayılan 'Şimdi Çok Avantajlı' (Ekim 26); işte değiştirilebilir.",
+  "_sabit": "Logo, rozet görünümü, fontlar ve tüm konumlar değişmez."
+ },
+ "video": {
+  "audio": "audio/Zen_Jingle.aac",
+  "fps": 30,
+  "max_seconds": 10,
+  "audio_fade_out": 1.0
+ },
+ "surum": {
+  "ad": "Ekim 26 · Hero",
+  "kaynak": "Meta Ekim 26 finalleri (z7 1:1, z6 9:16)",
+  "tarih": "2026-10-17"
+ }
+}

@@ -1,0 +1,514 @@
+{
+ "name": "Blue Diamond — Blue Friday 12-27 Kasım · Yüzük (AI sahne, Ekim 26 · Yüzük'ün kilitsiz kopyası)",
+ "brand": "blue-diamond",
+ "note": "Ekim 26 ile aynı yerleşim ve metinler. Fark: zemin + ışık + ürün tek AI sahnesinden gelir (lacivert stüdyo, bokeh, saten-parlak yüzey, yumuşak gölge). Ürün packshot referansıyla yeniden çizilir: taş sayısı, tırnak şekli ve gravür her üretimde ürün fotoğrafıyla karşılaştırılır.",
+ "strict_safe_zone": true,
+ "fonts": {
+  "head_light": {
+   "file": "fonts/NotoSerifDisplay-Italic.ttf",
+   "axes": {
+    "wght": 430,
+    "wdth": 100
+   }
+  },
+  "head_bold": {
+   "file": "fonts/SourceSerif4-Italic.ttf",
+   "axes": {
+    "wght": 800,
+    "opsz": 60
+   },
+   "word_space": 90
+  },
+  "price": {
+   "file": "fonts/LibreCaslonDisplay-Regular.ttf",
+   "stroke": 12.5
+  },
+  "price_old": {
+   "file": "fonts/LibreCaslonDisplay-Regular.ttf",
+   "stroke": 8
+  }
+ },
+ "colors": {
+  "white": "#FFFFFF",
+  "navy": "#002856",
+  "kirmizi": "#A00000",
+  "cizgi": "#840000"
+ },
+ "price_format": {
+  "pattern": "{amount} TL",
+  "thousands": ".",
+  "decimal_sep": ",",
+  "decimals": 0
+ },
+ "assets": {
+  "logo_dark": "logo_dark.png",
+  "logo_light": "logo_light.png",
+  "zemin_1x1": "firsat/zemin_1x1.png",
+  "kutu_1x1": "firsat/kutu_1x1.png",
+  "rozet_1x1": "firsat/rozet_1x1.png",
+  "zemin_4x5": "firsat/zemin_4x5.png",
+  "kutu_4x5": "firsat/kutu_4x5.png",
+  "rozet_4x5": "firsat/rozet_4x5.png",
+  "zemin_9x16": "firsat/zemin_9x16_sz.png",
+  "kutu_9x16": "firsat/kutu_9x16.png",
+  "rozet_9x16": "firsat/rozet_9x16.png"
+ },
+ "formats": {
+  "1x1": {
+   "background": "navy",
+   "background_image": "zemin_1x1",
+   "slots": [
+    {
+     "type": "image",
+     "field": "rozet_1x1",
+     "box": [
+      828,
+      209,
+      207,
+      206
+     ]
+    },
+    {
+     "type": "image",
+     "field": "kutu_1x1",
+     "box": [
+      299,
+      749,
+      476,
+      44
+     ]
+    },
+    {
+     "type": "text_runs",
+     "field": "urun",
+     "color": "white",
+     "runs": [
+      {
+       "field": "urun_ct",
+       "font": "head_light",
+       "size": 84,
+       "tracking": -25.5
+      },
+      {
+       "field": "urun_adi",
+       "font": "head_bold",
+       "size": 94,
+       "tracking": -36.4
+      }
+     ],
+     "split": {
+      "from": "urun",
+      "pattern": "^(\\d+(?:[.,]\\d+)?\\s*ct\\.?)\\s+(.+)$"
+     },
+     "gap": 16.8,
+     "baseline": 164,
+     "center_x": 541.5,
+     "box": [
+      65,
+      87,
+      950,
+      109
+     ],
+     "min_scale": 0.7
+    },
+    {
+     "type": "price_row",
+     "center_x": 540.0,
+     "baseline": 873,
+     "gap": 60,
+     "current": {
+      "font": "price",
+      "size": 73,
+      "tracking": -11.9,
+      "color": "white"
+     },
+     "old": {
+      "font": "price_old",
+      "size": 50,
+      "tracking": -58.3,
+      "color": "white",
+      "baseline": 875,
+      "strike": {
+       "color": "cizgi",
+       "at": 0.502,
+       "width_ratio": 0.117,
+       "pad_l": 0,
+       "pad_r": 2
+      }
+     },
+     "box": [
+      65,
+      807,
+      950,
+      81
+     ],
+     "min_scale": 0.75
+    },
+    {
+     "type": "image",
+     "field": "logo",
+     "variant": "light",
+     "overlay_variant": "light",
+     "box": [
+      339,
+      938,
+      404,
+      85
+     ]
+    }
+   ]
+  },
+  "4x5": {
+   "background": "navy",
+   "background_image": "zemin_4x5",
+   "slots": [
+    {
+     "type": "image",
+     "field": "rozet_4x5",
+     "box": [
+      804,
+      324,
+      207,
+      206
+     ]
+    },
+    {
+     "type": "image",
+     "field": "kutu_4x5",
+     "box": [
+      293,
+      936,
+      496,
+      46
+     ]
+    },
+    {
+     "type": "text_runs",
+     "field": "urun",
+     "color": "white",
+     "runs": [
+      {
+       "field": "urun_ct",
+       "font": "head_light",
+       "size": 104,
+       "tracking": -25.9
+      },
+      {
+       "field": "urun_adi",
+       "font": "head_bold",
+       "size": 118,
+       "tracking": -42.1
+      }
+     ],
+     "split": {
+      "from": "urun",
+      "pattern": "^(\\d+(?:[.,]\\d+)?\\s*ct\\.?)\\s+(.+)$"
+     },
+     "gap": 20.4,
+     "baseline": 207,
+     "center_x": 542.0,
+     "box": [
+      65,
+      113,
+      950,
+      130
+     ],
+     "min_scale": 0.7
+    },
+    {
+     "type": "price_row",
+     "center_x": 543.5,
+     "baseline": 1066,
+     "gap": 62,
+     "current": {
+      "font": "price",
+      "size": 77,
+      "tracking": -16.2,
+      "color": "white"
+     },
+     "old": {
+      "font": "price_old",
+      "size": 52,
+      "tracking": -54.9,
+      "color": "white",
+      "baseline": 1068,
+      "strike": {
+       "color": "cizgi",
+       "at": 0.494,
+       "width_ratio": 0.118,
+       "pad_l": 0,
+       "pad_r": 2
+      }
+     },
+     "box": [
+      65,
+      998,
+      950,
+      83
+     ],
+     "min_scale": 0.75
+    },
+    {
+     "type": "image",
+     "field": "logo",
+     "variant": "light",
+     "overlay_variant": "light",
+     "box": [
+      301,
+      1155,
+      486,
+      104
+     ]
+    }
+   ]
+  },
+  "9x16": {
+   "background": "navy",
+   "background_image": "zemin_9x16",
+   "slots": [
+    {
+     "type": "image",
+     "field": "rozet_9x16",
+     "box": [
+      785,
+      501,
+      189,
+      190
+     ]
+    },
+    {
+     "type": "image",
+     "field": "kutu_9x16",
+     "box": [
+      321,
+      968,
+      439,
+      41
+     ]
+    },
+    {
+     "type": "text_runs",
+     "field": "urun",
+     "color": "white",
+     "runs": [
+      {
+       "field": "urun_ct",
+       "font": "head_light",
+       "size": 80,
+       "tracking": -29.6
+      },
+      {
+       "field": "urun_adi",
+       "font": "head_bold",
+       "size": 88,
+       "tracking": -27.2
+      }
+     ],
+     "split": {
+      "from": "urun",
+      "pattern": "^(\\d+(?:[.,]\\d+)?\\s*ct\\.?)\\s+(.+)$"
+     },
+     "gap": 16.3,
+     "baseline": 378,
+     "center_x": 541.5,
+     "box": [
+      65,
+      304,
+      950,
+      106
+     ],
+     "min_scale": 0.7
+    },
+    {
+     "type": "price_row",
+     "center_x": 542.5,
+     "baseline": 1084,
+     "gap": 55,
+     "current": {
+      "font": "price",
+      "size": 66,
+      "tracking": 0.6,
+      "color": "white"
+     },
+     "old": {
+      "font": "price_old",
+      "size": 46,
+      "tracking": -55.5,
+      "color": "white",
+      "baseline": 1086,
+      "strike": {
+       "color": "cizgi",
+       "at": 0.5,
+       "width_ratio": 0.124,
+       "pad_l": 0,
+       "pad_r": 1
+      }
+     },
+     "box": [
+      65,
+      1022,
+      950,
+      77
+     ],
+     "min_scale": 0.75
+    },
+    {
+     "type": "image",
+     "field": "logo",
+     "variant": "light",
+     "overlay_variant": "light",
+     "box": [
+      324,
+      1156,
+      432,
+      92
+     ]
+    }
+   ]
+  }
+ },
+ "fields": {
+  "urun": "Ürün adı tek metin: '0,70 ct Tektaş' -> ince '0,70 ct' + kalın 'Tektaş' otomatik bölünür. ct yoksa tamamı kalın. İstenirse urun_ct / urun_adi ayrı verilir.",
+  "price": "Güncel fiyat (TL, tam sayı)",
+  "old_price": "Eski fiyat, üstü kırmızı çizili. Verilmezse veya güncelden büyük değilse yalnız güncel fiyat ortalanır.",
+  "_sabit": "Kırmızı kutu (yalnız rakamı rozete göre), 3 taksit rozeti, logo ve tüm konumlar değişmez; zemin, ışık ve ürün AI sahnesinden gelir.",
+  "kirmizi_kutu": "Ürün sayfasındaki fiyat rozetine göre: 'son90' (SON 90 GÜNÜN EN DÜŞÜK FİYATI, varsayılan) | 'son10' (SON 10 GÜNÜN EN DÜŞÜK FİYATI). Rozet yoksa iş üretilmez, Sahip'e sorulur.",
+  "urun_tarifi": "İsteğe bağlı: Higgsfield için İngilizce ürün tarifi (taş, tırnak, omuz taşları, band, gravür). Verilmezse packshot'a bakılarak yazılır."
+ },
+ "asset_secimi": {
+  "alan": "kirmizi_kutu",
+  "varsayilan": "son90",
+  "secenekler": {
+   "son90": {},
+   "son10": {
+    "kutu_1x1": "firsat/kutu10_1x1.png",
+    "kutu_4x5": "firsat/kutu10_4x5.png",
+    "kutu_9x16": "firsat/kutu10_9x16.png"
+   },
+   "son30": {
+    "kutu_1x1": "firsat/kutu30_1x1.png",
+    "kutu_4x5": "firsat/kutu30_4x5.png",
+    "kutu_9x16": "firsat/kutu30_9x16.png"
+   }
+  }
+ },
+ "video": {
+  "audio": "audio/BD_Jingle.aac",
+  "fps": 30,
+  "max_seconds": 10,
+  "audio_fade_out": 1.0
+ },
+ "uretim": {
+  "motor": "higgsfield",
+  "sahne": "ai",
+  "kaydir": {
+   "9x16": -60
+  },
+  "urun_alani": {
+   "1x1": {
+    "cx": 535,
+    "taban": 690,
+    "max_w": 620,
+    "max_h": 425,
+    "ust": 200
+   },
+   "4x5": {
+    "cx": 535,
+    "taban": 824,
+    "max_w": 700,
+    "max_h": 471,
+    "ust": 250
+   },
+   "9x16": {
+    "cx": 535,
+    "taban": 951,
+    "max_w": 600,
+    "max_h": 379,
+    "ust": 475
+   }
+  },
+  "kacin": {
+   "1x1": [
+    [
+     931.3,
+     312.0,
+     149.9
+    ]
+   ],
+   "4x5": [
+    [
+     907.3,
+     427.0,
+     149.9
+    ]
+   ],
+   "9x16": [
+    [
+     879.4,
+     656.0,
+     141.3
+    ]
+   ]
+  },
+  "nefes_payi_px": 48,
+  "guvenli_alan": {
+   "1x1": [
+    40,
+    40,
+    1040,
+    1040
+   ],
+   "4x5": [
+    40,
+    40,
+    1040,
+    1310
+   ],
+   "9x16": [
+    65,
+    270,
+    1015,
+    1248
+   ]
+  },
+  "yerlesim_kurali": "Ürün maskesi her sabit öğeden (başlık, rozet, kırmızı kutu, fiyat, logo) en az nefes_payi_px uzakta ve guvenli_alan içinde. Hedef urun_alani kuralı; sığmazsa ortada küçült (en çok %20), sonra dikey kaydır (±60 px), sonra küçült. Yatay kaydırma yalnız işte istenirse. İşe özel: is.json 'yerlesim': {'hepsi'|'4x5': {'olcek', 'dx', 'dy', 'yatay_serbest'}}.",
+  "video": [
+   "1x1",
+   "4x5",
+   "9x16"
+  ],
+  "video_hareket": "sabit",
+  "ai": {
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "high",
+    "resolution": "4k",
+    "aspect_ratio": "9:16",
+    "background": "opaque",
+    "count": 1
+   },
+   "kredi_gorsel_basi": 4.25,
+   "istem": "Vertical luxury jewelry advertising photograph, photorealistic macro studio shot, no text anywhere.\n\nPRODUCT - reproduce EXACTLY the ring in the product reference images, same design, do not invent details: {urun_tarifi} No extra stones, no halo unless the product has one.\n\nSTYLE REFERENCE - the last reference image shows ONLY the camera angle, lighting, surface and background to match. The ring design must come from the product reference images, never from the style image.\n\nCAMERA ANGLE - the ring lies on the surface and is seen from a high angle, about 40 degrees above: the center stone faces the camera at the top of the ring, the band forms an open ellipse below it, both shoulders clearly visible, a little of the inner band visible.\n\nCOMPOSITION - the ring small in the frame, horizontally centered, occupying only the middle third of the frame height, lots of empty dark space above and below.\n\nLIGHT AND BACKGROUND - deep navy blue studio, smooth gradient, a few large soft out-of-focus blue bokeh circles in the far background. Dark navy satin-gloss surface with a soft natural contact shadow and no hard reflection. Neutral white key light on the ring so the white gold reads true neutral silver-white and the diamonds colorless white (no blue tint on the product); the blue stays in the background, with only a very subtle cool rim on the band edges. Crisp white specular highlights on the polished metal, the diamonds sparkle with white and subtle rainbow fire. Whole ring in sharp focus, high-end jewelry catalog quality, rich contrast.\n\nNo text, no logo, no watermark, no props, no hands, no box.",
+   "ornek_tarif": "polished white gold solitaire ring. One small round brilliant-cut center diamond (0.15 carat) held by four wide, flat, pointed petal-shaped white-gold prongs. Under the head a tall V-shaped split support. On top of each shoulder a single row of 7 small round pave diamonds, starting next to the head. Flat polished band with crisp straight edges. Inside the band an engraving: the word 'blue', three tiny rose-gold hearts and one tiny blue diamond.",
+   "referanslar": "ürünün tüm packshot'ları (önden, yandan) image_references olarak; en sona stil referansı",
+   "stil_referansi": {
+    "job_id": "663008ae-f1a2-47a6-ae33-a673fd0e6a42",
+    "aciklama": "0,15 ct Tektaş t1 varyantı — açı, ışık ve zemin örneği"
+   },
+   "hazirla": {
+    "pay": 0.88,
+    "yansima": 0.3,
+    "bulanik": 0.05,
+    "renk_kalan": 0.2,
+    "statik_isilti": 1
+   }
+  },
+  "not": "Sahne tek 9:16 master'dan 3 formata kırpılır (ai_sahne_hazirla.py); ürün kutusu şablonun urun_alani ve kacin değerleriyle oturur, master yetmezse zemin yerelde genişletilir. Plakalar son kanvas koordinatındadır (9:16 kaydırması dahil)."
+ },
+ "surum": {
+  "ad": "Ekim 26 · Yüzük",
+  "kaynak": "sablon_ekim26.json",
+  "tarih": "2026-10-16",
+  "icerik": "Ekim 26 metin katmanı birebir; zemin, ışık ve ürün Higgsfield sahnesi (yatık yüzük, yukarıdan açı). Yalnız yüzükler için."
+ }
+}

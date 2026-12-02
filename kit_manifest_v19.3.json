@@ -1,0 +1,88 @@
+{
+  "surum": "v19.3",
+  "tarih": "2026-11-26",
+  "kok": "/home/claude",
+  "geri_yukleme": "Dosyaları sırayla tar -xzf <dosya> -C /home/claude ile aç (00 ana kit, sonra ek'ler).",
+  "paketler": [
+    {
+      "sira": 0,
+      "dosya": "00_ana_v19.3.tgz",
+      "ad": "ana_v19.3",
+      "sha256": "984a95cc77f2a2c4f67e762a6952c29020c64da50f5bf0fbb72f70e840c62f71",
+      "boyut": 117223625,
+      "not": "Ana kit"
+    },
+    {
+      "sira": 1,
+      "dosya": "01_v17_ek.tgz",
+      "ad": "v17_ek",
+      "sha256": "59acf9bbdd60e94cbb23e7461abe8051e46c664dd5458000d1807ceb6a3ce74f",
+      "boyut": 57271136,
+      "not": "Ana kitten SONRA açılır. BD Ekim 26 Yüzük yeniden kilit (20 Kas) + BD kilit master.png (sha 88a91cdd…3154), DD B5 master'ları (2800046258 Lotus, 2800030027 Oval, 2800004695 Tamtur), kaynak_uzak/ (Zen ve DD kilit ham görselleri, Zen Baget master'ı, Zen 3D model GLB, DD 0,12 ct Tektaş master'ı), _tasima/manifest/B5.txt."
+    },
+    {
+      "sira": 2,
+      "dosya": "02_kasim2026_bd.tgz",
+      "ad": "kasim2026_bd",
+      "sha256": "6efd75f714696a475c946be233be57795408efddbee56bc2f4a4d7d615082c66",
+      "boyut": 9803339,
+      "not": "Ajans Kasım 2026 hero paketi, BD (A/B). Ana kitten sonra açılır."
+    },
+    {
+      "sira": 3,
+      "dosya": "03_kasim2026_zen.tgz",
+      "ad": "kasim2026_zen",
+      "sha256": "d069409683eca8e0bfc43ee13517b8a9f23ed1a1d422e9ed67985311ef2c57e1",
+      "boyut": 14419254,
+      "not": "Ajans Kasım 2026 hero paketi, Zen (A/B)."
+    },
+    {
+      "sira": 4,
+      "dosya": "04_kasim2026_dd.tgz",
+      "ad": "kasim2026_dd",
+      "sha256": "d8bea889eedb0d70677acb1eb74ccc30d959ad0ee38077dce8df6acd6be7cfea",
+      "boyut": 14433213,
+      "not": "Ajans Kasım 2026 hero paketi, DD (A/B)."
+    },
+    {
+      "sira": 5,
+      "dosya": "05_kasim2026_motor.tgz",
+      "ad": "kasim2026_motor",
+      "sha256": "d142e55a17c06256fa89cabb2066ccb6fde77d242989a7247dd5a6cbbd3296cc",
+      "boyut": 13028,
+      "not": "Kasım 2026 şablon motoru (meta-kreatif/kasim2026.py) + kalibre 6 şablon (brands/<marka>/kasim2026/sablon_A|B.json). kasim2026_bd/zen/dd eklerinden SONRA. Kullanım: python kasim2026.py uret --marka bd|zen|dd --varyant A|B --data is.json (--sahne <dir> | --kesim urun.png) --cikti <dir> --ad <ONEK>_<kod>_k26<v> --video; is.json: urun, price, iddia (son90|son30|son10), isteğe bağlı isilti [[fx,fy,boyut]] ve olcek. Yer tutucu font: BD ürün adı IvyPresto Text SemiBold (Display SemiBold bekleniyor)."
+    },
+    {
+      "sira": 6,
+      "dosya": "06_kasim2026_istem.tgz",
+      "ad": "kasim2026_istem",
+      "sha256": "9a94a1520aa53c04667974659ceb7195f47f4fc06c6bea147322fb7021936629",
+      "boyut": 25636664,
+      "not": "Higgsfield istem kurucu (meta-kreatif/kasim2026_istem.py; ajans istemi + ürün grubu açı/simetri bloğu + --not ürün notu), rehber docs/kasim2026_istem.md, kasim2026.py güncel hali, örnek GPT master'ları brands/_k26_master/. kasim2026_motor ekinden SONRA."
+    },
+    {
+      "sira": 7,
+      "dosya": "07_kasim2026_sahne.tgz",
+      "ad": "kasim2026_sahne",
+      "sha256": "9976420a7d18ba6eab41962586a223496dd0e8b81c03b2c979661f38a9ae4b49",
+      "boyut": 6324316,
+      "not": "AI master → şablon sahne plakaları (meta-kreatif/kasim2026_sahne.py), kasim2026_istem.py son hali (yüzük ~45° geriye yatık), BD v4 master, örnek is.json'lar. kasim2026_istem ekinden SONRA. Akış: kasim2026_sahne.py --master <png> --taban <y> → kasim2026.py uret --sahne <dir> --video. Tabanlar: BD v4 2395, Zen 2160, DD A 2485, DD B 2455."
+    },
+    {
+      "sira": 8,
+      "dosya": "08_kasim2026_sahne2.tgz",
+      "ad": "kasim2026_sahne2",
+      "sha256": "7a1fbac02113064f9407db07679dcfa10014caef1f767e6098a066d401504bcd",
+      "boyut": 4509,
+      "not": "kasim2026_sahne.py yeni hali: ürün genişliği en çok 620 px (9:16'da 560), ürün altı ile ilk sabit öğe arası A'da 80, B'de 130 px. kasim2026_sahne ekinden SONRA."
+    },
+    {
+      "sira": 9,
+      "dosya": "09_kasim2026_zona.tgz",
+      "ad": "kasim2026_zona",
+      "sha256": "224d85a172bc453e47b768e2df5730bb93c8f85fbbd7efe2dc6f7276b8b3e997",
+      "boyut": 1031681,
+      "not": "Ajansın Zona Pro tam ailesi (Türkçe karakter tam); Zen sablon_A/B.json yeniden kalibre. kasim2026_sahne2 ekinden SONRA."
+    }
+  ]
+}

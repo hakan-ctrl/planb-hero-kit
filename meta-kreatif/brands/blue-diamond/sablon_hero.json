@@ -1,0 +1,461 @@
+{
+  "name": "Blue Diamond — Hero",
+  "brand": "blue-diamond",
+  "note": "Referans: 'Su Yolu Bilekliklerde Işıltı Zamanı' (1:1, 4:5, 9:16). Zemin = tam kadraj sahne (lacivert saten + model + ürün). Koordinatlar referanstan piksel ölçümü; font boyutları kalibre.py ile referans genişliklerine eşitlenir. 9:16 = kompakt referans versiyonu, fiyat bloğu + logo Meta safe zone için 60px yukarı alındı. FONT: seçenek 1 — Newsreader İtalik + Libre Caslon Display (OFL).",
+  "strict_safe_zone": true,
+  "assets": {
+    "logo_dark": "logo_dark.png",
+    "logo_light": "logo_light.png"
+  },
+  "fonts": {
+    "head_1": {
+      "file": "fonts/Newsreader-Italic.ttf",
+      "axes": {
+        "wght": 380,
+        "opsz": 72
+      }
+    },
+    "head_2": {
+      "file": "fonts/Newsreader-Italic.ttf",
+      "axes": {
+        "wght": 580,
+        "opsz": 72
+      }
+    },
+    "label": {
+      "file": "fonts/LibreCaslonDisplay-Regular.ttf",
+      "tracking": -40
+    },
+    "price": {
+      "file": "fonts/LibreCaslonDisplay-Regular.ttf",
+      "tracking": -45
+    }
+  },
+  "colors": {
+    "navy": "#002856",
+    "white": "#FFFFFF",
+    "red": "#9E1C20",
+    "divider": "#FFFFFFD9",
+    "old": "#FFFFFFA8"
+  },
+  "price_format": {
+    "pattern": "{amount} TL",
+    "thousands": ".",
+    "decimal_sep": ",",
+    "decimals": 0
+  },
+  "default_variant": "guncel",
+  "variants": {
+    "guncel": {
+      "price": {
+        "mode": "current"
+      }
+    },
+    "taksit": {
+      "price": {
+        "mode": "installment"
+      }
+    },
+    "fiyatsiz": {
+      "price": null
+    }
+  },
+  "calibration": {
+    "texts": {
+      "head_1": "Su Yolu Bilekliklerde",
+      "head_2": "Işıltı Zamanı",
+      "label": "0,50 ct.",
+      "price": "39.990 TL"
+    },
+    "ink_width": {
+      "1x1": {
+        "head_1": 657,
+        "head_2": 527,
+        "label": 90,
+        "price": 257
+      },
+      "4x5": {
+        "head_1": 769,
+        "head_2": 617,
+        "label": 95,
+        "price": 272
+      },
+      "9x16": {
+        "head_1": 653,
+        "head_2": 524,
+        "label": 86,
+        "price": 242
+      }
+    }
+  },
+  "formats": {
+    "1x1": {
+      "background": "navy",
+      "slots": [
+        {
+          "type": "text",
+          "field": "headline_1",
+          "font": "head_1",
+          "size": 78,
+          "min_size": 62,
+          "box": [
+            100,
+            60,
+            880,
+            90
+          ],
+          "baseline": 135,
+          "center_x": 540,
+          "color": "white",
+          "group": "kampanya_basligi",
+          "min_scale": 0.7,
+          "group_required": true
+        },
+        {
+          "type": "text",
+          "field": "headline_2",
+          "font": "head_2",
+          "size": 89,
+          "min_size": 71,
+          "box": [
+            100,
+            155,
+            880,
+            110
+          ],
+          "baseline": 240,
+          "center_x": 540,
+          "color": "white",
+          "group": "kampanya_basligi",
+          "min_scale": 0.7
+        },
+        {
+          "type": "price_block",
+          "box": [
+            70,
+            753,
+            940,
+            150
+          ],
+          "center_x": 541,
+          "col_offset": 165,
+          "label": {
+            "font": "label",
+            "size": 31,
+            "baseline": 784,
+            "color": "white",
+            "scale": 1.22,
+            "gap_ratio": 0.56
+          },
+          "price": {
+            "font": "price",
+            "size": 65,
+            "baseline": 853,
+            "color": "white"
+          },
+          "suffix": {
+            "font": "label",
+            "size": 31,
+            "baseline_offset": 40,
+            "color": "white",
+            "text": "x {count} Taksit"
+          },
+          "installment": {
+            "count": 3,
+            "rounding": "ceil"
+          },
+          "divider": {
+            "x": 541,
+            "width": 2,
+            "color": "divider"
+          },
+          "old": {
+            "font": "price",
+            "scale": 0.52,
+            "color": "old",
+            "place": "ustte",
+            "gap_ratio": 0.56,
+            "strike_at": 0.42,
+            "strike_w": 0.06
+          },
+          "top_limit": 690,
+          "scale": 1.15
+        },
+        {
+          "type": "image",
+          "field": "logo",
+          "box": [
+            318,
+            932,
+            446,
+            95
+          ],
+          "overlay_variant": "light"
+        }
+      ]
+    },
+    "4x5": {
+      "background": "navy",
+      "slots": [
+        {
+          "type": "text",
+          "field": "headline_1",
+          "font": "head_1",
+          "size": 91,
+          "min_size": 73,
+          "box": [
+            100,
+            110,
+            880,
+            100
+          ],
+          "baseline": 198,
+          "center_x": 540,
+          "color": "white",
+          "group": "kampanya_basligi",
+          "min_scale": 0.7,
+          "group_required": true
+        },
+        {
+          "type": "text",
+          "field": "headline_2",
+          "font": "head_2",
+          "size": 104,
+          "min_size": 83,
+          "box": [
+            100,
+            222,
+            880,
+            130
+          ],
+          "baseline": 320,
+          "center_x": 540,
+          "color": "white",
+          "group": "kampanya_basligi",
+          "min_scale": 0.7
+        },
+        {
+          "type": "price_block",
+          "box": [
+            60,
+            969,
+            960,
+            165
+          ],
+          "center_x": 541,
+          "col_offset": 175,
+          "label": {
+            "font": "label",
+            "size": 33,
+            "baseline": 1002,
+            "color": "white",
+            "scale": 1.22,
+            "gap_ratio": 0.56
+          },
+          "price": {
+            "font": "price",
+            "size": 69,
+            "baseline": 1075,
+            "color": "white"
+          },
+          "suffix": {
+            "font": "label",
+            "size": 33,
+            "baseline_offset": 44,
+            "color": "white",
+            "text": "x {count} Taksit"
+          },
+          "installment": {
+            "count": 3,
+            "rounding": "ceil"
+          },
+          "divider": {
+            "x": 541,
+            "width": 2,
+            "color": "divider"
+          },
+          "old": {
+            "font": "price",
+            "scale": 0.52,
+            "color": "old",
+            "place": "ustte",
+            "gap_ratio": 0.56,
+            "strike_at": 0.42,
+            "strike_w": 0.06
+          },
+          "top_limit": 900,
+          "scale": 1.15
+        },
+        {
+          "type": "image",
+          "field": "logo",
+          "box": [
+            315,
+            1175,
+            453,
+            95
+          ],
+          "overlay_variant": "light"
+        }
+      ]
+    },
+    "9x16": {
+      "background": "navy",
+      "slots": [
+        {
+          "type": "text",
+          "field": "headline_1",
+          "font": "head_1",
+          "size": 78,
+          "min_size": 62,
+          "box": [
+            110,
+            270,
+            860,
+            75
+          ],
+          "baseline": 332,
+          "center_x": 540,
+          "color": "white",
+          "group": "kampanya_basligi",
+          "min_scale": 0.7,
+          "group_required": true
+        },
+        {
+          "type": "text",
+          "field": "headline_2",
+          "font": "head_2",
+          "size": 88,
+          "min_size": 70,
+          "box": [
+            110,
+            355,
+            860,
+            110
+          ],
+          "baseline": 434,
+          "center_x": 540,
+          "color": "white",
+          "group": "kampanya_basligi",
+          "min_scale": 0.7
+        },
+        {
+          "type": "price_block",
+          "box": [
+            65,
+            1000,
+            950,
+            140
+          ],
+          "center_x": 541,
+          "col_offset": 157,
+          "label": {
+            "font": "label",
+            "size": 30,
+            "baseline": 1026,
+            "color": "white",
+            "scale": 1.22,
+            "gap_ratio": 0.56
+          },
+          "price": {
+            "font": "price",
+            "size": 61,
+            "baseline": 1092,
+            "color": "white"
+          },
+          "suffix": {
+            "font": "label",
+            "size": 30,
+            "baseline_offset": 38,
+            "color": "white",
+            "text": "x {count} Taksit"
+          },
+          "installment": {
+            "count": 3,
+            "rounding": "ceil"
+          },
+          "divider": {
+            "x": 541,
+            "width": 2,
+            "color": "divider"
+          },
+          "old": {
+            "font": "price",
+            "scale": 0.52,
+            "color": "old",
+            "place": "ustte",
+            "gap_ratio": 0.56,
+            "strike_at": 0.42,
+            "strike_w": 0.06
+          },
+          "top_limit": 930,
+          "scale": 1.15
+        },
+        {
+          "type": "image",
+          "field": "logo",
+          "box": [
+            350,
+            1166,
+            382,
+            81
+          ],
+          "overlay_variant": "light"
+        }
+      ]
+    }
+  },
+  "scene": {
+    "note": "Higgsfield sahne üretimi için kompozisyon kuralı: ürün + model eli/kolu yalnızca product_zone içinde; zone dışı sade lacivert saten (metin/logo alanı).",
+    "background_style": "koyu lacivert (#002856 tonları) saten kumaş, yumuşak stüdyo ışığı, ürün parlak ve net",
+    "product_zone": {
+      "1x1": [
+        0,
+        280,
+        1080,
+        450
+      ],
+      "4x5": [
+        0,
+        360,
+        1080,
+        580
+      ],
+      "9x16": [
+        0,
+        470,
+        1080,
+        500
+      ]
+    }
+  },
+  "video": {
+    "audio": "audio/BD_Jingle.aac",
+    "fps": 30,
+    "max_seconds": 10,
+    "audio_fade_out": 1.0
+  },
+  "fields": {
+    "headline_1": "Kampanya başlığı üst satır — ince italik. Boş bırakılabilir.",
+    "headline_2": "Kampanya başlığı alt satır — kalın italik. Boş bırakılabilir.",
+    "_kural": "En az bir satır dolu olmalı. Tek satır kalırsa başlık alanında dikey ortalanır. Uzun metinde iki satır birlikte, aynı oranda küçülür (en fazla %30); daha uzunsa render durur.",
+    "options": "1 veya 2 fiyat seçeneği: [{label: '0,50 ct.', price: 39990, old_price: 49990}] — old_price verilirse güncel fiyat varyantında üstü çizili gösterilir (indirim yazısı yok); taksit varyantında gösterilmez."
+  },
+  "uretim": {
+    "motor": "kod",
+    "motor_alternatif": "higgsfield",
+    "sahne": "prosedurel",
+    "yerlesim": "zone",
+    "genislik": {
+      "1x1": 0.62,
+      "4x5": 0.66,
+      "9x16": 0.62
+    },
+    "yansima": 0.3,
+    "video": [
+      "4x5",
+      "9x16"
+    ],
+    "not": "Kredisiz: prosedürel lacivert stüdyo zemini + yansıma. Higgsfield seçilirse 9:16 2K saten plaka (1 kredi) üretilir, 4:5 ve 1:1 ondan kırpılır; maliyet önce bildirilir, onaysız üretim yok."
+  }
+}

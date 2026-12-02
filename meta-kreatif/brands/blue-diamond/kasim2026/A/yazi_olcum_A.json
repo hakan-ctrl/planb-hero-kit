@@ -1,0 +1,727 @@
+{
+ "kaynak": "BLUE_HERO_ŞABLON.psd",
+ "varyant": "A",
+ "birim": "px (artboard koordinatı)",
+ "yazilar": [
+  {
+   "artboard": "1080x1080_meta",
+   "format": "1x1",
+   "katman": "0,36 Karat Pırlanta Safir Şans Kolyesi",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    274,
+    673,
+    807,
+    776
+   ],
+   "bbox_psd": [
+    274,
+    677,
+    807,
+    780
+   ],
+   "metin": "0,36 Karat\nPırlanta Safir Şans Kolyesi",
+   "fontset": [
+    "IvyPrestoDisplay-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.1686,
+    0.0,
+    0.0,
+    1.1694,
+    540.4067,
+    712.1786
+   ],
+   "hizalama": [
+    "orta"
+   ],
+   "stil": [
+    {
+     "metin": "0,36 Karat\nPırlanta Safir Şans Kolyesi",
+     "font": "IvyPrestoDisplay-SemiBold",
+     "punto_ham": 40.433,
+     "punto_px": 47.25,
+     "renk_rgb": [
+      255,
+      255,
+      255
+     ],
+     "renk_hex": "#FFFFFF",
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_px": 0.01,
+     "auto_leading": true,
+     "faux_bold": false,
+     "faux_italic": false,
+     "baseline_shift": 0.0,
+     "horizontal_scale": 1.0,
+     "font_caps": 0
+    }
+   ],
+   "efektler": [],
+   "efektler_acik": false
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "format": "1x1",
+   "katman": "14.990 TL",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    377,
+    798,
+    703,
+    858
+   ],
+   "bbox_psd": [
+    377,
+    802,
+    703,
+    862
+   ],
+   "metin": "14.990 TL",
+   "fontset": [
+    "AdobeInvisFont",
+    "IvyPrestoDisplay-SemiBoldItalic",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.9271,
+    0.0,
+    -0.0,
+    1.9285,
+    541.7319,
+    860.6939
+   ],
+   "hizalama": [
+    "orta"
+   ],
+   "stil": [
+    {
+     "metin": "14.990 TL",
+     "font": "IvyPrestoDisplay-SemiBoldItalic",
+     "punto_ham": 40.433,
+     "punto_px": 77.92,
+     "renk_rgb": [
+      255,
+      255,
+      255
+     ],
+     "renk_hex": "#FFFFFF",
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_px": 0.02,
+     "auto_leading": true,
+     "faux_bold": false,
+     "faux_italic": false,
+     "baseline_shift": 0.0,
+     "horizontal_scale": 1.0,
+     "font_caps": 0
+    }
+   ],
+   "efektler": [],
+   "efektler_acik": false
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "format": "1x1",
+   "katman": "Son 90 Günün En Düşük Fiyatı",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    195,
+    567,
+    888,
+    620
+   ],
+   "bbox_psd": [
+    195,
+    571,
+    888,
+    624
+   ],
+   "metin": "Son 90 Günün En Düşük Fiyatı",
+   "fontset": [
+    "AdobeInvisFont",
+    "IvyPrestoDisplay-SemiBoldItalic",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.9137,
+    0.0,
+    0.0,
+    1.9137,
+    541.7167,
+    611.6942
+   ],
+   "hizalama": [
+    "orta"
+   ],
+   "stil": [
+    {
+     "metin": "Son 90 Günün En Düşük Fiyatı",
+     "font": "IvyPrestoDisplay-SemiBoldItalic",
+     "punto_ham": 26.6,
+     "punto_px": 50.9,
+     "renk_rgb": [
+      0,
+      5,
+      47
+     ],
+     "renk_hex": "#00052F",
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_px": 0.02,
+     "auto_leading": true,
+     "faux_bold": false,
+     "faux_italic": false,
+     "baseline_shift": 0.0,
+     "horizontal_scale": 1.0,
+     "font_caps": 0
+    }
+   ],
+   "efektler": [],
+   "efektler_acik": false
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "format": "4x5",
+   "katman": "0,36 Karat Pırlanta Safir Şans Kolyesi",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    249,
+    848,
+    831,
+    961
+   ],
+   "bbox_psd": [
+    1451,
+    852,
+    2033,
+    965
+   ],
+   "metin": "0,36 Karat\nPırlanta Safir Şans Kolyesi",
+   "fontset": [
+    "IvyPrestoDisplay-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.2768,
+    0.0,
+    0.0,
+    1.2777,
+    1742.4067,
+    890.8743
+   ],
+   "hizalama": [
+    "orta"
+   ],
+   "stil": [
+    {
+     "metin": "0,36 Karat\nPırlanta Safir Şans Kolyesi",
+     "font": "IvyPrestoDisplay-SemiBold",
+     "punto_ham": 40.433,
+     "punto_px": 51.62,
+     "renk_rgb": [
+      255,
+      255,
+      255
+     ],
+     "renk_hex": "#FFFFFF",
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_px": 0.01,
+     "auto_leading": true,
+     "faux_bold": false,
+     "faux_italic": false,
+     "baseline_shift": 0.0,
+     "horizontal_scale": 1.0,
+     "font_caps": 0
+    }
+   ],
+   "efektler": [],
+   "efektler_acik": false
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "format": "4x5",
+   "katman": "14.990 TL",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    363,
+    985,
+    718,
+    1051
+   ],
+   "bbox_psd": [
+    1565,
+    989,
+    1920,
+    1055
+   ],
+   "metin": "14.990 TL",
+   "fontset": [
+    "AdobeInvisFont",
+    "IvyPrestoDisplay-SemiBoldItalic",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    2.1055,
+    0.0,
+    -0.0,
+    2.1071,
+    1743.8545,
+    1053.1397
+   ],
+   "hizalama": [
+    "orta"
+   ],
+   "stil": [
+    {
+     "metin": "14.990 TL",
+     "font": "IvyPrestoDisplay-SemiBoldItalic",
+     "punto_ham": 40.433,
+     "punto_px": 85.13,
+     "renk_rgb": [
+      255,
+      255,
+      255
+     ],
+     "renk_hex": "#FFFFFF",
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_px": 0.02,
+     "auto_leading": true,
+     "faux_bold": false,
+     "faux_italic": false,
+     "baseline_shift": 0.0,
+     "horizontal_scale": 1.0,
+     "font_caps": 0
+    }
+   ],
+   "efektler": [],
+   "efektler_acik": false
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "format": "4x5",
+   "katman": "Son 90 Günün En Düşük Fiyatı",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    195,
+    705,
+    888,
+    758
+   ],
+   "bbox_psd": [
+    1397,
+    709,
+    2090,
+    762
+   ],
+   "metin": "Son 90 Günün En Düşük Fiyatı",
+   "fontset": [
+    "AdobeInvisFont",
+    "IvyPrestoDisplay-SemiBoldItalic",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.9137,
+    0.0,
+    0.0,
+    1.9137,
+    1743.7167,
+    749.6942
+   ],
+   "hizalama": [
+    "orta"
+   ],
+   "stil": [
+    {
+     "metin": "Son 90 Günün En Düşük Fiyatı",
+     "font": "IvyPrestoDisplay-SemiBoldItalic",
+     "punto_ham": 26.6,
+     "punto_px": 50.9,
+     "renk_rgb": [
+      0,
+      5,
+      47
+     ],
+     "renk_hex": "#00052F",
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_px": 0.02,
+     "auto_leading": true,
+     "faux_bold": false,
+     "faux_italic": false,
+     "baseline_shift": 0.0,
+     "horizontal_scale": 1.0,
+     "font_caps": 0
+    }
+   ],
+   "efektler": [],
+   "efektler_acik": false
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "format": "9x16_story",
+   "katman": "0,36 Karat Pırlanta Safir Şans Kolyesi",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    248,
+    1071,
+    830,
+    1184
+   ],
+   "bbox_psd": [
+    2651,
+    1071,
+    3233,
+    1184
+   ],
+   "metin": "0,36 Karat\nPırlanta Safir Şans Kolyesi",
+   "fontset": [
+    "IvyPrestoDisplay-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.2768,
+    0.0,
+    0.0,
+    1.2777,
+    2942.4067,
+    1109.8743
+   ],
+   "hizalama": [
+    "orta"
+   ],
+   "stil": [
+    {
+     "metin": "0,36 Karat\nPırlanta Safir Şans Kolyesi",
+     "font": "IvyPrestoDisplay-SemiBold",
+     "punto_ham": 40.433,
+     "punto_px": 51.62,
+     "renk_rgb": [
+      255,
+      255,
+      255
+     ],
+     "renk_hex": "#FFFFFF",
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_px": 0.01,
+     "auto_leading": true,
+     "faux_bold": false,
+     "faux_italic": false,
+     "baseline_shift": 0.0,
+     "horizontal_scale": 1.0,
+     "font_caps": 0
+    }
+   ],
+   "efektler": [],
+   "efektler_acik": false
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "format": "9x16_story",
+   "katman": "14.990 TL",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    362,
+    1208,
+    717,
+    1274
+   ],
+   "bbox_psd": [
+    2765,
+    1208,
+    3120,
+    1274
+   ],
+   "metin": "14.990 TL",
+   "fontset": [
+    "AdobeInvisFont",
+    "IvyPrestoDisplay-SemiBoldItalic",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    2.1055,
+    0.0,
+    -0.0,
+    2.1071,
+    2943.8545,
+    1272.1397
+   ],
+   "hizalama": [
+    "orta"
+   ],
+   "stil": [
+    {
+     "metin": "14.990 TL",
+     "font": "IvyPrestoDisplay-SemiBoldItalic",
+     "punto_ham": 40.433,
+     "punto_px": 85.13,
+     "renk_rgb": [
+      255,
+      255,
+      255
+     ],
+     "renk_hex": "#FFFFFF",
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_px": 0.02,
+     "auto_leading": true,
+     "faux_bold": false,
+     "faux_italic": false,
+     "baseline_shift": 0.0,
+     "horizontal_scale": 1.0,
+     "font_caps": 0
+    }
+   ],
+   "efektler": [],
+   "efektler_acik": false
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "format": "9x16_story",
+   "katman": "Son 90 Günün En Düşük Fiyatı",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    194,
+    928,
+    887,
+    981
+   ],
+   "bbox_psd": [
+    2597,
+    928,
+    3290,
+    981
+   ],
+   "metin": "Son 90 Günün En Düşük Fiyatı",
+   "fontset": [
+    "AdobeInvisFont",
+    "IvyPrestoDisplay-SemiBoldItalic",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.9137,
+    0.0,
+    0.0,
+    1.9137,
+    2943.7167,
+    968.6942
+   ],
+   "hizalama": [
+    "orta"
+   ],
+   "stil": [
+    {
+     "metin": "Son 90 Günün En Düşük Fiyatı",
+     "font": "IvyPrestoDisplay-SemiBoldItalic",
+     "punto_ham": 26.6,
+     "punto_px": 50.9,
+     "renk_rgb": [
+      0,
+      5,
+      47
+     ],
+     "renk_hex": "#00052F",
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_px": 0.02,
+     "auto_leading": true,
+     "faux_bold": false,
+     "faux_italic": false,
+     "baseline_shift": 0.0,
+     "horizontal_scale": 1.0,
+     "font_caps": 0
+    }
+   ],
+   "efektler": [],
+   "efektler_acik": false
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "format": "9x16_reels",
+   "katman": "0,36 Karat Pırlanta Safir Şans Kolyesi",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    278,
+    905,
+    801,
+    1006
+   ],
+   "bbox_psd": [
+    3883,
+    905,
+    4406,
+    1006
+   ],
+   "metin": "0,36 Karat\nPırlanta Safir Şans Kolyesi",
+   "fontset": [
+    "IvyPrestoDisplay-SemiBold",
+    "AdobeInvisFont",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.1472,
+    0.0,
+    0.0,
+    1.148,
+    4144.4067,
+    939.5357
+   ],
+   "hizalama": [
+    "orta"
+   ],
+   "stil": [
+    {
+     "metin": "0,36 Karat\nPırlanta Safir Şans Kolyesi",
+     "font": "IvyPrestoDisplay-SemiBold",
+     "punto_ham": 40.433,
+     "punto_px": 46.38,
+     "renk_rgb": [
+      255,
+      255,
+      255
+     ],
+     "renk_hex": "#FFFFFF",
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_px": 0.01,
+     "auto_leading": true,
+     "faux_bold": false,
+     "faux_italic": false,
+     "baseline_shift": 0.0,
+     "horizontal_scale": 1.0,
+     "font_caps": 0
+    }
+   ],
+   "efektler": [],
+   "efektler_acik": false
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "format": "9x16_reels",
+   "katman": "14.990 TL",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    379,
+    1028,
+    700,
+    1086
+   ],
+   "bbox_psd": [
+    3984,
+    1028,
+    4305,
+    1086
+   ],
+   "metin": "14.990 TL",
+   "fontset": [
+    "AdobeInvisFont",
+    "IvyPrestoDisplay-SemiBoldItalic",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.8919,
+    0.0,
+    -0.0,
+    1.8933,
+    4145.7076,
+    1085.3365
+   ],
+   "hizalama": [
+    "orta"
+   ],
+   "stil": [
+    {
+     "metin": "14.990 TL",
+     "font": "IvyPrestoDisplay-SemiBoldItalic",
+     "punto_ham": 40.433,
+     "punto_px": 76.49,
+     "renk_rgb": [
+      255,
+      255,
+      255
+     ],
+     "renk_hex": "#FFFFFF",
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_px": 0.02,
+     "auto_leading": true,
+     "faux_bold": false,
+     "faux_italic": false,
+     "baseline_shift": 0.0,
+     "horizontal_scale": 1.0,
+     "font_caps": 0
+    }
+   ],
+   "efektler": [],
+   "efektler_acik": false
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "format": "9x16_reels",
+   "katman": "Son 90 Günün En Düşük Fiyatı",
+   "grup": "YAZI",
+   "bbox_artboard": [
+    194,
+    775,
+    887,
+    828
+   ],
+   "bbox_psd": [
+    3799,
+    775,
+    4492,
+    828
+   ],
+   "metin": "Son 90 Günün En Düşük Fiyatı",
+   "fontset": [
+    "AdobeInvisFont",
+    "IvyPrestoDisplay-SemiBoldItalic",
+    "MyriadPro-Regular"
+   ],
+   "transform": [
+    1.9137,
+    0.0,
+    0.0,
+    1.9137,
+    4145.7167,
+    815.6942
+   ],
+   "hizalama": [
+    "orta"
+   ],
+   "stil": [
+    {
+     "metin": "Son 90 Günün En Düşük Fiyatı",
+     "font": "IvyPrestoDisplay-SemiBoldItalic",
+     "punto_ham": 26.6,
+     "punto_px": 50.9,
+     "renk_rgb": [
+      0,
+      5,
+      47
+     ],
+     "renk_hex": "#00052F",
+     "tracking": 20,
+     "leading_ham": 0.01,
+     "leading_px": 0.02,
+     "auto_leading": true,
+     "faux_bold": false,
+     "faux_italic": false,
+     "baseline_shift": 0.0,
+     "horizontal_scale": 1.0,
+     "font_caps": 0
+    }
+   ],
+   "efektler": [],
+   "efektler_acik": false
+  }
+ ]
+}

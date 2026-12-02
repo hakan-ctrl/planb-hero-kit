@@ -1,0 +1,281 @@
+{
+ "marka": "zen",
+ "varyant": "B",
+ "ad": "ZEN · Kasım 2026 · B",
+ "kaynak": "ajans PSD paketi (kasim2026)",
+ "yer_tutucu_font": [],
+ "formatlar": {
+  "1x1": {
+   "boyut": [
+    1080,
+    1080
+   ],
+   "statik": [
+    "kasim2026/B/1080x1080_meta/katmanlar/01_yazi_alti_renk__katman_90.png",
+    "kasim2026/B/1080x1080_meta/katmanlar/06_logo__vektor_akilli_nesne.png"
+   ],
+   "yazilar": {
+    "ad": {
+     "satirlar": [
+      {
+       "font": "ZonaPro-SemiBold",
+       "px": 44.32,
+       "psd_px": 44.11,
+       "tracking": 0,
+       "renk": "#101010",
+       "taban": 691,
+       "x": 545.0,
+       "genislik_orani": 1.005
+      },
+      {
+       "font": "ZonaPro-SemiBold",
+       "px": 43.72,
+       "psd_px": 44.11,
+       "tracking": 0,
+       "renk": "#101010",
+       "taban": 744,
+       "x": 546.0,
+       "genislik_orani": 0.991
+      }
+     ],
+     "bbox": [
+      324,
+      657,
+      769,
+      745
+     ]
+    },
+    "fiyat": {
+     "satirlar": [
+      {
+       "font": "ZonaPro-SemiBold",
+       "px": 64.02,
+       "psd_px": 65.67,
+       "tracking": 0,
+       "renk": "#101010",
+       "taban": 837,
+       "x": 547.5,
+       "genislik_orani": 0.975
+      }
+     ],
+     "bbox": [
+      392,
+      789,
+      704,
+      839
+     ],
+     "alt_cizgi": {
+      "y0": 13,
+      "y1": 16,
+      "pad_l": -3,
+      "pad_r": 1,
+      "renk": "#C10230"
+     }
+    },
+    "iddia": {
+     "satirlar": [
+      {
+       "font": "ZonaPro-SemiBoldItalic",
+       "px": 44.03,
+       "psd_px": 43.03,
+       "tracking": 20,
+       "renk": "#000000",
+       "taban": 91,
+       "x": 544.5,
+       "genislik_orani": 1.023
+      }
+     ],
+     "bbox": [
+      170,
+      50,
+      918,
+      98
+     ]
+    }
+   },
+   "kaydir": {}
+  },
+  "4x5": {
+   "boyut": [
+    1080,
+    1350
+   ],
+   "statik": [
+    "kasim2026/B/1080x1350_meta/katmanlar/01_yazi_alti_renk__katman_90.png",
+    "kasim2026/B/1080x1350_meta/katmanlar/06_logo__zen_beyaz_copy_9.png"
+   ],
+   "yazilar": {
+    "ad": {
+     "satirlar": [
+      {
+       "font": "ZonaPro-SemiBold",
+       "px": 44.32,
+       "psd_px": 44.11,
+       "tracking": 0,
+       "renk": "#101010",
+       "taban": 892,
+       "x": 545.0,
+       "genislik_orani": 1.005
+      },
+      {
+       "font": "ZonaPro-SemiBold",
+       "px": 43.72,
+       "psd_px": 44.11,
+       "tracking": 0,
+       "renk": "#101010",
+       "taban": 945,
+       "x": 546.0,
+       "genislik_orani": 0.991
+      }
+     ],
+     "bbox": [
+      324,
+      858,
+      769,
+      946
+     ]
+    },
+    "fiyat": {
+     "satirlar": [
+      {
+       "font": "ZonaPro-SemiBold",
+       "px": 64.02,
+       "psd_px": 65.67,
+       "tracking": 0,
+       "renk": "#101010",
+       "taban": 1038,
+       "x": 547.5,
+       "genislik_orani": 0.975
+      }
+     ],
+     "bbox": [
+      392,
+      990,
+      704,
+      1040
+     ],
+     "alt_cizgi": {
+      "y0": 13,
+      "y1": 16,
+      "pad_l": -3,
+      "pad_r": 1,
+      "renk": "#C10230"
+     }
+    },
+    "iddia": {
+     "satirlar": [
+      {
+       "font": "ZonaPro-SemiBoldItalic",
+       "px": 44.03,
+       "psd_px": 43.03,
+       "tracking": 20,
+       "renk": "#000000",
+       "taban": 91,
+       "x": 544.5,
+       "genislik_orani": 1.023
+      }
+     ],
+     "bbox": [
+      170,
+      50,
+      918,
+      98
+     ]
+    }
+   },
+   "kaydir": {}
+  },
+  "9x16": {
+   "boyut": [
+    1080,
+    1920
+   ],
+   "statik": [
+    "kasim2026/B/1080x1920_meta_reels/katmanlar/01_yazi_alti_renk__katman_92.png",
+    "kasim2026/B/1080x1920_meta_reels/katmanlar/06_logo__zen_beyaz_copy_9.png"
+   ],
+   "yazilar": {
+    "ad": {
+     "satirlar": [
+      {
+       "font": "ZonaPro-SemiBold",
+       "px": 44.32,
+       "psd_px": 44.11,
+       "tracking": 0,
+       "renk": "#000000",
+       "taban": 940,
+       "x": 539.0,
+       "genislik_orani": 1.005
+      },
+      {
+       "font": "ZonaPro-SemiBold",
+       "px": 43.72,
+       "psd_px": 44.11,
+       "tracking": 0,
+       "renk": "#000000",
+       "taban": 993,
+       "x": 540.0,
+       "genislik_orani": 0.991
+      }
+     ],
+     "bbox": [
+      318,
+      906,
+      763,
+      994
+     ]
+    },
+    "fiyat": {
+     "satirlar": [
+      {
+       "font": "ZonaPro-SemiBold",
+       "px": 64.02,
+       "psd_px": 65.67,
+       "tracking": 0,
+       "renk": "#000000",
+       "taban": 1086,
+       "x": 541.5,
+       "genislik_orani": 0.975
+      }
+     ],
+     "bbox": [
+      386,
+      1038,
+      698,
+      1088
+     ],
+     "alt_cizgi": {
+      "y0": 13,
+      "y1": 16,
+      "pad_l": -3,
+      "pad_r": 1,
+      "renk": "#C10230"
+     }
+    },
+    "iddia": {
+     "satirlar": [
+      {
+       "font": "ZonaPro-SemiBoldItalic",
+       "px": 44.03,
+       "psd_px": 43.03,
+       "tracking": 20,
+       "renk": "#000000",
+       "taban": 337,
+       "x": 540.5,
+       "genislik_orani": 1.023
+      }
+     ],
+     "bbox": [
+      166,
+      296,
+      914,
+      344
+     ]
+    }
+   },
+   "kaydir": {
+    "06_logo__zen_beyaz_copy_9.png": -7
+   }
+  }
+ }
+}

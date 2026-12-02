@@ -1,0 +1,22 @@
+{
+ "tarih": "2026-10-17",
+ "kaynak": "GA4 'D Diamond - GA4' (90 ve 30 gün, yüzük ürünleri, gelire göre) + ddiamond.com.tr ürün sayfaları (fiyat, görsel). GA4 itemId = sayfadaki ecomm_prodid. Sitede eski fiyat gösterilmiyor: eski fiyat brief'ten.",
+ "pilot": {"kod": "2800011834", "ad": "1,00 Karat Pırlanta Topaz Yüzük", "ga4_id": "3348", "fiyat": 14990,
+           "ga4_90g": {"adet": 39, "gelir": 531586.45}, "ga4_30g": {"adet": 9, "gelir": 131661}},
+ "hero": [
+  {"kod": "2800046258", "ad": "0,50 Karat Lotus Tektaş Pırlanta Yüzük", "ga4_id": "5110", "fiyat": 42990,
+   "ga4_90g": {"adet": 77, "gelir": 2903508.35}, "ga4_30g": {"adet": 21, "gelir": 805315.85}, "neden": "Açık ara en çok satan yüzük (90 günde 77 adet)"},
+  {"kod": "2800072318", "ad": "0,45 Karat Oval Tektaş Pırlanta Yüzük", "ga4_id": "5556", "fiyat": 43990,
+   "ga4_90g": {"adet": 20, "gelir": 784900.5}, "ga4_30g": {"adet": 6, "gelir": 245040.5}, "neden": "Oval tasarım, 30 günde 3. sırada"},
+  {"kod": "2800091319", "ad": "0,50 Karat Tektaş Pırlanta Yüzük", "ga4_id": "5944", "fiyat": 45990,
+   "ga4_90g": {"adet": 13, "gelir": 644871}, "ga4_30g": {"adet": 2, "gelir": 99980}, "neden": "Ekim 26 kampanya ürünü (ajans finalinde 49.990 -> 45.990); klasik dört tırnak"},
+  {"kod": "2800014999", "ad": "0,15 Karat Pırlanta Baget Yüzük", "ga4_id": "3746", "fiyat": 19990,
+   "ga4_90g": {"adet": 26, "gelir": 518295}, "ga4_30g": {"adet": 8, "gelir": 158773}, "neden": "Baget tasarım, giriş fiyat noktası, adette güçlü"}
+ ],
+ "yedek": [
+  {"kod": "2800095750", "ad": "0,30 Karat Tektaş Pırlanta Yüzük", "ga4_id": "5994", "fiyat": 24990,
+   "ga4_90g": {"adet": 26, "gelir": 644743}, "ga4_30g": {"adet": 5, "gelir": 122452}, "neden": "Adette güçlü klasik tektaş"},
+  {"kod": "2800106112", "ad": "1,00 Karat Oval Tektaş Pırlanta Yüzük", "ga4_id": "6359", "fiyat": 109990,
+   "ga4_90g": {"adet": 8, "gelir": 859920}, "ga4_30g": {"adet": 1, "gelir": 109990}, "neden": "Gelirde 2. sıra, üst fiyat segmenti"}
+ ]
+}

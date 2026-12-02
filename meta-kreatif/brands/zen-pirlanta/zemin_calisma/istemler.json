@@ -1,0 +1,55 @@
+{
+ "not": "BD zeminlerinden renk aktarımı (kredisiz) — #070102 en koyu, #4A0912 bordo, #861325 kırmızı saten, #F0B0B8 en parlak parlama",
+ "kaynak": "brands/blue-diamond/zemin_calisma/master",
+ "rampa": [
+  [
+   0,
+   "#070102"
+  ],
+  [
+   0.2,
+   "#200409"
+  ],
+  [
+   0.45,
+   "#4a0912"
+  ],
+  [
+   0.7,
+   "#861325"
+  ],
+  [
+   0.88,
+   "#b8324a"
+  ],
+  [
+   1.0,
+   "#f0b0b8"
+  ]
+ ],
+ "gamma": 1.1,
+ "doku": 0.35,
+ "ayna": true,
+ "yakinlastirma": 1.0,
+ "zeminler": [
+  "z1_saten_dalga",
+  "z2_spot",
+  "z3_pencere_isigi",
+  "z4_ipek_kontra",
+  "z5_kostik",
+  "s3_akiskan_dalga",
+  "s4_perde_zemin"
+ ],
+ "secili": [
+  "z1_saten_dalga",
+  "z2_spot",
+  "z3_pencere_isigi",
+  "z5_kostik",
+  "s3_akiskan_dalga",
+  "s4_perde_zemin"
+ ],
+ "yedek": [
+  "z4_ipek_kontra"
+ ],
+ "secim_notu": "Sahip onayı 17 Eki 2026: 6'lı set; z4 ikinci sıra (ışık çizgileri ürünün arkasından geçiyor)."
+}

@@ -1,0 +1,262 @@
+{
+ "marka": "dd",
+ "varyant": "A",
+ "ad": "DD · Kasım 2026 · A",
+ "kaynak": "ajans PSD paketi (kasim2026)",
+ "yer_tutucu_font": [],
+ "formatlar": {
+  "1x1": {
+   "boyut": [
+    1080,
+    1080
+   ],
+   "statik": [
+    "kasim2026/A_altin_saten/1080x1080_meta/katmanlar/01_TEMA_Katman_92.png",
+    "kasim2026/A_altin_saten/1080x1080_meta/katmanlar/02_TEMA_Color_Fill_1_kopya.png",
+    "kasim2026/A_altin_saten/1080x1080_meta/katmanlar/03_LOGO_Vektor_Akilli_Nesne.png"
+   ],
+   "yazilar": {
+    "ad": {
+     "satirlar": [
+      {
+       "font": "AvianoSansBold",
+       "px": 43.2,
+       "psd_px": 44.34,
+       "tracking": 0,
+       "renk": "#333333",
+       "taban": 780,
+       "x": 539.5,
+       "genislik_orani": 0.974
+      }
+     ],
+     "bbox": [
+      199,
+      755,
+      881,
+      781
+     ]
+    },
+    "fiyat": {
+     "satirlar": [
+      {
+       "font": "AvianoSansBold",
+       "px": 69.88,
+       "psd_px": 72.38,
+       "tracking": 0,
+       "renk": "#333333",
+       "taban": 860,
+       "x": 539.0,
+       "genislik_orani": 0.966
+      }
+     ],
+     "bbox": [
+      381,
+      820,
+      695,
+      878
+     ],
+     "alt_cizgi": {
+      "y0": 14,
+      "y1": 18,
+      "pad_l": -3,
+      "pad_r": 1,
+      "renk": "#333333"
+     }
+    },
+    "iddia": {
+     "satirlar": [
+      {
+       "font": "AvianoSansBlack",
+       "px": 43.1,
+       "psd_px": 43.58,
+       "tracking": 20,
+       "renk": "#333333",
+       "taban": 656,
+       "x": 540.0,
+       "genislik_orani": 0.989
+      }
+     ],
+     "bbox": [
+      140,
+      624,
+      940,
+      663
+     ]
+    }
+   },
+   "kaydir": {}
+  },
+  "4x5": {
+   "boyut": [
+    1080,
+    1350
+   ],
+   "statik": [
+    "kasim2026/A_altin_saten/1080x1350_meta/katmanlar/01_TEMA_Katman_92.png",
+    "kasim2026/A_altin_saten/1080x1350_meta/katmanlar/02_TEMA_Color_Fill_1_kopya.png",
+    "kasim2026/A_altin_saten/1080x1350_meta/katmanlar/03_LOGO_Vektor_Akilli_Nesne.png"
+   ],
+   "yazilar": {
+    "ad": {
+     "satirlar": [
+      {
+       "font": "AvianoSansBold",
+       "px": 49.91,
+       "psd_px": 51.23,
+       "tracking": 0,
+       "renk": "#333333",
+       "taban": 910,
+       "x": 541.0,
+       "genislik_orani": 0.974
+      },
+      {
+       "font": "AvianoSansBold",
+       "px": 49.57,
+       "psd_px": 51.23,
+       "tracking": 0,
+       "renk": "#333333",
+       "taban": 964,
+       "x": 538.0,
+       "genislik_orani": 0.968
+      }
+     ],
+     "bbox": [
+      283,
+      880,
+      792,
+      965
+     ]
+    },
+    "fiyat": {
+     "satirlar": [
+      {
+       "font": "AvianoSansBold",
+       "px": 80.68,
+       "psd_px": 83.63,
+       "tracking": 0,
+       "renk": "#333333",
+       "taban": 1071,
+       "x": 541.0,
+       "genislik_orani": 0.965
+      }
+     ],
+     "bbox": [
+      359,
+      1024,
+      721,
+      1091
+     ],
+     "alt_cizgi": {
+      "y0": 15,
+      "y1": 20,
+      "pad_l": -4,
+      "pad_r": 2,
+      "renk": "#333333"
+     }
+    },
+    "iddia": {
+     "satirlar": [
+      {
+       "font": "AvianoSansBlack",
+       "px": 43.1,
+       "psd_px": 43.58,
+       "tracking": 20,
+       "renk": "#333333",
+       "taban": 776,
+       "x": 540.0,
+       "genislik_orani": 0.989
+      }
+     ],
+     "bbox": [
+      140,
+      744,
+      940,
+      783
+     ]
+    }
+   },
+   "kaydir": {}
+  },
+  "9x16": {
+   "boyut": [
+    1080,
+    1920
+   ],
+   "statik": [
+    "kasim2026/A_altin_saten/1080x1920_meta_reels/katmanlar/01_TEMA_Katman_92.png",
+    "kasim2026/A_altin_saten/1080x1920_meta_reels/katmanlar/02_TEMA_Color_Fill_1_kopya.png",
+    "kasim2026/A_altin_saten/1080x1920_meta_reels/katmanlar/03_LOGO_Vektor_Akilli_Nesne.png"
+   ],
+   "yazilar": {
+    "ad": {
+     "satirlar": [
+      {
+       "font": "AvianoSansBold",
+       "px": 43.2,
+       "psd_px": 44.34,
+       "tracking": 0,
+       "renk": "#333333",
+       "taban": 991,
+       "x": 539.5,
+       "genislik_orani": 0.974
+      }
+     ],
+     "bbox": [
+      199,
+      966,
+      881,
+      992
+     ]
+    },
+    "fiyat": {
+     "satirlar": [
+      {
+       "font": "AvianoSansBold",
+       "px": 69.88,
+       "psd_px": 72.38,
+       "tracking": 0,
+       "renk": "#333333",
+       "taban": 1071,
+       "x": 539.0,
+       "genislik_orani": 0.966
+      }
+     ],
+     "bbox": [
+      381,
+      1031,
+      695,
+      1089
+     ],
+     "alt_cizgi": {
+      "y0": 14,
+      "y1": 18,
+      "pad_l": -3,
+      "pad_r": 1,
+      "renk": "#333333"
+     }
+    },
+    "iddia": {
+     "satirlar": [
+      {
+       "font": "AvianoSansBlack",
+       "px": 43.1,
+       "psd_px": 43.58,
+       "tracking": 20,
+       "renk": "#333333",
+       "taban": 867,
+       "x": 540.0,
+       "genislik_orani": 0.989
+      }
+     ],
+     "bbox": [
+      140,
+      835,
+      940,
+      874
+     ]
+    }
+   },
+   "kaydir": {}
+  }
+ }
+}

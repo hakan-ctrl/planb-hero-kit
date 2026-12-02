@@ -1,0 +1,14 @@
+Uzaktaki dosyalar — reçete/proje dokümanlarından derlendi (kit JSON'ları taranamadı; liste eksik olabilir)
+
+İNDİRİLDİ (bu ZIP'te)
+- zen-pirlanta/kilit_ham_c41dff8a.png        Zen kilit master'ının HAM hali (kitteki master.png = bu + kaide silme + zemin açma)
+- d-diamond/kilit_zemin_ham_df3fcad2.png     DD kilit zemininin kaynağı (topaz pilotu; kitteki master.png = LaMa ile silinmiş + 0,50 yüzük yerleştirilmiş)
+- zen-pirlanta/3001076378_master_a56b76b4.png Zen 0,17 Baget kolye seçilen master
+- zen-pirlanta/PD102586-3001076378-v3.glb     Zen sitesindeki 3D model
+- d-diamond/2800000693/master.png            DD Kasım Fırsatları 0,12 ct Tektaş (B5 listesinde yok) master 34039fc1
+
+İNDİRİLEMEDİ / YEREL DOSYA (kitte; uzakta karşılığı yok)
+- Zen ve DD kilit master'ları (file://, işlenmiş) — yalnız kitte
+- BD zemin kütüphanesi master'ları (zemin_calisma/master/joblar.json içindeki job'lar) — joblar.json kitte, okunamadı
+- Higgsfield media id'leri (ürün packshot yüklemeleri, stil referansları df25fdc0…, 4e76bce5…) — media id ile çağrılır, aynı Higgsfield hesabında çalışır; dosya olarak indirilmedi
+- Marka sitesi packshot'ları (bluediamond / zenpirlanta / ddiamond) — ürün sayfasından yeniden alınabilir; orijinal kopyalar kitte

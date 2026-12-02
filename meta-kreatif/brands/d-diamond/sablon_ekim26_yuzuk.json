@@ -1,0 +1,605 @@
+{
+ "name": "D Diamond — Ekim 26 · Yüzük (AI sahne)",
+ "brand": "d-diamond",
+ "note": "Ekim 26 ile aynı yerleşim ve metinler. Fark: zemin + ışık + ürün tek AI sahnesinden gelir. Ürün packshot referansıyla yeniden çizilir: taş sayısı, tırnak şekli, halo ve gravür her üretimde karşılaştırılır.",
+ "strict_safe_zone": true,
+ "fonts": {
+  "regular": {
+   "file": "fonts/AvianoSansRegular.otf",
+   "kern": true
+  },
+  "bold": {
+   "file": "fonts/AvianoSansBold.otf",
+   "kern": true
+  },
+  "bold_kalin": {
+   "file": "fonts/AvianoSansBold.otf",
+   "kern": true,
+   "stroke": 16
+  }
+ },
+ "colors": {
+  "yazi": "#343432",
+  "logo": "#53575A",
+  "beyaz": "#FFFFFF",
+  "sampanya": "#E3D57A"
+ },
+ "price_format": {
+  "pattern": "{amount} TL",
+  "thousands": ".",
+  "decimal_sep": ",",
+  "decimals": 0
+ },
+ "sabit_veri": {
+  "baslik1": "Işıltısı Büyük,",
+  "baslik2": "Fiyatı Şimdi Daha Özel"
+ },
+ "assets": {
+  "logo_dark": "logo_dark.png",
+  "logo_light": "logo_light.png",
+  "zemin_1x1": "firsat/zemin_1x1.png",
+  "zemin_4x5": "firsat/zemin_4x5.png",
+  "zemin_9x16": "firsat/zemin_9x16.png"
+ },
+ "asset_secimi": {
+  "alan": "rozet",
+  "varsayilan": null,
+  "secenekler": {
+   "son90": {
+    "hap_1x1": "firsat/hap_son90_1x1.png",
+    "hap_4x5": "firsat/hap_son90_4x5.png",
+    "hap_9x16": "firsat/hap_son90_9x16.png"
+   },
+   "son30": {
+    "hap_1x1": "firsat/hap_son30_1x1.png",
+    "hap_4x5": "firsat/hap_son30_4x5.png",
+    "hap_9x16": "firsat/hap_son30_9x16.png"
+   },
+   "rozetsiz": {
+    "hap_1x1": null,
+    "hap_4x5": null,
+    "hap_9x16": null
+   }
+  }
+ },
+ "formats": {
+  "1x1": {
+   "background": "sampanya",
+   "slots": [
+    {
+     "type": "text",
+     "field": "baslik1",
+     "font": "bold_kalin",
+     "size": 75,
+     "min_size": 56,
+     "tracking": 5.0,
+     "baseline": 118,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "yazi",
+     "box": [
+      65,
+      62,
+      950,
+      71
+     ],
+     "stroke": true
+    },
+    {
+     "type": "text",
+     "field": "baslik2",
+     "font": "regular",
+     "size": 64,
+     "min_size": 48,
+     "tracking": -19.9,
+     "baseline": 183,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "yazi",
+     "box": [
+      65,
+      135,
+      950,
+      61
+     ]
+    },
+    {
+     "type": "image",
+     "field": "hap_1x1",
+     "box": [
+      169,
+      675,
+      743,
+      80
+     ]
+    },
+    {
+     "type": "text",
+     "field": "urun",
+     "font": "bold",
+     "size": 40,
+     "min_size": 30,
+     "tracking": -17.0,
+     "baseline": 810,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": true,
+     "color": "yazi",
+     "box": [
+      65,
+      780,
+      950,
+      38
+     ]
+    },
+    {
+     "type": "price_row",
+     "center_x": 540,
+     "baseline": 882,
+     "gap": 31,
+     "old": {
+      "font": "regular",
+      "size": 47,
+      "tracking": -5.0,
+      "color": "yazi",
+      "strike": {
+       "color": "yazi",
+       "at": 0.46,
+       "width_ratio": 0.074,
+       "pad_l": -1,
+       "pad_r": 1
+      }
+     },
+     "current": {
+      "font": "bold",
+      "size": 63,
+      "tracking": 7.5,
+      "color": "yazi"
+     },
+     "box": [
+      65,
+      812,
+      950,
+      80
+     ],
+     "min_scale": 0.75
+    },
+    {
+     "type": "image",
+     "field": "logo",
+     "variant": "dark",
+     "overlay_variant": "dark",
+     "box": [
+      343,
+      944,
+      395,
+      60
+     ]
+    }
+   ]
+  },
+  "4x5": {
+   "background": "sampanya",
+   "slots": [
+    {
+     "type": "text",
+     "field": "baslik1",
+     "font": "bold_kalin",
+     "size": 81,
+     "min_size": 61,
+     "tracking": 5.0,
+     "baseline": 166,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "yazi",
+     "box": [
+      65,
+      105,
+      950,
+      77
+     ],
+     "stroke": true
+    },
+    {
+     "type": "text",
+     "field": "baslik2",
+     "font": "regular",
+     "size": 69,
+     "min_size": 52,
+     "tracking": -19.9,
+     "baseline": 237,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "yazi",
+     "box": [
+      65,
+      185,
+      950,
+      66
+     ]
+    },
+    {
+     "type": "image",
+     "field": "hap_4x5",
+     "box": [
+      141,
+      899,
+      799,
+      86
+     ]
+    },
+    {
+     "type": "text",
+     "field": "urun",
+     "font": "bold",
+     "size": 43,
+     "min_size": 32,
+     "tracking": -17.0,
+     "baseline": 1044,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": true,
+     "color": "yazi",
+     "box": [
+      65,
+      1012,
+      950,
+      41
+     ]
+    },
+    {
+     "type": "price_row",
+     "center_x": 540,
+     "baseline": 1122,
+     "gap": 33,
+     "old": {
+      "font": "regular",
+      "size": 51,
+      "tracking": -5.0,
+      "color": "yazi",
+      "strike": {
+       "color": "yazi",
+       "at": 0.46,
+       "width_ratio": 0.074,
+       "pad_l": -1,
+       "pad_r": 1
+      }
+     },
+     "current": {
+      "font": "bold",
+      "size": 68,
+      "tracking": 7.5,
+      "color": "yazi"
+     },
+     "box": [
+      65,
+      1047,
+      950,
+      86
+     ],
+     "min_scale": 0.75
+    },
+    {
+     "type": "image",
+     "field": "logo",
+     "variant": "dark",
+     "overlay_variant": "dark",
+     "box": [
+      343,
+      1211,
+      395,
+      60
+     ]
+    }
+   ]
+  },
+  "9x16": {
+   "background": "sampanya",
+   "slots": [
+    {
+     "type": "text",
+     "field": "baslik1",
+     "font": "bold_kalin",
+     "size": 75,
+     "min_size": 56,
+     "tracking": 5.0,
+     "baseline": 327,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "yazi",
+     "box": [
+      65,
+      271,
+      950,
+      71
+     ],
+     "stroke": true
+    },
+    {
+     "type": "text",
+     "field": "baslik2",
+     "font": "regular",
+     "size": 64,
+     "min_size": 48,
+     "tracking": -19.9,
+     "baseline": 393,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": false,
+     "color": "yazi",
+     "box": [
+      65,
+      345,
+      950,
+      61
+     ]
+    },
+    {
+     "type": "image",
+     "field": "hap_9x16",
+     "box": [
+      203,
+      940,
+      674,
+      73
+     ]
+    },
+    {
+     "type": "text",
+     "field": "urun",
+     "font": "bold",
+     "size": 36,
+     "min_size": 27,
+     "tracking": -17.0,
+     "baseline": 1063,
+     "center_x": 540,
+     "align": "center",
+     "ink_center": true,
+     "buyuk_harf": true,
+     "required": true,
+     "color": "yazi",
+     "box": [
+      65,
+      1036,
+      950,
+      34
+     ]
+    },
+    {
+     "type": "price_row",
+     "center_x": 540,
+     "baseline": 1128,
+     "gap": 28,
+     "old": {
+      "font": "regular",
+      "size": 43,
+      "tracking": -5.0,
+      "color": "yazi",
+      "strike": {
+       "color": "yazi",
+       "at": 0.46,
+       "width_ratio": 0.074,
+       "pad_l": -1,
+       "pad_r": 1
+      }
+     },
+     "current": {
+      "font": "bold",
+      "size": 57,
+      "tracking": 7.5,
+      "color": "yazi"
+     },
+     "box": [
+      65,
+      1065,
+      950,
+      72
+     ],
+     "min_scale": 0.75
+    },
+    {
+     "type": "image",
+     "field": "logo",
+     "variant": "dark",
+     "overlay_variant": "dark",
+     "box": [
+      319,
+      1180,
+      442,
+      68
+     ]
+    }
+   ]
+  }
+ },
+ "fields": {
+  "urun": "Ürün adı, siteden tek satır: '0,50 Karat Tektaş Pırlanta Yüzük' (Türkçe büyük harf otomatik).",
+  "price": "Güncel fiyat (TL, tam sayı) — kalın",
+  "old_price": "Eski fiyat, üstü çizili. Sitede eski fiyat görünmüyor: brief'ten verilir; yoksa yalnız güncel fiyat ortalanır.",
+  "rozet": "Zorunlu seçim, varsayılan yok: 'son90' | 'son30' | 'rozetsiz'. Ürün sayfasında bu rozet olmadığı için her işte Sahip seçer; seçilmezse iş üretilmez.",
+  "baslik1": "Varsayılan 'Işıltısı Büyük,' (Ekim 26); işte değiştirilebilir.",
+  "baslik2": "Varsayılan 'Fiyatı Şimdi Daha Özel'; işte değiştirilebilir.",
+  "_sabit": "Hap kutusu görünümü, logo, fontlar ve tüm konumlar değişmez; zemin, ışık ve ürün AI sahnesinden gelir.",
+  "urun_tarifi": "İsteğe bağlı: Higgsfield için İngilizce ürün tarifi (taş, tırnak, halo, omuz, gravür). Verilmezse packshot'a bakılarak yazılır."
+ },
+ "video": {
+  "audio": "audio/DD_Jingle.aac",
+  "fps": 30,
+  "max_seconds": 10,
+  "audio_fade_out": 1.0
+ },
+ "surum": {
+  "ad": "Ekim 26 · Yüzük",
+  "kaynak": "sablon_ekim26.json",
+  "tarih": "2026-10-17",
+  "icerik": "Ekim 26 metin katmanı birebir; zemin, ışık ve ürün Higgsfield sahnesi: Ekim 26 0,50 yüzüğünün açısı, 1,00 ct topaz pilotunun zemini. Kilit referansı 0,50 Tektaş. Yalnız yüzükler için."
+ },
+ "uretim": {
+  "motor": "higgsfield",
+  "sahne": "ai",
+  "kaydir": {},
+  "urun_alani": {
+   "1x1": {
+    "cx": 540,
+    "taban": 621,
+    "max_w": 400,
+    "max_h": 427,
+    "ust": 194
+   },
+   "4x5": {
+    "cx": 540,
+    "taban": 792,
+    "max_w": 460,
+    "max_h": 514,
+    "ust": 278
+   },
+   "9x16": {
+    "cx": 540,
+    "taban": 888,
+    "max_w": 440,
+    "max_h": 497,
+    "ust": 391
+   }
+  },
+  "kacin": {
+   "1x1": [],
+   "4x5": [],
+   "9x16": []
+  },
+  "nefes_payi_px": 48,
+  "guvenli_alan": {
+   "1x1": [
+    40,
+    40,
+    1040,
+    1040
+   ],
+   "4x5": [
+    40,
+    40,
+    1040,
+    1310
+   ],
+   "9x16": [
+    65,
+    270,
+    1015,
+    1248
+   ]
+  },
+  "yerlesim_kurali": "Ürün maskesi her sabit öğeden (başlık, hap, ürün adı, fiyat, logo) en az nefes_payi_px uzakta ve guvenli_alan içinde. Hedef urun_alani kuralı; sığmazsa ortada küçült (en çok %20), sonra dikey kaydır (±60 px), sonra küçült. İşe özel: is.json 'yerlesim'.",
+  "video": [
+   "1x1",
+   "4x5",
+   "9x16"
+  ],
+  "video_hareket": "sabit",
+  "ai": {
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "high",
+    "resolution": "4k",
+    "aspect_ratio": "9:16",
+    "background": "opaque",
+    "count": 1
+   },
+   "kredi_gorsel_basi": 4.25,
+   "istem": "Vertical luxury jewelry advertising photograph, photorealistic studio shot, no text anywhere.\n\nPRODUCT - reproduce EXACTLY the ring in the product reference images, same design, do not invent details: {urun_tarifi} No extra stones unless the product has them.\n\nSTYLE REFERENCE - the last reference image shows ONLY the camera angle, lighting, surface and background to match. The ring design must come from the product reference images, never from the style image.\n\nCAMERA ANGLE - exactly the angle of the ring in the style reference: the ring stands upright on its band on a glossy surface, rotated about 60 degrees away from the front so it is seen mostly from the side, slightly from above; the band forms a narrow, tall, tilted ellipse, the head with the center stone at the top right, the inside of the band visible at the lower left; a soft, blurred, faint reflection of the ring on the surface below it.\n\nCOMPOSITION - the ring in the middle of the frame, horizontally centered, its top at about 23 percent and its base at about 46 percent of the frame height; the top 22 percent and the bottom 40 percent of the frame are calm, smooth and light, for dark text.\n\nLIGHT AND BACKGROUND - warm champagne-gold studio: a smooth glossy pale-gold surface and a soft golden backdrop, gentle dappled caustic light patterns and soft light streaks on the backdrop, bright, airy and low contrast. Neutral white key light on the ring so the white gold reads true neutral silver-white and the stones colorless white (no yellow tint on the product); the gold stays in the background. Crisp white specular highlights on the polished metal, the stones sparkle with white and subtle rainbow fire. Whole ring in sharp focus, high-end jewelry catalog quality.\n\nNo text, no logo, no watermark, no props, no hands, no box.",
+   "ornek_tarif": "polished white gold halo ring. A large rectangular colorless white topaz center stone (about 1.00 carat) with cut corners, faceted in a criss-cross pattern of large diagonal facets (checkerboard look, NOT a step-cut emerald with parallel steps), held by four round claw prongs. A rectangular halo with cut corners of small round diamonds around it. Slim polished band; the front part of each shoulder set with a single row of very tiny diamonds in a milgrain beaded setting, much smaller than the halo stones. Inside the band the 'D DIAMOND' logo engraving.",
+   "referanslar": "ürünün tüm packshot'ları (önden, yandan) image_references olarak; en sona stil referansı",
+   "stil_referansi": {
+    "dosya": "urunler/2800091319/ai_sahne/master.png",
+    "media_id": "4e76bce5-90e8-4685-a29a-bc8246df4e62",
+    "aciklama": "Kilit sahnesi: Ekim 26 0,50 yüzüğü (açı) + 1,00 ct topaz pilot zemini"
+   },
+   "hazirla": {
+    "pay": 0.88,
+    "yansima": 0.6,
+    "bulanik": 0.04,
+    "renk_kalan": 1.0,
+    "statik_isilti": 1
+   }
+  },
+  "not": "Sahne tek 9:16 master'dan 3 formata kırpılır (ai_sahne_hazirla.py); plakalar son kanvas koordinatındadır."
+ },
+ "kilit": {
+  "tarih": "2026-10-17",
+  "onay": "Sahip, 17 Eki 2026: '050 karat için yaptığın süper olmuş onu kilitle, arkaplanı diğer 1karat pırlanta topaz yüzük arkaplanı yap sadece'; 'o açıyı kullanma' · 17 Eki 2026 20:39: 'd güzel olmuş kilitle'",
+  "motor_sha": {
+   "ai_istem.py": "77a1b0e779e348896123eb43cbb1e46c86c83b97146106a0871ea57c1eeefbca",
+   "ai_sahne_hazirla.py": "93c3ee1d021ed401e3b757ae61ad6cdc97c929297f8e02ed67bae21572831c76",
+   "asset:firsat/hap_son30_1x1.png": "9353a122090afd4bbef1d63244edeeb911ff25f11630fd6111f3f883fdd438a6",
+   "asset:firsat/hap_son30_4x5.png": "dd8acd08ed982e8450466c1d8aeb5cdb8038cbd84e229fd56aabdeb420a01c49",
+   "asset:firsat/hap_son30_9x16.png": "9875337ca7cd52c60a00fb6c2ed842aba6f2a191cfbb778d2de00693b4bdae14",
+   "asset:firsat/hap_son90_1x1.png": "d9b55b8abe07bd150e374fe153090bfb68ba702888f16b448128c2804b3ba4d5",
+   "asset:firsat/hap_son90_4x5.png": "40917a86226b5caa67fa0bbdc1ccb57fec32b38b91c247c3d4842a37c2e33132",
+   "asset:firsat/hap_son90_9x16.png": "8a3d1ff208c81c63670e82dd9420bcc2ced444a02acde3eec5fc853e812527d4",
+   "asset:firsat/zemin_1x1.png": "0dcbe51e7b316912fa34a9b0ebcfe239803cfc2e4013042d60ee02ee9c53c775",
+   "asset:firsat/zemin_4x5.png": "f8a03b82014e187d5b5f718d5a40678656965a2eef20c28cb06c1375bc311ae0",
+   "asset:firsat/zemin_9x16.png": "82ad5249fe4984820e894067176d486ae7cf24ad14d365c9cd6b2c4c273965a3",
+   "asset:logo_dark.png": "a6eaba3eaa0c632742b6a394641b53848be174068de1f03f3afd72785b9eac76",
+   "asset:logo_light.png": "e3c319ec2afec503ef9dac0d4ccc77bf7b7d93b56e54423ddcccbea46400b9d2",
+   "audio:audio/DD_Jingle.aac": "346ed9298ddaa3171bbe1e24a08249f76f3c259301a873a1fdc2c7f864e9eaf2",
+   "compose_video.py": "0071ad9074c06b1eeaafa726471268f04119d09abfcd26f103989ae7451aaf41",
+   "font:fonts/AvianoSansBold.otf": "8a37043b2a498258b2f0053ccfde42787146d4f2a43397ecacca71c9a0d061ff",
+   "font:fonts/AvianoSansRegular.otf": "90c05da7ce9f4c50ca77de4c01679e5a727a92d8bed405c5a1fae801d7af7ab6",
+   "is_isle.py": "874b6b9d7e8123bb11cb7b2e5c72b0c564a6cf953f4939a3cc92741c733dc1a8",
+   "render.py": "f5ef820b7f309bd2eb453687a5c4f7f1c31b621751c546e3354d19815fba4790",
+   "sahne.py": "3828ea4675a966996eb097a341d08beb5c002a3297876f4a5a6475ddf3222717",
+   "yerlesim.py": "f71aea8da0f531d8bcd38d2b1ed031f475d15b7baf5b810d8e1c3c5521d99d35",
+   "sablon": "a2e2bc26402ad2a270b84ef9a32386a9833e7b6e9100adb06636f9fda7cc6e19"
+  },
+  "referans": {
+   "dizin": "kilit/ekim26_yuzuk",
+   "urun": "2800091319 · 0,50 Karat Tektaş Pırlanta Yüzük",
+   "master_url": "file:///home/claude/meta-kreatif/brands/d-diamond/kilit/ekim26_yuzuk/master.png",
+   "master_sha": "8966dd25975757e1f5bd14d0053217be298b076e9e9049a93da92501e200fabf",
+   "higgsfield_job": "yerel kompozit: zemin = topaz pilotu v2 (Higgsfield df3fcad2-ce0d-401c-8dd1-d96e4bd8d14a), yüzük = Ekim 26 ajans finali 0,50",
+   "isilti_elle": "415,155,170;470,118,38;372,200,38",
+   "is": {
+    "urun": "0,50 Karat Tektaş Pırlanta Yüzük",
+    "price": 45990,
+    "old_price": 49990,
+    "rozet": "son90",
+    "kaynak": "Ekim 26 ajans finali (dd1); yüzük ajans görselinden, zemin 1,00 ct topaz pilotundan (v2)",
+    "not": "Kilit referans işi (Sahip, 17 Eki 2026)."
+   }
+  },
+  "kural": "Kilitli şablonun görünümünü değiştiren her değişiklik (motor, istem, renk, yerleşim, video) önce/sonra gösterilip Sahip onayıyla yapılır; onaydan sonra kilit yeniden kurulur.",
+  "imzalar": [
+   {
+    "degisen": [
+     "sablon"
+    ],
+    "not": "çıktılar altın referansla birebir aynı"
+   },
+   {
+    "degisen": [
+     "ai_sahne_hazirla.py"
+    ],
+    "not": "çıktılar altın referansla birebir aynı"
+   }
+  ]
+ }
+}

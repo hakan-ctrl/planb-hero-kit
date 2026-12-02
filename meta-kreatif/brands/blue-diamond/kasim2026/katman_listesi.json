@@ -1,0 +1,802 @@
+{
+ "A": {
+  "1x1": {
+   "artboard": "1080x1080_meta",
+   "boyut": [
+    1080,
+    1080
+   ],
+   "bbox_psd": [
+    0,
+    4,
+    1080,
+    1084
+   ],
+   "katmanlar": [
+    {
+     "katman": "Katman 89",
+     "grup": "ÜRÜN",
+     "tur": "pixel",
+     "bbox_artboard": [
+      -190,
+      -475,
+      1271,
+      985
+     ],
+     "dosya": null,
+     "not": "ürün yer tutucusu (zeminli tam sahne fotoğrafı), alınmadı"
+    },
+    {
+     "katman": "Layer 58",
+     "grup": "TEMA",
+     "tur": "smartobject",
+     "bbox_artboard": [
+      -420,
+      -315,
+      1500,
+      1745
+     ],
+     "dosya": "katmanlar/01_tema_layer_58.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "Color Fill 1",
+     "grup": "TEMA",
+     "tur": "solidcolorfill",
+     "bbox_artboard": [
+      -61,
+      549,
+      1141,
+      626
+     ],
+     "dosya": "katmanlar/02_tema_color_fill_1.png",
+     "opaklik": 255,
+     "karisim": "NORMAL",
+     "not": "Gradient Overlay script ile yeniden çizildi (doğrusal, açı 0, ölçek %90; #A99C86 → #E8DFD6 → #A99C86); şekil maskesi PSD kaynaklı"
+    },
+    {
+     "katman": "BLUEDIAMOND LOGO copy 3",
+     "grup": "LOGO",
+     "tur": "smartobject",
+     "bbox_artboard": [
+      332,
+      929,
+      749,
+      1018
+     ],
+     "dosya": "katmanlar/03_logo_bluediamond_logo_copy_3.png",
+     "opaklik": 255,
+     "karisim": "NORMAL",
+     "not": "Color Overlay efekti PSD içinde kapalı; ham raster kullanıldı"
+    },
+    {
+     "katman": "0,36 Karat Pırlanta Safir Şans Kolyesi",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      274,
+      673,
+      807,
+      776
+     ],
+     "dosya": "katmanlar/04_yazi_0_36_karat_pirlanta_safir_sans_kolyesi.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "14.990 TL",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      377,
+      798,
+      703,
+      858
+     ],
+     "dosya": "katmanlar/05_yazi_14_990_tl.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "Son 90 Günün En Düşük Fiyatı",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      195,
+      567,
+      888,
+      620
+     ],
+     "dosya": "katmanlar/06_yazi_son_90_gunun_en_dusuk_fiyati.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    }
+   ]
+  },
+  "4x5": {
+   "artboard": "1080x1350_meta",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "bbox_psd": [
+    1202,
+    4,
+    2282,
+    1354
+   ],
+   "katmanlar": [
+    {
+     "katman": "Katman 89",
+     "grup": "ÜRÜN",
+     "tur": "pixel",
+     "bbox_artboard": [
+      -190,
+      -401,
+      1271,
+      1059
+     ],
+     "dosya": null,
+     "not": "ürün yer tutucusu (zeminli tam sahne fotoğrafı), alınmadı"
+    },
+    {
+     "katman": "Layer 58",
+     "grup": "TEMA",
+     "tur": "smartobject",
+     "bbox_artboard": [
+      -420,
+      -144,
+      1500,
+      1916
+     ],
+     "dosya": "katmanlar/01_tema_layer_58.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "Color Fill 1",
+     "grup": "TEMA",
+     "tur": "solidcolorfill",
+     "bbox_artboard": [
+      -61,
+      687,
+      1141,
+      764
+     ],
+     "dosya": "katmanlar/02_tema_color_fill_1.png",
+     "opaklik": 255,
+     "karisim": "NORMAL",
+     "not": "Gradient Overlay script ile yeniden çizildi (doğrusal, açı 0, ölçek %90; #A99C86 → #E8DFD6 → #A99C86); şekil maskesi PSD kaynaklı"
+    },
+    {
+     "katman": "BLUEDIAMOND LOGO copy 3",
+     "grup": "LOGO",
+     "tur": "smartobject",
+     "bbox_artboard": [
+      332,
+      1171,
+      749,
+      1260
+     ],
+     "dosya": "katmanlar/03_logo_bluediamond_logo_copy_3.png",
+     "opaklik": 255,
+     "karisim": "NORMAL",
+     "not": "Color Overlay efekti PSD içinde kapalı; ham raster kullanıldı"
+    },
+    {
+     "katman": "0,36 Karat Pırlanta Safir Şans Kolyesi",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      249,
+      848,
+      831,
+      961
+     ],
+     "dosya": "katmanlar/04_yazi_0_36_karat_pirlanta_safir_sans_kolyesi.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "14.990 TL",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      363,
+      985,
+      718,
+      1051
+     ],
+     "dosya": "katmanlar/05_yazi_14_990_tl.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "Son 90 Günün En Düşük Fiyatı",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      195,
+      705,
+      888,
+      758
+     ],
+     "dosya": "katmanlar/06_yazi_son_90_gunun_en_dusuk_fiyati.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    }
+   ]
+  },
+  "9x16_story": {
+   "artboard": "1080x1920_meta_story",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "bbox_psd": [
+    2403,
+    0,
+    3483,
+    1920
+   ],
+   "katmanlar": [
+    {
+     "katman": "Katman 90",
+     "grup": "ÜRÜN",
+     "tur": "pixel",
+     "bbox_artboard": [
+      -191,
+      -178,
+      1270,
+      1282
+     ],
+     "dosya": null,
+     "not": "ürün yer tutucusu (zeminli tam sahne fotoğrafı), alınmadı"
+    },
+    {
+     "katman": "Layer 58",
+     "grup": "TEMA",
+     "tur": "smartobject",
+     "bbox_artboard": [
+      -421,
+      190,
+      1499,
+      2250
+     ],
+     "dosya": "katmanlar/01_tema_layer_58.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "Color Fill 1",
+     "grup": "TEMA",
+     "tur": "solidcolorfill",
+     "bbox_artboard": [
+      -62,
+      910,
+      1140,
+      987
+     ],
+     "dosya": "katmanlar/02_tema_color_fill_1.png",
+     "opaklik": 255,
+     "karisim": "NORMAL",
+     "not": "Gradient Overlay script ile yeniden çizildi (doğrusal, açı 0, ölçek %90; #A99C86 → #E8DFD6 → #A99C86); şekil maskesi PSD kaynaklı"
+    },
+    {
+     "katman": "BLUEDIAMOND LOGO copy 3",
+     "grup": "LOGO",
+     "tur": "smartobject",
+     "bbox_artboard": [
+      331,
+      1394,
+      748,
+      1483
+     ],
+     "dosya": "katmanlar/03_logo_bluediamond_logo_copy_3.png",
+     "opaklik": 255,
+     "karisim": "NORMAL",
+     "not": "Color Overlay efekti PSD içinde kapalı; ham raster kullanıldı"
+    },
+    {
+     "katman": "0,36 Karat Pırlanta Safir Şans Kolyesi",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      248,
+      1071,
+      830,
+      1184
+     ],
+     "dosya": "katmanlar/04_yazi_0_36_karat_pirlanta_safir_sans_kolyesi.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "14.990 TL",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      362,
+      1208,
+      717,
+      1274
+     ],
+     "dosya": "katmanlar/05_yazi_14_990_tl.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "Son 90 Günün En Düşük Fiyatı",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      194,
+      928,
+      887,
+      981
+     ],
+     "dosya": "katmanlar/06_yazi_son_90_gunun_en_dusuk_fiyati.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    }
+   ]
+  },
+  "9x16_reels": {
+   "artboard": "1080x1920_meta_reels",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "bbox_psd": [
+    3605,
+    0,
+    4685,
+    1920
+   ],
+   "katmanlar": [
+    {
+     "katman": "Katman 90",
+     "grup": "ÜRÜN",
+     "tur": "pixel",
+     "bbox_artboard": [
+      -191,
+      -288,
+      1270,
+      1172
+     ],
+     "dosya": null,
+     "not": "ürün yer tutucusu (zeminli tam sahne fotoğrafı), alınmadı"
+    },
+    {
+     "katman": "Layer 58",
+     "grup": "TEMA",
+     "tur": "smartobject",
+     "bbox_artboard": [
+      -421,
+      190,
+      1499,
+      2250
+     ],
+     "dosya": "katmanlar/01_tema_layer_58.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "Color Fill 1",
+     "grup": "TEMA",
+     "tur": "solidcolorfill",
+     "bbox_artboard": [
+      -62,
+      757,
+      1140,
+      834
+     ],
+     "dosya": "katmanlar/02_tema_color_fill_1.png",
+     "opaklik": 255,
+     "karisim": "NORMAL",
+     "not": "Gradient Overlay script ile yeniden çizildi (doğrusal, açı 0, ölçek %90; #A99C86 → #E8DFD6 → #A99C86); şekil maskesi PSD kaynaklı"
+    },
+    {
+     "katman": "BLUEDIAMOND LOGO copy 3",
+     "grup": "LOGO",
+     "tur": "smartobject",
+     "bbox_artboard": [
+      331,
+      1164,
+      748,
+      1253
+     ],
+     "dosya": "katmanlar/03_logo_bluediamond_logo_copy_3.png",
+     "opaklik": 255,
+     "karisim": "NORMAL",
+     "not": "Color Overlay efekti PSD içinde kapalı; ham raster kullanıldı"
+    },
+    {
+     "katman": "0,36 Karat Pırlanta Safir Şans Kolyesi",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      278,
+      905,
+      801,
+      1006
+     ],
+     "dosya": "katmanlar/04_yazi_0_36_karat_pirlanta_safir_sans_kolyesi.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "14.990 TL",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      379,
+      1028,
+      700,
+      1086
+     ],
+     "dosya": "katmanlar/05_yazi_14_990_tl.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "Son 90 Günün En Düşük Fiyatı",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      194,
+      775,
+      887,
+      828
+     ],
+     "dosya": "katmanlar/06_yazi_son_90_gunun_en_dusuk_fiyati.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    }
+   ]
+  }
+ },
+ "B": {
+  "1x1": {
+   "artboard": "1080x1080_meta",
+   "boyut": [
+    1080,
+    1080
+   ],
+   "bbox_psd": [
+    0,
+    4,
+    1080,
+    1084
+   ],
+   "katmanlar": [
+    {
+     "katman": "Katman 89",
+     "grup": "ÜRÜN",
+     "tur": "pixel",
+     "bbox_artboard": [
+      -190,
+      -380,
+      1271,
+      1080
+     ],
+     "dosya": null,
+     "not": "ürün yer tutucusu (zeminli tam sahne fotoğrafı), alınmadı"
+    },
+    {
+     "katman": "Son 90 Günün En Düşük Fiyatı",
+     "grup": "ÜRÜN",
+     "tur": "type",
+     "bbox_artboard": [
+      122,
+      59,
+      958,
+      123
+     ],
+     "dosya": "katmanlar/01_urun_son_90_gunun_en_dusuk_fiyati.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "BLUEDIAMOND LOGO copy 3",
+     "grup": "LOGO",
+     "tur": "smartobject",
+     "bbox_artboard": [
+      332,
+      929,
+      749,
+      1018
+     ],
+     "dosya": "katmanlar/02_logo_bluediamond_logo_copy_3.png",
+     "opaklik": 255,
+     "karisim": "NORMAL",
+     "not": "Color Overlay efekti PSD içinde kapalı; ham raster kullanıldı"
+    },
+    {
+     "katman": "0,36 Karat Pırlanta Safir Şans Kolyesi",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      274,
+      673,
+      807,
+      776
+     ],
+     "dosya": "katmanlar/03_yazi_0_36_karat_pirlanta_safir_sans_kolyesi.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "14.990 TL",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      377,
+      798,
+      703,
+      858
+     ],
+     "dosya": "katmanlar/04_yazi_14_990_tl.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    }
+   ]
+  },
+  "4x5": {
+   "artboard": "1080x1350_meta",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "bbox_psd": [
+    1202,
+    4,
+    2282,
+    1354
+   ],
+   "katmanlar": [
+    {
+     "katman": "Katman 89",
+     "grup": "ÜRÜN",
+     "tur": "pixel",
+     "bbox_artboard": [
+      -341,
+      -412,
+      1422,
+      1350
+     ],
+     "dosya": null,
+     "not": "ürün yer tutucusu (zeminli tam sahne fotoğrafı), alınmadı"
+    },
+    {
+     "katman": "BLUEDIAMOND LOGO copy 3",
+     "grup": "LOGO",
+     "tur": "smartobject",
+     "bbox_artboard": [
+      332,
+      1171,
+      749,
+      1260
+     ],
+     "dosya": "katmanlar/01_logo_bluediamond_logo_copy_3.png",
+     "opaklik": 255,
+     "karisim": "NORMAL",
+     "not": "Color Overlay efekti PSD içinde kapalı; ham raster kullanıldı"
+    },
+    {
+     "katman": "0,36 Karat Pırlanta Safir Şans Kolyesi",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      249,
+      848,
+      831,
+      961
+     ],
+     "dosya": "katmanlar/02_yazi_0_36_karat_pirlanta_safir_sans_kolyesi.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "14.990 TL",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      363,
+      985,
+      718,
+      1051
+     ],
+     "dosya": "katmanlar/03_yazi_14_990_tl.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "Son 90 Günün En Düşük Fiyatı kopya",
+     "grup": "1080x1350_meta",
+     "tur": "type",
+     "bbox_artboard": [
+      122,
+      59,
+      958,
+      123
+     ],
+     "dosya": "katmanlar/04_1080x1350_meta_son_90_gunun_en_dusuk_fiyati_kopya.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    }
+   ]
+  },
+  "9x16_story": {
+   "artboard": "1080x1920_meta_story",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "bbox_psd": [
+    2403,
+    0,
+    3483,
+    1920
+   ],
+   "katmanlar": [
+    {
+     "katman": "Katman 90",
+     "grup": "ÜRÜN",
+     "tur": "pixel",
+     "bbox_artboard": [
+      -1302,
+      -54,
+      2087,
+      2044
+     ],
+     "dosya": null,
+     "not": "ürün yer tutucusu (zeminli tam sahne fotoğrafı), alınmadı"
+    },
+    {
+     "katman": "BLUEDIAMOND LOGO copy 3",
+     "grup": "LOGO",
+     "tur": "smartobject",
+     "bbox_artboard": [
+      331,
+      1393,
+      749,
+      1483
+     ],
+     "dosya": "katmanlar/01_logo_bluediamond_logo_copy_3.png",
+     "opaklik": 255,
+     "karisim": "NORMAL",
+     "not": "Color Overlay efekti PSD içinde kapalı; ham raster kullanıldı"
+    },
+    {
+     "katman": "0,36 Karat Pırlanta Safir Şans Kolyesi",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      248,
+      1071,
+      830,
+      1184
+     ],
+     "dosya": "katmanlar/02_yazi_0_36_karat_pirlanta_safir_sans_kolyesi.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "14.990 TL",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      362,
+      1208,
+      717,
+      1274
+     ],
+     "dosya": "katmanlar/03_yazi_14_990_tl.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "Son 90 Günün En Düşük Fiyatı kopya 2",
+     "grup": "1080x1920_meta_story",
+     "tur": "type",
+     "bbox_artboard": [
+      122,
+      315,
+      958,
+      379
+     ],
+     "dosya": "katmanlar/04_1080x1920_meta_story_son_90_gunun_en_dusuk_fiyati_kopya_2.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    }
+   ]
+  },
+  "9x16_reels": {
+   "artboard": "1080x1920_meta_reels",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "bbox_psd": [
+    3605,
+    0,
+    4685,
+    1920
+   ],
+   "katmanlar": [
+    {
+     "katman": "Katman 90",
+     "grup": "ÜRÜN",
+     "tur": "pixel",
+     "bbox_artboard": [
+      -756,
+      -151,
+      1270,
+      2057
+     ],
+     "dosya": null,
+     "not": "ürün yer tutucusu (zeminli tam sahne fotoğrafı), alınmadı"
+    },
+    {
+     "katman": "BLUEDIAMOND LOGO copy 3",
+     "grup": "LOGO",
+     "tur": "smartobject",
+     "bbox_artboard": [
+      331,
+      1163,
+      749,
+      1253
+     ],
+     "dosya": "katmanlar/01_logo_bluediamond_logo_copy_3.png",
+     "opaklik": 255,
+     "karisim": "NORMAL",
+     "not": "Color Overlay efekti PSD içinde kapalı; ham raster kullanıldı"
+    },
+    {
+     "katman": "0,36 Karat Pırlanta Safir Şans Kolyesi",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      278,
+      905,
+      801,
+      1006
+     ],
+     "dosya": "katmanlar/02_yazi_0_36_karat_pirlanta_safir_sans_kolyesi.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "14.990 TL",
+     "grup": "YAZI",
+     "tur": "type",
+     "bbox_artboard": [
+      379,
+      1028,
+      700,
+      1086
+     ],
+     "dosya": "katmanlar/03_yazi_14_990_tl.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    },
+    {
+     "katman": "Son 90 Günün En Düşük Fiyatı kopya 3",
+     "grup": "1080x1920_meta_reels",
+     "tur": "type",
+     "bbox_artboard": [
+      122,
+      255,
+      958,
+      319
+     ],
+     "dosya": "katmanlar/04_1080x1920_meta_reels_son_90_gunun_en_dusuk_fiyati_kopya_3.png",
+     "opaklik": 255,
+     "karisim": "NORMAL"
+    }
+   ]
+  }
+ }
+}

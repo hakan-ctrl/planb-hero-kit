@@ -1,0 +1,17 @@
+{
+ "not": "Sahip, 17 Eki 2026: 'saten dalga güzel. saten dalga için 3 farklı varyant daha çalış farklı satenler ve kıvrımlar olabilir.' Ortak kısım istemler_saten.json ile aynı (renk skalası, ürün alanı, metin alanları).",
+ "ortak": "Empty luxury jewelry advertising background plate, vertical 9:16, photorealistic studio photograph of real satin fabric. No product, no jewelry, no ring, no props, no text, no logo. COLOR PALETTE - only deep navy and midnight blue tones: darkest #00081d, mid #001236, light #011f5f, brightest sheen a soft silver-blue around #3a5fa8; no purple, no teal, no other hues. EYE-FRIENDLY - low contrast, smooth satin sheen, no harsh hotspots, no crumpled or busy wrinkles, calm and premium. LAYOUT - the area about 35 to 50 percent from the top, horizontally centered, is a calm, smooth, slightly brighter satin area where a piece of jewelry will be placed later (it can take a soft contact shadow); the top 15 percent and the bottom 40 percent stay darker navy so white text stays readable; the folds carry the eye towards the center. High-end jewelry catalog quality, subtle fine film grain, no banding. FOLDS AND LIGHT - ",
+ "params": {
+  "model": "gpt_image_2_5",
+  "quality": "high",
+  "resolution": "4k",
+  "aspect_ratio": "9:16",
+  "background": "opaque",
+  "count": 1
+ },
+ "zeminler": {
+  "z1b_agir_saten": "heavy duchesse satin with a deep, dense, velvety sheen, draped in three broad, thick, rounded diagonal waves running from upper right to lower left (the opposite direction of a classic drape); a soft key light from the upper right lays wide, soft silver-blue highlights along the crests; in the center the satin flattens into a smooth, softly lit plane.",
+  "z1c_ince_ipek": "fine, lightweight silk charmeuse with a liquid, almost mirror-like sheen, draped in five or six long, slender diagonal waves from upper left to lower right that grow gentler towards the center; thin, soft silver-blue highlight lines run along each crest; the middle opens into a smooth, calm plane.",
+  "z1d_katmanli": "two layers of satin: a smooth satin plane in the center where the jewelry will sit, large soft horizontal waves rising behind it like a calm sea of silk, and one wide, slow fold sweeping across the lower part in front; a soft backlight makes a faint glow on the crests of the rear waves; the front fold stays darker for the price area."
+ }
+}

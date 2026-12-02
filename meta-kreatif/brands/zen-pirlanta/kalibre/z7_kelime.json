@@ -1,0 +1,8 @@
+[
+ {"ad": "w1", "metin": "TEKTAŞ", "box": [166, 127, 390, 192], "cap": [140, 181], "agirlik": ["Bold"]},
+ {"ad": "w2", "metin": "PIRLANTA", "box": [409, 127, 698, 192], "cap": [140, 181], "agirlik": ["Bold"]},
+ {"ad": "w3", "metin": "YÜZÜK", "box": [712, 127, 913, 192], "cap": [140, 181], "agirlik": ["Bold"]},
+ {"ad": "s1", "metin": "ŞİMDİ", "box": [273, 204, 401, 257], "cap": [213, 248], "agirlik": ["Regular"]},
+ {"ad": "s2", "metin": "ÇOK", "box": [420, 204, 529, 257], "cap": [213, 248], "agirlik": ["Regular"]},
+ {"ad": "s3", "metin": "AVANTAJLI", "box": [544, 204, 804, 257], "cap": [213, 248], "agirlik": ["Regular"]}
+]

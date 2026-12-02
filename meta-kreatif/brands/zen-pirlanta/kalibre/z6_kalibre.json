@@ -1,0 +1,62 @@
+[
+ {
+  "ad": "ct",
+  "metin": "0,70 KARAT",
+  "agirlik": "Regular",
+  "boyut": 41,
+  "harf_araligi_px": -0.82,
+  "tracking_binde": -20.1,
+  "baseline": 287,
+  "pen_x": 424.0,
+  "ink_cx": 540.0,
+  "iou": 0.581
+ },
+ {
+  "ad": "urun_adi",
+  "metin": "TEKTAŞ PIRLANTA YÜZÜK",
+  "agirlik": "Bold",
+  "boyut": 62,
+  "harf_araligi_px": -4.6,
+  "tracking_binde": -74.2,
+  "baseline": 338,
+  "pen_x": 164.0,
+  "ink_cx": 539.5,
+  "iou": 0.222
+ },
+ {
+  "ad": "slogan",
+  "metin": "ŞİMDİ ÇOK AVANTAJLI",
+  "agirlik": "Regular",
+  "boyut": 53,
+  "harf_araligi_px": -2.63,
+  "tracking_binde": -49.7,
+  "baseline": 408,
+  "pen_x": 269.0,
+  "ink_cx": 538.5,
+  "iou": 0.157
+ },
+ {
+  "ad": "eski",
+  "metin": "82.990 TL yerine",
+  "agirlik": "Regular",
+  "boyut": 44,
+  "harf_araligi_px": -1.73,
+  "tracking_binde": -39.4,
+  "baseline": 525,
+  "pen_x": 216.0,
+  "ink_cx": 386.5,
+  "iou": 0.574
+ },
+ {
+  "ad": "guncel",
+  "metin": "75.990 TL",
+  "agirlik": "Bold",
+  "boyut": 60,
+  "harf_araligi_px": -1.85,
+  "tracking_binde": -30.8,
+  "baseline": 516,
+  "pen_x": 575.0,
+  "ink_cx": 719.5,
+  "iou": 0.712
+ }
+]

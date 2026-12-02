@@ -1,0 +1,550 @@
+{
+ "kaynak": "ZEN_HERO_ŞABLON.psd",
+ "varyant": "A",
+ "katmanlar": [
+  {
+   "artboard": "1080x1080_meta",
+   "katman": "ÜRÜN (yer tutucu, dışa aktarılmadı)",
+   "bbox_artboard": [
+    0,
+    -259,
+    1080,
+    821
+   ]
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "grup": "TEMA",
+   "katman": "Layer 69",
+   "tur": "smartobject",
+   "dosya": "A/1080x1080_meta/katmanlar/01_tema__layer_69.png",
+   "bbox_artboard": [
+    -30,
+    578,
+    1109,
+    1219
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "grup": "TEMA",
+   "katman": "Color Fill 1",
+   "tur": "solidcolorfill",
+   "dosya": "A/1080x1080_meta/katmanlar/02_tema__color_fill_1.png",
+   "bbox_artboard": [
+    -61,
+    561,
+    1141,
+    630
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "grup": "YAZI",
+   "katman": "SON 90 GÜNÜN EN DÜŞÜK FİYATI",
+   "tur": "type",
+   "dosya": "A/1080x1080_meta/katmanlar/03_yazi__son_90_gunun_en_dusuk_fiyati.png",
+   "bbox_artboard": [
+    167,
+    573,
+    915,
+    621
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "grup": "YAZI",
+   "katman": "1,25 Karat Pırlanta Yakut Yüzük",
+   "tur": "type",
+   "dosya": "A/1080x1080_meta/katmanlar/04_yazi__1_25_karat_pirlanta_yakut_yuzuk.png",
+   "bbox_artboard": [
+    318,
+    674,
+    763,
+    762
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "grup": "YAZI",
+   "katman": "67.490 TL kopya",
+   "tur": "type",
+   "dosya": "A/1080x1080_meta/katmanlar/05_yazi__67_490_tl_kopya.png",
+   "bbox_artboard": [
+    383,
+    806,
+    699,
+    870
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "grup": "YAZI",
+   "katman": "67.490 TL kopya",
+   "tur": "type",
+   "dosya": "A/1080x1080_meta/katmanlar/06_yazi__67_490_tl_kopya.png",
+   "bbox_artboard": [
+    386,
+    806,
+    698,
+    856
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1080_meta",
+   "grup": "LOGO",
+   "katman": "Zen_Beyaz copy 9",
+   "tur": "smartobject",
+   "dosya": "A/1080x1080_meta/katmanlar/07_logo__zen_beyaz_copy_9.png",
+   "bbox_artboard": [
+    455,
+    927,
+    625,
+    1023
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "katman": "ÜRÜN (yer tutucu, dışa aktarılmadı)",
+   "bbox_artboard": [
+    0,
+    -190,
+    1080,
+    890
+   ]
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "grup": "TEMA",
+   "katman": "Layer 69",
+   "tur": "smartobject",
+   "dosya": "A/1080x1350_meta/katmanlar/01_tema__layer_69.png",
+   "bbox_artboard": [
+    -53,
+    731,
+    1132,
+    1398
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "grup": "TEMA",
+   "katman": "Color Fill 1",
+   "tur": "solidcolorfill",
+   "dosya": "A/1080x1350_meta/katmanlar/02_tema__color_fill_1.png",
+   "bbox_artboard": [
+    -61,
+    689,
+    1141,
+    758
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "grup": "YAZI",
+   "katman": "SON 90 GÜNÜN EN DÜŞÜK FİYATI",
+   "tur": "type",
+   "dosya": "A/1080x1350_meta/katmanlar/03_yazi__son_90_gunun_en_dusuk_fiyati.png",
+   "bbox_artboard": [
+    167,
+    701,
+    915,
+    749
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "grup": "YAZI",
+   "katman": "1,25 Karat Pırlanta Yakut Yüzük",
+   "tur": "type",
+   "dosya": "A/1080x1350_meta/katmanlar/04_yazi__1_25_karat_pirlanta_yakut_yuzuk.png",
+   "bbox_artboard": [
+    294,
+    851,
+    787,
+    948
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "grup": "YAZI",
+   "katman": "67.490 TL kopya",
+   "tur": "type",
+   "dosya": "A/1080x1350_meta/katmanlar/05_yazi__67_490_tl_kopya.png",
+   "bbox_artboard": [
+    366,
+    998,
+    716,
+    1068
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "grup": "YAZI",
+   "katman": "67.490 TL kopya",
+   "tur": "type",
+   "dosya": "A/1080x1350_meta/katmanlar/06_yazi__67_490_tl_kopya.png",
+   "bbox_artboard": [
+    369,
+    998,
+    715,
+    1052
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1350_meta",
+   "grup": "LOGO",
+   "katman": "Zen_Beyaz copy 9",
+   "tur": "smartobject",
+   "dosya": "A/1080x1350_meta/katmanlar/07_logo__zen_beyaz_copy_9.png",
+   "bbox_artboard": [
+    455,
+    1169,
+    625,
+    1265
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "katman": "ÜRÜN (yer tutucu, dışa aktarılmadı)",
+   "bbox_artboard": [
+    -15,
+    -2,
+    1096,
+    1109
+   ]
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "grup": "TEMA",
+   "katman": "Layer 69",
+   "tur": "smartobject",
+   "dosya": "A/1080x1920_meta_story/katmanlar/01_tema__layer_69.png",
+   "bbox_artboard": [
+    -320,
+    952,
+    1399,
+    1920
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "grup": "TEMA",
+   "katman": "Color Fill 1",
+   "tur": "solidcolorfill",
+   "dosya": "A/1080x1920_meta_story/katmanlar/02_tema__color_fill_1.png",
+   "bbox_artboard": [
+    -61,
+    910,
+    1141,
+    979
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "grup": "YAZI",
+   "katman": "SON 90 GÜNÜN EN DÜŞÜK FİYATI",
+   "tur": "type",
+   "dosya": "A/1080x1920_meta_story/katmanlar/03_yazi__son_90_gunun_en_dusuk_fiyati.png",
+   "bbox_artboard": [
+    167,
+    922,
+    915,
+    970
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "grup": "YAZI",
+   "katman": "1,25 Karat Pırlanta Yakut Yüzük",
+   "tur": "type",
+   "dosya": "A/1080x1920_meta_story/katmanlar/04_yazi__1_25_karat_pirlanta_yakut_yuzuk.png",
+   "bbox_artboard": [
+    294,
+    1072,
+    787,
+    1169
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "grup": "YAZI",
+   "katman": "67.490 TL kopya",
+   "tur": "type",
+   "dosya": "A/1080x1920_meta_story/katmanlar/05_yazi__67_490_tl_kopya.png",
+   "bbox_artboard": [
+    366,
+    1219,
+    716,
+    1289
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "grup": "YAZI",
+   "katman": "67.490 TL kopya",
+   "tur": "type",
+   "dosya": "A/1080x1920_meta_story/katmanlar/06_yazi__67_490_tl_kopya.png",
+   "bbox_artboard": [
+    369,
+    1219,
+    715,
+    1273
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1920_meta_story",
+   "grup": "LOGO",
+   "katman": "Zen_Beyaz copy 9",
+   "tur": "smartobject",
+   "dosya": "A/1080x1920_meta_story/katmanlar/07_logo__zen_beyaz_copy_9.png",
+   "bbox_artboard": [
+    455,
+    1390,
+    625,
+    1486
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "katman": "ÜRÜN (yer tutucu, dışa aktarılmadı)",
+   "bbox_artboard": [
+    0,
+    -27,
+    1080,
+    1053
+   ]
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "grup": "TEMA",
+   "katman": "Layer 69",
+   "tur": "smartobject",
+   "dosya": "A/1080x1920_meta_reels/katmanlar/01_tema__layer_69.png",
+   "bbox_artboard": [
+    -452,
+    810,
+    1529,
+    1925
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "grup": "TEMA",
+   "katman": "Color Fill 1",
+   "tur": "solidcolorfill",
+   "dosya": "A/1080x1920_meta_reels/katmanlar/02_tema__color_fill_1.png",
+   "bbox_artboard": [
+    -61,
+    793,
+    1141,
+    862
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "grup": "YAZI",
+   "katman": "SON 90 GÜNÜN EN DÜŞÜK FİYATI",
+   "tur": "type",
+   "dosya": "A/1080x1920_meta_reels/katmanlar/03_yazi__son_90_gunun_en_dusuk_fiyati.png",
+   "bbox_artboard": [
+    167,
+    805,
+    915,
+    853
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "grup": "YAZI",
+   "katman": "1,25 Karat Pırlanta Yakut Yüzük",
+   "tur": "type",
+   "dosya": "A/1080x1920_meta_reels/katmanlar/04_yazi__1_25_karat_pirlanta_yakut_yuzuk.png",
+   "bbox_artboard": [
+    318,
+    906,
+    763,
+    994
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "grup": "YAZI",
+   "katman": "67.490 TL kopya",
+   "tur": "type",
+   "dosya": "A/1080x1920_meta_reels/katmanlar/05_yazi__67_490_tl_kopya.png",
+   "bbox_artboard": [
+    383,
+    1038,
+    699,
+    1102
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "grup": "YAZI",
+   "katman": "67.490 TL kopya",
+   "tur": "type",
+   "dosya": "A/1080x1920_meta_reels/katmanlar/06_yazi__67_490_tl_kopya.png",
+   "bbox_artboard": [
+    386,
+    1038,
+    698,
+    1088
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  },
+  {
+   "artboard": "1080x1920_meta_reels",
+   "grup": "LOGO",
+   "katman": "Zen_Beyaz copy 9",
+   "tur": "smartobject",
+   "dosya": "A/1080x1920_meta_reels/katmanlar/07_logo__zen_beyaz_copy_9.png",
+   "bbox_artboard": [
+    455,
+    1159,
+    625,
+    1255
+   ],
+   "opaklik": 255,
+   "karisim": "NORMAL",
+   "gorunur": true,
+   "efektler": [],
+   "tuval": "artboard boyutunda şeffaf PNG, katman konumunda"
+  }
+ ]
+}

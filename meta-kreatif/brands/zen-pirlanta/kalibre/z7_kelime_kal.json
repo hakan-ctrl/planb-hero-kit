@@ -1,0 +1,74 @@
+[
+ {
+  "ad": "w1",
+  "metin": "TEKTAŞ",
+  "agirlik": "Bold",
+  "boyut": 60,
+  "harf_araligi_px": -1.8,
+  "tracking_binde": -30.0,
+  "baseline": 182,
+  "pen_x": 163.0,
+  "ink_cx": 278.0,
+  "iou": 0.87
+ },
+ {
+  "ad": "w2",
+  "metin": "PIRLANTA",
+  "agirlik": "Bold",
+  "boyut": 62,
+  "harf_araligi_px": -3.17,
+  "tracking_binde": -51.2,
+  "baseline": 174,
+  "pen_x": 405.0,
+  "ink_cx": 553.5,
+  "iou": 0.357
+ },
+ {
+  "ad": "w3",
+  "metin": "YÜZÜK",
+  "agirlik": "Bold",
+  "boyut": 60,
+  "harf_araligi_px": -3.05,
+  "tracking_binde": -50.8,
+  "baseline": 182,
+  "pen_x": 710.0,
+  "ink_cx": 812.5,
+  "iou": 0.846
+ },
+ {
+  "ad": "s1",
+  "metin": "ŞİMDİ",
+  "agirlik": "Regular",
+  "boyut": 52,
+  "harf_araligi_px": -1.5,
+  "tracking_binde": -28.8,
+  "baseline": 249,
+  "pen_x": 269.0,
+  "ink_cx": 337.0,
+  "iou": 0.832
+ },
+ {
+  "ad": "s2",
+  "metin": "ÇOK",
+  "agirlik": "Regular",
+  "boyut": 50,
+  "harf_araligi_px": -0.5,
+  "tracking_binde": -10.0,
+  "baseline": 249,
+  "pen_x": 418.0,
+  "ink_cx": 474.5,
+  "iou": 0.884
+ },
+ {
+  "ad": "s3",
+  "metin": "AVANTAJLI",
+  "agirlik": "Regular",
+  "boyut": 51,
+  "harf_araligi_px": -1.0,
+  "tracking_binde": -19.6,
+  "baseline": 249,
+  "pen_x": 543.0,
+  "ink_cx": 674.0,
+  "iou": 0.872
+ }
+]
