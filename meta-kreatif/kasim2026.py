@@ -453,6 +453,9 @@ def urun_alani(spec, fmt, data, base):
 
 
 YAN_PAY = 24  # ürün ile güvenli alan yan kenarı arası
+# ürün yüksekliği alan yüksekliğinin en çok bu oranı (3 Ara 2026, Sahip: yüzükler tepeye dayanmasın, Zen bileklikteki
+# gibi üstünde ve altında hava kalsın). Genişlikle sınırlanan ürünlerde (bileklik) etkisi yok.
+DIKEY_DOLULUK = 0.80
 
 
 def hedef_alan(spec, fmt, data, base, bos=None):
@@ -468,7 +471,7 @@ def sigdir(alan, w, h, olcek=1.0):
     """En büyük ölçek + simetrik konum: yatayda tuval ortası, dikeyde alanın ortası.
     Dönüş: k, (x0, y0) ürün kutusunun sol üstü."""
     W = alan.get("W", 1080)
-    k = min((alan["x1"] - alan["x0"]) / w, (alan["alt"] - alan["ust"]) / h) * olcek
+    k = min((alan["x1"] - alan["x0"]) / w, (alan["alt"] - alan["ust"]) * DIKEY_DOLULUK / h) * olcek
     x0 = W / 2 - w * k / 2
     y0 = (alan["ust"] + alan["alt"]) / 2 - h * k / 2
     y0 = min(y0, alan["alt"] - h * k)  # ölçek >1 istenirse alt sınırı aşmasın
@@ -529,7 +532,7 @@ def kontrol(spec, fmt, data, base, urun_maske: np.ndarray):
     A = hedef_alan(spec, fmt, data, base, data.get("bosluk") or (80 if spec.get("varyant") == "A" else 130))
     sapma = (xs.min() + xs.max() + 1) / 2 - W / 2
     dikey = (ys.min() + ys.max() + 1) / 2 - (A["ust"] + A["alt"]) / 2
-    dol = max((xs.max() + 1 - xs.min()) / (A["x1"] - A["x0"]), (ys.max() + 1 - ys.min()) / (A["alt"] - A["ust"]))
+    dol = max((xs.max() + 1 - xs.min()) / (A["x1"] - A["x0"]), (ys.max() + 1 - ys.min()) / ((A["alt"] - A["ust"]) * DIKEY_DOLULUK))
     sorun = []
     if d < NEFES: sorun.append(f"nefes {round(d)} < {NEFES}")
     if not icinde: sorun.append("güvenli alan dışı")
