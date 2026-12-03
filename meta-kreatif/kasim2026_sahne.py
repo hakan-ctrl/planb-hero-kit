@@ -101,6 +101,49 @@ def eksen(N: int, c0: float, c1: float, s0: float, s1: float, S: int) -> np.ndar
     return (np.clip(m, 0.5, S - 0.5) - 0.5).astype(np.float32)
 
 
+SICAK = np.array([255, 214, 140], np.float32)  # sıcak sarı ışık (marka örnekleri: DD altın saten yansıması)
+
+
+def sicak_yansima(mm: np.ndarray, m: np.ndarray, taban: int, guc: float) -> np.ndarray:
+    """Ürünün altındaki zemindeki beyaz/soğuk yansıma ve ışıltıları sıcak sarıya çeker. Ürünün kendisine
+    (genişletilmiş maske) dokunmaz; yalnız temas çizgisinin altında, açık ve doygunluğu düşük piksellere uygulanır."""
+    import cv2
+    a = mm.astype(np.float32)
+    H = a.shape[0]
+    hsv = cv2.cvtColor(mm, cv2.COLOR_RGB2HSV).astype(np.float32)
+    v, sat = hsv[..., 2] / 255, hsv[..., 1] / 255
+    beyaz = np.clip((v - 0.55) / 0.35, 0, 1) * np.clip((0.45 - sat) / 0.35, 0, 1)
+    # temas çizgisinin biraz üstünden başlayıp yumuşakça artar: yatay sınır çizgisi oluşmaz
+    bolge = np.clip((np.arange(H, dtype=np.float32) - (taban - 200)) / 400, 0, 1) ** 1.5
+    urun = cv2.dilate(m.astype(np.uint8), np.ones((25, 25), np.uint8)) > 0
+    w = beyaz * bolge[:, None] * (~urun) * guc
+    w = cv2.GaussianBlur(w, (0, 0), 1.2)[..., None]
+    lum = a.mean(2, keepdims=True)
+    sicak = np.clip(lum / 255 * SICAK * 1.08, 0, 255)
+    return np.clip(a * (1 - w) + sicak * w, 0, 255).astype(np.uint8)
+
+
+def net_plaka(spec, fmt, base, sc: np.ndarray, Wt: np.ndarray, alt: float):
+    """Esneyen bölge için marka zemininin net plakası (ufuk ürün tabanına hizalı), renk ortalaması ve kontrastı
+    sahnenin esnemeyen zemin bölgesine eşlenir. Düz renk zeminli şablonda None (bulanık esnetme kalır)."""
+    z = K.MARKA[spec["marka"]]["zemin"][spec["varyant"]]
+    if z.startswith("#"):
+        return None
+    pl = np.asarray(K.zemin(spec, fmt, base, hedef_y=alt)).astype(np.float32)
+    w = Wt[..., 0]
+    ref = (w < 0.15)
+    ref[int(alt):] = False  # zemin rengi ürünün üstündeki bölgeden; yansıma/ışıltı karışmasın
+    hed = (w > 0.5)
+    if ref.sum() < 500:
+        return pl
+    out = pl.copy()
+    for c in range(3):
+        rs, rp = sc[..., c][ref], pl[..., c][ref]
+        k = (rs.std() + 1e-3) / (rp.std() + 1e-3)
+        out[..., c] = (pl[..., c] - rp.mean()) * min(max(k, 0.6), 1.6) + rs.mean()
+    return np.clip(out, 0, 255)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--marka", required=True)
@@ -112,6 +155,8 @@ def main():
     ap.add_argument("--bosluk", type=int, help="ürün altı ile ilk sabit öğe arası px (varsayılan A 80, B 130)")
     ap.add_argument("--genislik", type=int, help="ürün genişliği üst sınırı px")
     ap.add_argument("--taban", type=int, help="master'da temas çizgisi y (elle)")
+    ap.add_argument("--sicak", type=float, default=0.75, help="zemindeki beyaz yansıma/ışıltıları sıcak sarıya çekme gücü 0-1 (marka geri bildirimi 3 Ara 2026)")
+    ap.add_argument("--zemin-dolgu", dest="zemin_dolgu", type=int, default=1, help="esneyen bölgeyi marka zemininin net plakasıyla doldur (1) ya da bulanık esnet (0)")
     a = ap.parse_args()
     M = K.MARKA[a.marka]
     base = ROOT / "brands" / M["dir"]
@@ -136,6 +181,9 @@ def main():
         cut.putalpha(Image.fromarray((m[by0:by1, bx0:bx1] * 255).astype(np.uint8)))
         nokt = [(bx0 + fx * pw0, by0 + fy * ph0, s) for fx, fy, s in otomatik_isilti(cut)]
     mm = np.asarray(master)
+    if a.sicak > 0:
+        mm = sicak_yansima(mm, m, taban, a.sicak)
+        Image.fromarray(mm).save(out / "_master_sicak.jpg", quality=90)
     sj = {"master": str(a.master), "urun_master": [int(bx0), int(by0), int(pw0), int(ph0)], "taban": int(taban), "formatlar": {}}
     kontrol = []
     for fmt, (W, H) in K.FORMATS.items():
@@ -169,8 +217,9 @@ def main():
         wr = np.clip((yy - y0f) / max(y1f - y0f, 1), 0, 1) * 0.9
         wy = np.maximum(wy, wr)
         Wt = np.maximum(wx[None, :], wy[:, None])
-        Wt = cv2.GaussianBlur(Wt, (0, 0), 12)[..., None]
-        yumusak = cv2.GaussianBlur(sc, (0, 0), 30)
+        Wt = cv2.GaussianBlur(Wt, (0, 0), 40 if a.zemin_dolgu else 12)[..., None]  # net plakaya geçiş geniş olsun, dikiş görünmesin
+        plaka = net_plaka(spec, fmt, base, sc, Wt, alt) if a.zemin_dolgu else None
+        yumusak = plaka if plaka is not None else cv2.GaussianBlur(sc, (0, 0), 30)
         sc = np.clip(sc * (1 - Wt) + yumusak * Wt, 0, 255).astype(np.uint8)
         Mx = np.array([[1 / k, 0, -ox / k], [0, 1 / k, -oy / k]], np.float32)
         mk = cv2.warpAffine((m * 255).astype(np.uint8), Mx, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP,
