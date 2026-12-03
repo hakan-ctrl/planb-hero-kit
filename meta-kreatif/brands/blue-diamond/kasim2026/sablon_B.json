@@ -336,7 +336,13 @@
      ]
     }
    },
-   "kaydir": {}
+   "kaydir": {
+    "01_logo_bluediamond_logo_copy_3.png": 41,
+    "02_yazi_0_36_karat_pirlanta_safir_sans_kolyesi.png": 41,
+    "03_yazi_14_990_tl.png": 41,
+    "yazi:ad": 41,
+    "yazi:fiyat": 41
+   }
   }
  }
 }

@@ -325,6 +325,28 @@ def _guvenli_kaydirma(m, v, fmt, dosyalar, yazilar):
         b = y["bbox"]
         if b[1] < ust:
             k["yazi:" + rol] = ust - b[1]
+    if fmt == "9x16_story":
+        # Story: alttaki yazı bloğu (bant, ad, fiyat, logo) güvenli alanın altına yaslanır (3 Ara 2026, Sahip:
+        # yazılar yukarıda kalıyordu). Üstteki öğeler (B'de üst iddia) yerinde kalır.
+        H = FORMATS[fmt][1]
+        blok, alt_uc = [], 0
+        for p in dosyalar:
+            b = ink(np.asarray(Image.open(p).getchannel("A")), 8)
+            if not b or b[1] < H * 0.3:
+                continue
+            blok.append(p.name)
+            if b[3] < H - 5:  # tam boy panel/zemin katmanları alt ucu belirlemez
+                alt_uc = max(alt_uc, b[3] + k.get(p.name, 0))
+        for rol, y in yazilar.items():
+            b = y["bbox"]
+            if b[1] < H * 0.3:
+                continue
+            blok.append("yazi:" + rol)
+            alt_uc = max(alt_uc, b[3] + k.get("yazi:" + rol, 0))
+        dy = int(alt - 12 - alt_uc) if alt_uc else 0
+        if dy > 0:
+            for n in blok:
+                k[n] = k.get(n, 0) + dy
     return k
 
 

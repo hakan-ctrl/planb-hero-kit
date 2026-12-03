@@ -365,7 +365,15 @@
      }
     }
    },
-   "kaydir": {}
+   "kaydir": {
+    "01_yazi_alti_renk__katman_91.png": 38,
+    "03_yazi__1_25_karat_pirlanta_yakut_yuzuk.png": 38,
+    "04_yazi__67_490_tl_kopya.png": 38,
+    "05_yazi__67_490_tl.png": 38,
+    "06_logo__zen_beyaz_copy_9.png": 38,
+    "yazi:ad": 38,
+    "yazi:fiyat": 38
+   }
   }
  }
 }

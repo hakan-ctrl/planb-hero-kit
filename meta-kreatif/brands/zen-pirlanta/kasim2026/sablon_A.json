@@ -369,7 +369,18 @@
      }
     }
    },
-   "kaydir": {}
+   "kaydir": {
+    "01_tema__layer_69.png": 38,
+    "02_tema__color_fill_1.png": 38,
+    "03_yazi__son_90_gunun_en_dusuk_fiyati.png": 38,
+    "04_yazi__1_25_karat_pirlanta_yakut_yuzuk.png": 38,
+    "05_yazi__67_490_tl_kopya.png": 38,
+    "06_yazi__67_490_tl_kopya.png": 38,
+    "07_logo__zen_beyaz_copy_9.png": 38,
+    "yazi:iddia": 38,
+    "yazi:ad": 38,
+    "yazi:fiyat": 38
+   }
   }
  }
 }
