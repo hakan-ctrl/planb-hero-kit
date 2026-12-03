@@ -124,24 +124,30 @@ def sicak_yansima(mm: np.ndarray, m: np.ndarray, taban: int, guc: float) -> np.n
 
 
 def net_plaka(spec, fmt, base, sc: np.ndarray, Wt: np.ndarray, alt: float):
-    """Esneyen bölge için marka zemininin net plakası (ufuk ürün tabanına hizalı), renk ortalaması ve kontrastı
-    sahnenin esnemeyen zemin bölgesine eşlenir. Düz renk zeminli şablonda None (bulanık esnetme kalır)."""
+    """Esneyen bölge için marka zemininin net plakası (ufuk ürün tabanına hizalı). Plakanın ince dokusu korunur;
+    düşük frekanslı renk/ışık farkı sahnenin esnemeyen bölgesinden ölçülüp yumuşakça dışarı taşınarak plakaya
+    eklenir (dikiş ve açık renkli kutu oluşmaz). Düz renk zeminli şablonda None (bulanık esnetme kalır)."""
+    import cv2
     z = K.MARKA[spec["marka"]]["zemin"][spec["varyant"]]
     if z.startswith("#"):
         return None
     pl = np.asarray(K.zemin(spec, fmt, base, hedef_y=alt)).astype(np.float32)
-    w = Wt[..., 0]
-    ref = (w < 0.15)
-    ref[int(alt):] = False  # zemin rengi ürünün üstündeki bölgeden; yansıma/ışıltı karışmasın
-    hed = (w > 0.5)
-    if ref.sum() < 500:
+    H, W = pl.shape[:2]
+    gecerli = (Wt[..., 0] < 0.12).astype(np.float32)
+    if gecerli.sum() < 500:
         return pl
-    out = pl.copy()
-    for c in range(3):
-        rs, rp = sc[..., c][ref], pl[..., c][ref]
-        k = (rs.std() + 1e-3) / (rp.std() + 1e-3)
-        out[..., c] = (pl[..., c] - rp.mean()) * min(max(k, 0.6), 1.6) + rs.mean()
-    return np.clip(out, 0, 255)
+    f = 8  # düşük frekans hesabı küçük ölçekte
+    hs, ws = max(1, H // f), max(1, W // f)
+    d = cv2.resize((sc.astype(np.float32) - pl), (ws, hs), interpolation=cv2.INTER_AREA)
+    g = cv2.resize(gecerli, (ws, hs), interpolation=cv2.INTER_AREA)
+    sig = max(ws, hs) / 6
+    num = cv2.GaussianBlur(d * g[..., None], (0, 0), sig)
+    den = cv2.GaussianBlur(g, (0, 0), sig)[..., None]
+    ort = (d * g[..., None]).sum((0, 1)) / max(g.sum(), 1)
+    kor = np.where(den > 1e-3, num / np.maximum(den, 1e-3), ort)
+    kor = cv2.GaussianBlur(kor, (0, 0), sig / 2)
+    kor = cv2.resize(kor, (W, H), interpolation=cv2.INTER_CUBIC)
+    return np.clip(pl + kor, 0, 255)
 
 
 def main():
@@ -218,6 +224,17 @@ def main():
         wy = np.maximum(wy, wr)
         Wt = np.maximum(wx[None, :], wy[:, None])
         Wt = cv2.GaussianBlur(Wt, (0, 0), 40 if a.zemin_dolgu else 12)[..., None]  # net plakaya geçiş geniş olsun, dikiş görünmesin
+        if a.zemin_dolgu and not K.MARKA[a.marka]["zemin"][a.varyant].startswith("#"):
+            # master yalnız ürün + yansıma çevresindeki yumuşak elipste kalır; dışı net marka zemini.
+            # Dikdörtgen esneme sınırı (açık renkli kutu) görünmez.
+            ux0, uy0 = ox + bx0 * k, oy + by0 * k
+            uw, uh = pw0 * k, (by1 - by0 + 0.45 * ph0) * k
+            cx, cy = ux0 + uw / 2, uy0 + uh / 2
+            rx, ry = uw / 2 * 1.25 + 40, uh / 2 * 1.25 + 40
+            XX, YY = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
+            r = np.sqrt(((XX - cx) / rx) ** 2 + ((YY - cy) / ry) ** 2)
+            Wm = np.clip((1.25 - r) / 0.35, 0, 1)
+            Wt = np.maximum(Wt, (1 - Wm)[..., None])
         plaka = net_plaka(spec, fmt, base, sc, Wt, alt) if a.zemin_dolgu else None
         yumusak = plaka if plaka is not None else cv2.GaussianBlur(sc, (0, 0), 30)
         sc = np.clip(sc * (1 - Wt) + yumusak * Wt, 0, 255).astype(np.uint8)
