@@ -62,6 +62,25 @@ ACI = {
 }
 NESNE = {"yuzuk": "ring", "kolye": "necklace", "kupe": "pair of earrings", "bileklik": "bracelet"}
 
+# Zen 8 Ara 2026: AI ürünün arkasına beyaz hale/ışık hüzmesi koyuyor, taş ve pavé ayrıntısını yumuşatıyordu.
+ISIK_KILIDI = {
+    "zen": (
+        "LIGHTING LOCK (follow the agency sample, more important than any lighting idea of your own): the only strong light "
+        "in the scene is the soft diagonal light shaft already present in the background image, entering from the upper "
+        "right and falling across the back wall; keep it exactly where and how bright it is in the background image. "
+        "The wall directly behind and around the product stays the calm, mid-tone warm beige of the background, slightly "
+        "darker than the jewellery, so the product stands out by contrast. Do NOT add a backlight, halo, glow, bloom, light "
+        "beam, white spotlight, vertical light streak or bright patch behind, above or around the product, and do not "
+        "brighten the floor into a white pool. Light the jewellery itself with a soft frontal key from the upper left and "
+        "a gentle fill, giving crisp specular highlights on the metal and real fire inside the stones. Overall exposure "
+        "matches the background image; nothing is blown out to pure white."),
+}
+SADAKAT = (
+    "PRODUCT FIDELITY CHECK: before finishing, compare the jewellery with the product images stone by stone. Every small "
+    "pavé or halo diamond is a separate, crisp, individually set round stone, the same count and spacing as in the product "
+    "images, never a blurred, melted or glittery band. Centre-stone shape, facet pattern, size relative to the band, colour "
+    "saturation, prong count and prong shape, gallery, band width and band profile match the product images exactly.")
+
 
 def kur(marka: str, zemin: str, grup: str, notu: str | None) -> str:
     t = (ROOT / KAYNAK[(marka, zemin)]).read_text(encoding="utf-8").replace("**", "")
@@ -89,6 +108,10 @@ def kur(marka: str, zemin: str, grup: str, notu: str | None) -> str:
                   f"- {ACI[grup]}\n- {ORTAK_SIMETRI}\n- Preserve the product's real proportions.")
     t = re.sub(r"as a high-quality 5000 × 5000 PNG, with the product contained within the centered maximum 1000 × 1000 pixel area\.",
                "as a high-quality vertical 9:16 PNG, with the product composed as described in section 2.", t)
+    keskin = "Keep the jewellery exceptionally sharp, detailed and photorealistic."
+    ek = ([ISIK_KILIDI[marka]] if marka in ISIK_KILIDI else []) + [SADAKAT]
+    assert keskin in t, "ışık paragrafı bulunamadı"
+    t = t.replace(keskin, keskin + "\n" + "\n".join(ek), 1)
     if notu:
         t = t.replace("FINAL PRIORITY",
                       f"7. PRODUCT-SPECIFIC NOTES (follow exactly, they override anything above)\n{notu.strip()}\nFINAL PRIORITY", 1)

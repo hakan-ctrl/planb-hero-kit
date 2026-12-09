@@ -31,3 +31,17 @@ Master'ı packshot ile 2x büyütüp karşılaştır: taş boyu, tırnak, omuz t
 ## Geçmiş (26 Kas, örnek ürünler)
 - Tur 1 (packshot açısı): 64 kredi. Tur 2 (açı tarifi, çok açılı referans): 64 kredi; Zen ve DD GPT uygun, BD yandan profil çıktı.
 - BD tur 3 (simetri + ürün notu, 2 varyant): 24 kredi; simetrik önden, ama yüzük yatık. Yüzük bloğuna "~45° geriye yatık, baş tepede" eklendi.
+
+## 8 Ara 2026 · Zen yeniden üretim dersleri
+- **Işık kilidi (Zen):** istem, ürünün arkasına hale/ışık hüzmesi koymayı yasaklar; tek güçlü ışık zeminin sağ üst hüzmesi. Eski üretimlerde AI ürünün arkasına beyaz hale koyuyordu.
+- **Ürün sadakati (üç marka):** istem, model bitirmeden ürünü taş taş packshot ile karşılaştırmasını ister.
+- **Zemin rengi:** `kasim2026_sahne.py` net plaka renk düzeltmesini ürün + yansıma bölgesi dışından ölçer (renkli taş zemini soğuk griye çekiyordu).
+- **Elle ürün kutusu:** `kasim2026_sahne.py --kutu x0,y0,x1,y1` (master px). Kolyede yalnız pendant (bail üstü → alt uç; zincir kadraj dışına çıkar), küpede çift, bileklikte tüm halka. Otomatik maske bunlarda yanlış kutu buluyor; `_kontrol.jpg` ile doğrula.
+- **Kampanya alanları (is.json):** `"iddia": "ozel", "iddia_metni": "Net %50 İndirim"`, `"rozet": "yeni_yil"` (brands/zen-pirlanta/kampanya/yeni_yil/), `"eski_fiyat": 46000, "fiyat_satiri": "eski_cizili_yeni_buyuk"`. Ürün rozetten en az 50 px uzak durur.
+- **Zemin modu (detay, varsayılan):** `kasim2026_sahne.py` zeminin tamamını marka zemininden alır; AI sahnesinden yalnız ürün (maske) ve yerel detay (yansıma, ışıltı, temas gölgesi = AI görseli − AI'nın kendi yumuşak zemini) aktarılır. Eski `--zemin-modu elips` yönteminde AI zemini ürün çevresinde elips olarak kalıyor, marka zemini ile ışık/ton farkı pencere gibi görünüyordu.
+
+## Zen Kasım 2026 kilidi (9 Ara 2026, Sahip onayı)
+- Zen'in Kasım 2026 görünümü kilitli: `brands/zen-pirlanta/kasim2026/kilit/` (kilit.json, altın master + is.json, 8 altın statik).
+- `kasim2026.py uret --marka zen` görünümü belirleyen dosyalardan biri değişmişse üretmez.
+- Motor değişikliği yapıldıysa: `python3 kasim2026_kilit.py dogrula --marka zen --imzala`. Çıktılar aynıysa imzalar; farklıysa durur, `--fark-dizin` ile önce/sonra çıkarılır, Sahip onayı olmadan yeniden kilitlenmez.
+- BD ve DD kilitsiz.

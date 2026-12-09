@@ -123,7 +123,7 @@ def sicak_yansima(mm: np.ndarray, m: np.ndarray, taban: int, guc: float) -> np.n
     return np.clip(a * (1 - w) + sicak * w, 0, 255).astype(np.uint8)
 
 
-def net_plaka(spec, fmt, base, sc: np.ndarray, Wt: np.ndarray, alt: float):
+def net_plaka(spec, fmt, base, sc: np.ndarray, Wt: np.ndarray, alt: float, haric=None):
     """Esneyen bölge için marka zemininin net plakası (ufuk ürün tabanına hizalı). Plakanın ince dokusu korunur;
     düşük frekanslı renk/ışık farkı sahnenin esnemeyen bölgesinden ölçülüp yumuşakça dışarı taşınarak plakaya
     eklenir (dikiş ve açık renkli kutu oluşmaz). Düz renk zeminli şablonda None (bulanık esnetme kalır)."""
@@ -134,6 +134,9 @@ def net_plaka(spec, fmt, base, sc: np.ndarray, Wt: np.ndarray, alt: float):
     pl = np.asarray(K.zemin(spec, fmt, base, hedef_y=alt)).astype(np.float32)
     H, W = pl.shape[:2]
     gecerli = (Wt[..., 0] < 0.12).astype(np.float32)
+    if haric is not None:  # ürün + yansıması renk farkına girmesin (8 Ara 2026: mavi taş zemini maviye çekiyordu)
+        x0, y0, x1, y1 = (int(round(v)) for v in haric)
+        gecerli[max(0, y0):max(0, y1), max(0, x0):max(0, x1)] = 0
     if gecerli.sum() < 500:
         return pl
     f = 8  # düşük frekans hesabı küçük ölçekte
@@ -150,6 +153,21 @@ def net_plaka(spec, fmt, base, sc: np.ndarray, Wt: np.ndarray, alt: float):
     return np.clip(pl + kor, 0, 255)
 
 
+def detay_aktar(sc, mk, pl, Wm, W):
+    """Zemin = marka zemini (tamamı). AI sahnesinden yalnız ürün (maske) ve ürünün zemine bıraktığı yerel detay
+    (yansıma, ışıltı, temas gölgesi) aktarılır: AI'nın kendi yumuşak zemini (ürün hariç, büyük bulanıklık) çıkarılıp
+    kalan fark plakaya eklenir. AI'nın çizdiği ışık hüzmeleri ve ton plakaya taşınmaz; pencere/elips görünmez."""
+    s = sc.astype(np.float32)
+    urun = cv2.dilate(mk, np.ones((9, 9), np.uint8)).astype(np.float32) / 255
+    disari = 1 - urun
+    sig = 0.07 * W
+    zem = cv2.GaussianBlur(s * disari[..., None], (0, 0), sig) / np.maximum(cv2.GaussianBlur(disari, (0, 0), sig), 1e-3)[..., None]
+    fark = (s - zem) * disari[..., None]
+    alt = pl + fark * Wm[..., None]
+    al = cv2.GaussianBlur(cv2.dilate(mk, np.ones((3, 3), np.uint8)).astype(np.float32) / 255, (0, 0), 1.2)[..., None]
+    return np.clip(alt * (1 - al) + s * al, 0, 255).astype(np.uint8)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--marka", required=True)
@@ -161,7 +179,12 @@ def main():
     ap.add_argument("--bosluk", type=int, help="ürün altı ile ilk sabit öğe arası px (varsayılan A 80, B 130)")
     ap.add_argument("--genislik", type=int, help="ürün genişliği üst sınırı px")
     ap.add_argument("--taban", type=int, help="master'da temas çizgisi y (elle)")
+    ap.add_argument("--kutu", help="master'da ürün kutusu x0,y0,x1,y1 (elle; kolyede yalnız pendant, küpede çift, "
+                    "bileklikte tüm halka). Kutudaki tüm maske bileşenleri alınır, taban = y1")
     ap.add_argument("--sicak", type=float, default=0.75, help="zemindeki beyaz yansıma/ışıltıları sıcak sarıya çekme gücü 0-1 (marka geri bildirimi 3 Ara 2026)")
+    ap.add_argument("--zemin-modu", dest="zemin_modu", default="detay", choices=["detay", "elips"],
+                    help="detay (8 Ara 2026, varsayılan): zeminin tamamı marka dosyası, AI'dan yalnız ürün + yansıma/ışıltı/gölge "
+                         "detayı aktarılır (AI zemini ile marka zemini arasında pencere/ton farkı oluşmaz). elips: eski yöntem")
     ap.add_argument("--zemin-dolgu", dest="zemin_dolgu", type=int, default=1, help="esneyen bölgeyi marka zemininin net plakasıyla doldur (1) ya da bulanık esnet (0)")
     a = ap.parse_args()
     M = K.MARKA[a.marka]
@@ -172,12 +195,20 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     master = Image.open(a.master).convert("RGB")
     m, alfa = maske(master)
-    taban = a.taban or taban_bul(m)
+    if a.kutu:  # 8 Ara 2026: otomatik maske küpe çiftinde tek küpeyi, kolyede zinciri, bileklikte yarım halkayı alıyordu
+        x0, y0, x1, y1 = (int(v) for v in a.kutu.split(","))
+        m = np.zeros(alfa.shape, bool)
+        m[y0:y1, x0:x1] = alfa[y0:y1, x0:x1] > 110
+        ys, xs = np.where(m)
+        m[:, :] = False
+        m[ys.min():y1, x0:x1] = alfa[ys.min():y1, x0:x1] > 110
+    taban = a.taban or (int(a.kutu.split(",")[3]) - 1 if a.kutu else taban_bul(m))
     m[taban + 1:] = False
     ys, xs = np.where(m)
     bx0, by0, bx1, by1 = xs.min(), ys.min(), xs.max() + 1, taban + 1
     pw0, ph0 = bx1 - bx0, by1 - by0
     print(f"master {master.size} ürün kutusu {bx0},{by0},{pw0},{ph0} taban {taban}")
+    data["_oran"] = pw0 / ph0  # rozetli işlerde ürün kutusu seçimi için (K.hedef_alan)
     # ışıltı noktaları (master px)
     if data.get("isilti"):
         nokt = [(bx0 + fx * pw0, by0 + fy * ph0, s) for fx, fy, s in data["isilti"]]
@@ -235,12 +266,17 @@ def main():
             r = np.sqrt(((XX - cx) / rx) ** 2 + ((YY - cy) / ry) ** 2)
             Wm = np.clip((1.25 - r) / 0.35, 0, 1)
             Wt = np.maximum(Wt, (1 - Wm)[..., None])
-        plaka = net_plaka(spec, fmt, base, sc, Wt, alt) if a.zemin_dolgu else None
+        hx0, hy0 = ox + bx0 * k - 20, oy + by0 * k - 20
+        haric = (hx0, hy0, ox + bx1 * k + 20, oy + by1 * k + 0.6 * ph0 * k)
+        plaka = net_plaka(spec, fmt, base, sc, Wt, alt, haric) if a.zemin_dolgu else None
         yumusak = plaka if plaka is not None else cv2.GaussianBlur(sc, (0, 0), 30)
-        sc = np.clip(sc * (1 - Wt) + yumusak * Wt, 0, 255).astype(np.uint8)
         Mx = np.array([[1 / k, 0, -ox / k], [0, 1 / k, -oy / k]], np.float32)
         mk = cv2.warpAffine((m * 255).astype(np.uint8), Mx, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP,
                             borderMode=cv2.BORDER_CONSTANT, borderValue=0)
+        if a.zemin_modu == "detay" and a.zemin_dolgu and not K.MARKA[a.marka]["zemin"][a.varyant].startswith("#"):
+            sc = detay_aktar(sc, mk, np.asarray(K.zemin(spec, fmt, base, hedef_y=alt)).astype(np.float32), Wm, W)
+        else:
+            sc = np.clip(sc * (1 - Wt) + yumusak * Wt, 0, 255).astype(np.uint8)
         Image.fromarray(sc).save(out / f"{fmt}.png")
         Image.fromarray(mk).save(out / f"{fmt}_maske.png")
         kut = [round(ox + bx0 * k), round(oy + by0 * k), round(pw0 * k), round(ph0 * k)]

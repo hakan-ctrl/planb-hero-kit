@@ -370,7 +370,52 @@ def iddia_metni(m, kod: str) -> str:
     return MARKA[m]["iddia_metni"].format(n=n)
 
 
-def katman(spec: dict, fmt: str, data: dict, base: Path) -> tuple[Image.Image, list]:
+def rozet_katmani(spec, fmt, data, base) -> Image.Image | None:
+    """Kampanya rozeti (ör. Zen 'Yeni Yıl Zensiz Olmaz'): brands/<marka>/kampanya/<rozet>/rozet_<fmt>.png,
+    tuval boyunda, kendi konumunda. 4 Ara 2026 Yeni Yıl işlerinden alındı (Sahip onaylı yerleşim)."""
+    r = data.get("rozet")
+    if not r:
+        return None
+    p = base / "kampanya" / r / f"rozet_{spec.get('varyant', '')}_{fmt}.png"  # varyanta özel (Zen B 9:16)
+    if not p.exists():
+        p = base / "kampanya" / r / f"rozet_{fmt}.png"
+    if not p.exists():
+        sys.exit(f"rozet dosyası yok: {p}")
+    return Image.open(p).convert("RGBA")
+
+
+ESKI_FIYAT = {"yeni": 1.17, "eski": 0.61, "ara": 0.57, "cizgi": 0.06}  # 4 Ara 2026 Yeni Yıl fiyat satırı (px oranları)
+
+
+def _fiyat_cizili(out, F, s, Y, data, dy, W, H):
+    """Üstü çizili eski fiyat (solda, küçük) + büyük yeni fiyat (sağda, altı çizili); grup şablon x'inde ortalı."""
+    yeni_px, eski_px = s["px"] * ESKI_FIYAT["yeni"], s["px"] * ESKI_FIYAT["eski"]
+    fy, fe = F.get(s["font"], yeni_px), F.get(s["font"], eski_px)
+    ty, te = fiyat_metni(data["price"]), fiyat_metni(data["eski_fiyat"])
+    acik = sum(hex2rgba(s["renk"])[:3]) > 380
+    eski_renk = hex2rgba("#BCBCBC" if acik else "#4A443E")
+    ara = s["px"] * ESKI_FIYAT["ara"]
+    taban = s["taban"] + dy
+    _, ib_y, _ = satir_ciz(W, H, ty, fy, hex2rgba(s["renk"]), s["tracking"], W / 2, taban)
+    _, ib_e, _ = satir_ciz(W, H, te, fe, eski_renk, s["tracking"], W / 2, taban)
+    wy, we = ib_y[2] - ib_y[0], ib_e[2] - ib_e[0]
+    x0 = s["x"] - (we + ara + wy) / 2
+    lay_e, ib_e, _ = satir_ciz(W, H, te, fe, eski_renk, s["tracking"], x0 + we / 2, taban)
+    lay_y, ib_y, _ = satir_ciz(W, H, ty, fy, hex2rgba(s["renk"]), s["tracking"], x0 + we + ara + wy / 2, taban)
+    d = ImageDraw.Draw(out)
+    if Y.get("alt_cizgi"):
+        u, k = Y["alt_cizgi"], ESKI_FIYAT["yeni"]
+        d.rectangle([ib_y[0] + u["pad_l"] * k, taban + u["y0"] * k, ib_y[2] + u["pad_r"] * k - 1, taban + u["y1"] * k - 1],
+                    fill=hex2rgba(u["renk"]))
+    out.alpha_composite(lay_y)
+    out.alpha_composite(lay_e)
+    t = max(3, round(s["px"] * ESKI_FIYAT["cizgi"]))
+    yc = (ib_e[1] + ib_e[3]) / 2
+    d.rectangle([ib_e[0], yc - t / 2, ib_e[2], yc + t / 2 - 1], fill=hex2rgba("#C10230"))
+    return ib_e[0], ib_y[2]
+
+
+def katman(spec: dict, fmt: str, data: dict, base: Path, rozet: bool = True) -> tuple[Image.Image, list]:
     m = spec["marka"]
     F = Fontlar(m)
     S = spec["formatlar"][fmt]
@@ -385,7 +430,13 @@ def katman(spec: dict, fmt: str, data: dict, base: Path) -> tuple[Image.Image, l
             sh.paste(im, (0, dy))
             im = sh
         out.alpha_composite(im)
-    metinler = {"iddia": iddia_metni(m, data["iddia"]), "fiyat": fiyat_metni(data["price"])}
+    rz = rozet_katmani(spec, fmt, data, base) if rozet else None
+    if rz is not None:
+        out.alpha_composite(rz)
+    iddia = data["iddia_metni"] if data["iddia"] == "ozel" else iddia_metni(m, data["iddia"])
+    metinler = {"iddia": iddia, "fiyat": fiyat_metni(data["price"])}
+    cizili = (data.get("fiyat_satiri") == "eski_cizili_yeni_buyuk" and data.get("eski_fiyat")
+              and data["eski_fiyat"] > data["price"])
     for rol, Y in S["yazilar"].items():
         sat = Y["satirlar"]
         if rol == "ad":
@@ -398,6 +449,11 @@ def katman(spec: dict, fmt: str, data: dict, base: Path) -> tuple[Image.Image, l
             lines = [tr_upper(x) for x in lines]
         dy = S["kaydir"].get("yazi:" + rol, 0)
         maxw = GUVENLI[fmt][2] - GUVENLI[fmt][0] - 20
+        if rol == "fiyat" and cizili:
+            xa, xb = _fiyat_cizili(out, F, sat[0], Y, data, dy, W, H)
+            if xa < GUVENLI[fmt][0] or xb > GUVENLI[fmt][2]:
+                uyari.append(f"{fmt} fiyat satırı güvenli alan dışı ({round(xa)}-{round(xb)})")
+            continue
         for i, (ln, s) in enumerate(zip(lines, sat)):
             px = s["px"]
             font = F.get(s["font"], px)
@@ -420,9 +476,9 @@ def katman(spec: dict, fmt: str, data: dict, base: Path) -> tuple[Image.Image, l
     return out, uyari
 
 
-def yazi_kutulari(spec, fmt, data, base):
+def yazi_kutulari(spec, fmt, data, base, rozet=True):
     """Ürünün kaçınacağı sabit öğe maskesi (katman alfa)."""
-    lay, _ = katman(spec, fmt, data, base)
+    lay, _ = katman(spec, fmt, data, base, rozet)
     return np.asarray(lay.getchannel("A")) > 20
 
 
@@ -459,7 +515,7 @@ def zemin(spec, fmt, base: Path, hedef_y: float | None = None) -> Image.Image:
 def urun_alani(spec, fmt, data, base):
     """Ürün kutusu: üstte güvenli kenar (+ B'de üst iddia altı), altta ilk sabit öğe; ikisine de NEFES px."""
     W, H = FORMATS[fmt]
-    maske = yazi_kutulari(spec, fmt, data, base)
+    maske = yazi_kutulari(spec, fmt, data, base, rozet=False)  # rozet hedef_alan'da ayrıca
     S = spec["formatlar"][fmt]
     gx0, gy0, gx1, gy1 = GUVENLI[fmt]
     rows = maske[:, 200:880].any(1)
@@ -475,6 +531,7 @@ def urun_alani(spec, fmt, data, base):
 
 
 YAN_PAY = 24  # ürün ile güvenli alan yan kenarı arası
+ROZET_PAY = 50  # ürün ile kampanya rozeti arası
 # ürün yüksekliği alan yüksekliğinin en çok bu oranı (3 Ara 2026, Sahip: yüzükler tepeye dayanmasın, Zen bileklikteki
 # gibi üstünde ve altında hava kalsın). Genişlikle sınırlanan ürünlerde (bileklik) etkisi yok.
 DIKEY_DOLULUK = 0.80
@@ -486,7 +543,19 @@ def hedef_alan(spec, fmt, data, base, bos=None):
     A = urun_alani(spec, fmt, data, base)
     gx0, _, gx1, _ = GUVENLI[fmt]
     alt = A["alt"] - max(0, (bos or NEFES) - NEFES)
-    return {"x0": gx0 + YAN_PAY, "x1": gx1 - YAN_PAY, "ust": A["ust"], "alt": alt, "alt_sabit": A["alt"]}
+    kutu = {"x0": gx0 + YAN_PAY, "x1": gx1 - YAN_PAY, "ust": A["ust"], "alt": alt, "alt_sabit": A["alt"]}
+    rz = rozet_katmani(spec, fmt, data, base)
+    if rz is not None and data.get("_oran"):
+        # rozetten en az ROZET_PAY: ya altına in (tam genişlik) ya simetrik daralt; ürün oranına göre büyük ölçeği seç
+        bx0, by0, bx1, by1 = rz.getbbox()
+        W = FORMATS[fmt][0]
+        asagi = dict(kutu, ust=max(kutu["ust"], by1 + ROZET_PAY))
+        yan_x0 = max(kutu["x0"], bx1 + ROZET_PAY)
+        yana = dict(kutu, x0=yan_x0, x1=min(kutu["x1"], W - yan_x0))
+        r = data["_oran"]  # ürün w/h
+        def k(b): return min((b["x1"] - b["x0"]) / r, (b["alt"] - b["ust"]) * DIKEY_DOLULUK)
+        kutu = asagi if k(asagi) >= k(yana) else yana
+    return kutu
 
 
 def sigdir(alan, w, h, olcek=1.0):
@@ -503,9 +572,10 @@ def sigdir(alan, w, h, olcek=1.0):
 def yerlestir(spec, fmt, data, base, cut: Image.Image, olcek=1.0):
     W, H = FORMATS[fmt]
     bos = data.get("bosluk") or (80 if spec.get("varyant") == "A" else 130)  # ajans görünümü: ürün altı yansıma payı
+    cut = cut.crop(cut.getbbox())
+    data.setdefault("_oran", cut.width / cut.height)
     A = hedef_alan(spec, fmt, data, base, bos)
     A["W"] = W
-    cut = cut.crop(cut.getbbox())
     k, (x0, y0) = sigdir(A, cut.width, cut.height, olcek)
     pw, ph = round(cut.width * k), round(cut.height * k)
     c = cut.resize((pw, ph), Image.LANCZOS)
@@ -618,10 +688,18 @@ def uret(a):
     from sahne import otomatik_isilti, yildiz_isilti
     M = MARKA[a.marka]
     base = ROOT / "brands" / M["dir"]
+    if not a.kilidi_yoksay:  # 9 Ara 2026: Zen Kasım 2026 kilitli (kasim2026_kilit.py)
+        from kasim2026_kilit import kontrol_et
+        fark = kontrol_et(a.marka)
+        if fark:
+            sys.exit(f"{a.marka} Kasım 2026 kilitli; görünümü belirleyen dosyalar değişmiş: {fark[:6]}"
+                     f"{' …' if len(fark) > 6 else ''}\nÖnce: python3 kasim2026_kilit.py dogrula --marka {a.marka} --imzala")
     spec = json.loads((base / "kasim2026" / f"sablon_{a.varyant}.json").read_text(encoding="utf-8"))
     data = json.loads(Path(a.data).read_text(encoding="utf-8"))
-    if data.get("iddia") not in ("son90", "son30", "son10"):
-        sys.exit("is.json 'iddia' zorunlu: son90 | son30 | son10 (ürün sayfasıyla aynı)")
+    if data.get("iddia") not in ("son90", "son30", "son10", "ozel"):
+        sys.exit("is.json 'iddia' zorunlu: son90 | son30 | son10 | ozel (+ iddia_metni)")
+    if data["iddia"] == "ozel" and not data.get("iddia_metni"):
+        sys.exit("iddia 'ozel' ise iddia_metni zorunlu")
     out = Path(a.cikti)
     out.mkdir(parents=True, exist_ok=True)
     cut = Image.open(a.kesim).convert("RGBA") if a.kesim else None
@@ -629,6 +707,11 @@ def uret(a):
         bb = cut.getbbox()
         cut = cut.crop(bb)
         g_ham = data.get("isilti") or otomatik_isilti(cut)
+    if a.sahne:
+        um0 = json.loads((Path(a.sahne) / "sahne.json").read_text(encoding="utf-8"))["urun_master"]
+        data["_oran"] = um0[2] / um0[3]
+    elif cut:
+        data["_oran"] = cut.width / cut.height
     manifest = {"sablon": spec["ad"], "ad": a.ad, "cikti": [], "kontrol": {}}
     for fmt in FORMATS:
         lay, uyari = katman(spec, fmt, data, base)
@@ -695,6 +778,7 @@ def main():
     u.add_argument("--cikti", required=True)
     u.add_argument("--ad", required=True)
     u.add_argument("--video", action="store_true")
+    u.add_argument("--kilidi-yoksay", dest="kilidi_yoksay", action="store_true", help="yalnız kasim2026_kilit.py kullanır")
     a = ap.parse_args()
     if a.cmd == "kur":
         kur(a)
