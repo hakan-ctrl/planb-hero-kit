@@ -153,19 +153,42 @@ def net_plaka(spec, fmt, base, sc: np.ndarray, Wt: np.ndarray, alt: float, haric
     return np.clip(pl + kor, 0, 255)
 
 
-def detay_aktar(sc, mk, pl, Wm, W):
+def detay_aktar(sc, mk, pl, Wm, W, ak=None):
     """Zemin = marka zemini (tamamı). AI sahnesinden yalnız ürün (maske) ve ürünün zemine bıraktığı yerel detay
     (yansıma, ışıltı, temas gölgesi) aktarılır: AI'nın kendi yumuşak zemini (ürün hariç, büyük bulanıklık) çıkarılıp
-    kalan fark plakaya eklenir. AI'nın çizdiği ışık hüzmeleri ve ton plakaya taşınmaz; pencere/elips görünmez."""
+    kalan fark plakaya eklenir. AI'nın çizdiği ışık hüzmeleri ve ton plakaya taşınmaz; pencere/elips görünmez.
+
+    11 Ara 2026 (kenar çizgisi): ak (yumuşak dekupe alfası) verilirse kenar pikselleri AI zemininden arındırılır
+    (s + (1-a)(plaka - yerel AI zemini)); ürünün hemen çevresindeki (~25 px) AI parlaklığı plakaya taşınmaz,
+    yalnız ürün altındaki yansıma bandında taşınır. Böylece ürün çevresinde açık renkli hale kalmaz."""
     s = sc.astype(np.float32)
     urun = cv2.dilate(mk, np.ones((9, 9), np.uint8)).astype(np.float32) / 255
     disari = 1 - urun
     sig = 0.07 * W
     zem = cv2.GaussianBlur(s * disari[..., None], (0, 0), sig) / np.maximum(cv2.GaussianBlur(disari, (0, 0), sig), 1e-3)[..., None]
     fark = (s - zem) * disari[..., None]
-    alt = pl + fark * Wm[..., None]
-    al = cv2.GaussianBlur(cv2.dilate(mk, np.ones((3, 3), np.uint8)).astype(np.float32) / 255, (0, 0), 1.2)[..., None]
-    return np.clip(alt * (1 - al) + s * al, 0, 255).astype(np.uint8)
+    if ak is None:
+        alt = pl + fark * Wm[..., None]
+        al = cv2.GaussianBlur(cv2.dilate(mk, np.ones((3, 3), np.uint8)).astype(np.float32) / 255, (0, 0), 1.2)[..., None]
+        return np.clip(alt * (1 - al) + s * al, 0, 255).astype(np.uint8)
+    d = cv2.distanceTransform((mk < 128).astype(np.uint8), cv2.DIST_L2, 5)
+    halka = np.clip((d - 4) / 22, 0, 1)
+    ys = np.where(mk.max(1) > 128)[0]
+    if len(ys):
+        yb = ys.max()
+        rr = np.arange(mk.shape[0], dtype=np.float32)
+        halka = np.maximum(halka, np.clip((rr - (yb - 0.02 * W)) / (0.02 * W), 0, 1)[:, None])
+    alt = pl + fark * halka[..., None] * Wm[..., None]
+    sig2 = 0.012 * W
+    zem2 = cv2.GaussianBlur(s * disari[..., None], (0, 0), sig2) / np.maximum(cv2.GaussianBlur(disari, (0, 0), sig2), 1e-3)[..., None]
+    w2 = np.clip(cv2.GaussianBlur(disari, (0, 0), sig2) * 3, 0, 1)[..., None]
+    zl = zem2 * w2 + zem * (1 - w2)
+    a = (ak.astype(np.float32) / 255) * (cv2.dilate(mk, np.ones((3, 3), np.uint8)).astype(np.float32) / 255)
+    a = np.maximum(a, cv2.erode(mk, np.ones((5, 5), np.uint8)).astype(np.float32) / 255)
+    a = cv2.GaussianBlur(a, (0, 0), 0.6)[..., None]
+    out = np.where(a > 0.999, s, s + (1 - a) * (alt - zl))
+    out = np.where(a > 0.02, out, alt)
+    return np.clip(out, 0, 255).astype(np.uint8)
 
 
 def main():
@@ -185,6 +208,10 @@ def main():
     ap.add_argument("--zemin-modu", dest="zemin_modu", default="detay", choices=["detay", "elips"],
                     help="detay (8 Ara 2026, varsayılan): zeminin tamamı marka dosyası, AI'dan yalnız ürün + yansıma/ışıltı/gölge "
                          "detayı aktarılır (AI zemini ile marka zemini arasında pencere/ton farkı oluşmaz). elips: eski yöntem")
+    ap.add_argument("--kenar", default="arindir", choices=["arindir", "eski"],
+                    help="detay modunda ürün kenarı: arindir (11 Ara 2026, varsayılan; açık renkli hale kalmaz) ya da eski")
+    ap.add_argument("--kapat", type=int, default=0, help="maskede kapanış çekirdeği px (açık tonlu ürün uçlarında delik kalıyorsa, ör. 13)")
+    ap.add_argument("--haric-maske", dest="haric_maske", help="master boyutunda PNG; beyaz bölge üründen çıkarılır (ör. yüzük içinden görünen AI zemini)")
     ap.add_argument("--zemin-dolgu", dest="zemin_dolgu", type=int, default=1, help="esneyen bölgeyi marka zemininin net plakasıyla doldur (1) ya da bulanık esnet (0)")
     a = ap.parse_args()
     M = K.MARKA[a.marka]
@@ -204,6 +231,13 @@ def main():
         m[ys.min():y1, x0:x1] = alfa[ys.min():y1, x0:x1] > 110
     taban = a.taban or (int(a.kutu.split(",")[3]) - 1 if a.kutu else taban_bul(m))
     m[taban + 1:] = False
+    if a.kapat:  # açık tonlu ürünlerde dekupe deliklerini kapat (11 Ara 2026, Kar Tanesi kol uçları)
+        from scipy.ndimage import binary_fill_holes
+        ker = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (a.kapat, a.kapat))
+        m = binary_fill_holes(cv2.morphologyEx(m.astype(np.uint8), cv2.MORPH_CLOSE, ker).astype(bool))
+        m[taban + 1:] = False
+    if a.haric_maske:  # yüzük içinden görünen AI zemini üründen çıkar (11 Ara 2026, Oval Tektaş)
+        m &= ~(np.asarray(Image.open(a.haric_maske).convert("L")) > 127)
     ys, xs = np.where(m)
     bx0, by0, bx1, by1 = xs.min(), ys.min(), xs.max() + 1, taban + 1
     pw0, ph0 = bx1 - bx0, by1 - by0
@@ -274,7 +308,11 @@ def main():
         mk = cv2.warpAffine((m * 255).astype(np.uint8), Mx, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP,
                             borderMode=cv2.BORDER_CONSTANT, borderValue=0)
         if a.zemin_modu == "detay" and a.zemin_dolgu and not K.MARKA[a.marka]["zemin"][a.varyant].startswith("#"):
-            sc = detay_aktar(sc, mk, np.asarray(K.zemin(spec, fmt, base, hedef_y=alt)).astype(np.float32), Wm, W)
+            ak = None
+            if a.kenar == "arindir":
+                ak = cv2.warpAffine(alfa.astype(np.uint8), Mx, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP,
+                                    borderMode=cv2.BORDER_CONSTANT, borderValue=0)
+            sc = detay_aktar(sc, mk, np.asarray(K.zemin(spec, fmt, base, hedef_y=alt)).astype(np.float32), Wm, W, ak)
         else:
             sc = np.clip(sc * (1 - Wt) + yumusak * Wt, 0, 255).astype(np.uint8)
         Image.fromarray(sc).save(out / f"{fmt}.png")
